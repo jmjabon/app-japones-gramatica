@@ -28,17 +28,27 @@ const initApp = async () => {
     }
 };
 
-const getActiveLevel = () =>
-    levelsCatalog.find(l => l.id === appState.current_level) || levelsCatalog[0];
-
 const loadActiveLevelData = async () => {
     const level = getActiveLevel();
+    const files = Array.isArray(level.blocks) ? level.blocks : [];
+
+    if (files.length === 0) {
+        grammarData = [];
+        return renderDashboard();
+    }
+
     try {
-        const res = await fetch(level.file);
-        if (!res.ok) throw new Error('Archivo no creado aún');
-        const data = await res.json();
-        grammarData = Array.isArray(data) ? data : [];
-    } catch {
+        const results = await Promise.all(
+            files.map(async (file) => {
+                const res = await fetch(file);
+                if (!res.ok) throw new Error(`No se pudo cargar ${file}`);
+                const parsed = await res.json();
+                return Array.isArray(parsed) ? parsed : [parsed];
+            })
+        );
+        grammarData = results.flat();
+    } catch (err) {
+        console.error(err);
         grammarData = [];
     }
     renderDashboard();
@@ -107,7 +117,7 @@ const renderDashboard = () => {
                     <i data-lucide="layers" class="w-6 h-6"></i>
                 </div>
                 <h3 class="font-bold text-slate-800">Nivel ${level.label} preparado</h3>
-                <p class="text-sm text-slate-500">Añade bloques en <code>${level.file}</code> para empezar a estudiar este nivel.</p>
+                <p class="text-sm text-slate-500">Añade bloques en <code>data/levels.json</code> para empezar a estudiar este nivel.</p>
             </div>
         `;
     } else {

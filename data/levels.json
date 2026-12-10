@@ -1,7 +1,39 @@
 [
-  { "id": "n5", "label": "N5", "subtitle": "Fundamentos", "color": "indigo", "file": "./data/grammar_n5.json" },
-  { "id": "n4", "label": "N4", "subtitle": "Básico", "color": "emerald", "file": "./data/grammar_n4.json" },
-  { "id": "n3", "label": "N3", "subtitle": "Intermedio", "color": "amber", "file": "./data/grammar_n3.json" },
-  { "id": "n2", "label": "N2", "subtitle": "Avanzado", "color": "rose", "file": "./data/grammar_n2.json" },
-  { "id": "n1", "label": "N1", "subtitle": "Maestría", "color": "slate", "file": "./data/grammar_n1.json" }
+  {
+    "id": "n5",
+    "label": "N5",
+    "subtitle": "Fundamentos",
+    "color": "indigo",
+    "blocks": [
+      "./data/n5/block_01.json"
+    ]
+  },
+  {
+    "id": "n4",
+    "label": "N4",
+    "subtitle": "Básico",
+    "color": "emerald",
+    "blocks": []
+  },
+  {
+    "id": "n3",
+    "label": "N3",
+    "subtitle": "Intermedio",
+    "color": "amber",
+    "blocks": []
+  },
+  {
+    "id": "n2",
+    "label": "N2",
+    "subtitle": "Avanzado",
+    "color": "rose",
+    "blocks": []
+  },
+  {
+    "id": "n1",
+    "label": "N1",
+    "subtitle": "Maestría",
+    "color": "slate",
+    "blocks": []
+  }
 ]
