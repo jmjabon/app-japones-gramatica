@@ -13,14 +13,16 @@ const LEVEL_STYLES = {
     slate: { pill: 'bg-slate-800 text-white shadow-sm', text: 'text-slate-700', bar: 'bg-slate-800' }
 };
 
+const getActiveLevel = () =>
+    levelsCatalog.find(l => l.id === appState.current_level) || levelsCatalog[0];
+
 const initApp = async () => {
     lucide.createIcons();
     setupToggles();
     setupSettingsModal();
 
     try {
-        const res = await fetch(`./data/levels.json?t=${Date.now()}`);
-        if (!res.ok) throw new Error(`HTTP ${res.status} al buscar ./data/levels.json`);
+        const res = await fetch(`./data/levels.json?t=${Date.now()}`); if (!res.ok) throw new Error(`HTTP ${res.status} al buscar ./data/levels.json`);
         levelsCatalog = await res.json();
     } catch (err) {
         console.error(err);
@@ -34,7 +36,7 @@ const initApp = async () => {
 
 const loadActiveLevelData = async () => {
     const level = getActiveLevel();
-    const files = Array.isArray(level.blocks) ? level.blocks : [];
+    const files = Array.isArray(level?.blocks) ? level.blocks : [];
 
     if (files.length === 0) {
         grammarData = [];
@@ -44,8 +46,8 @@ const loadActiveLevelData = async () => {
     try {
         const results = await Promise.all(
             files.map(async (file) => {
-                const res = await fetch(file);
-                if (!res.ok) throw new Error(`No se pudo cargar ${file}`);
+                const res = await fetch(`${file}?t=${Date.now()}`);
+                if (!res.ok) throw new Error(`HTTP ${res.status} al cargar${file}`);
                 const parsed = await res.json();
                 return Array.isArray(parsed) ? parsed : [parsed];
             })
@@ -77,12 +79,10 @@ const renderDashboard = () => {
     const level = getActiveLevel();
     const style = LEVEL_STYLES[level.color] || LEVEL_STYLES.indigo;
 
-    // Progreso del nivel actual
     const allThemes = grammarData.flatMap(b => b.themes || []);
     const completedInLevel = allThemes.filter(t => appState.completed_themes.includes(t.theme_id)).length;
     const pct = allThemes.length > 0 ? Math.round((completedInLevel / allThemes.length) * 100) : 0;
 
-    // Selector segmentado N5 | N4 | N3 | N2 | N1
     const levelBarHtml = `
         <div class="bg-slate-200/80 p-1 rounded-2xl grid grid-cols-5 gap-1">
             ${levelsCatalog.map(lvl => {
@@ -97,7 +97,6 @@ const renderDashboard = () => {
         </div>
     `;
 
-    // Barra de estado del nivel
     const headerCardHtml = `
         <div class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm space-y-3">
             <div class="flex items-center justify-between">
@@ -194,175 +193,4 @@ const renderDashboard = () => {
     }
 
     document.getElementById('app-view').innerHTML = `
-        <div class="space-y-6 fade-in pt-3 pb-12">
-            ${levelBarHtml}
-            ${headerCardHtml}
-            ${blocksHtml}
-        </div>
-    `;
-    lucide.createIcons();
-
-    document.querySelectorAll('.lvl-btn').forEach(btn => {
-        btn.addEventListener('click', async (e) => {
-            const newLvl = e.currentTarget.dataset.lvl;
-            if (newLvl !== appState.current_level) {
-                appState.current_level = newLvl;
-                saveProgress(appState);
-                await loadActiveLevelData();
-            }
-        });
-    });
-
-    document.querySelectorAll('.theme-card').forEach(card => {
-        card.addEventListener('click', (e) => {
-            if (e.currentTarget.dataset.locked === 'true') return;
-            const themeId = e.currentTarget.dataset.id;
-            const theme = grammarData.flatMap(b => b.themes).find(t => t.theme_id === themeId);
-            if (!theme) return;
-
-            if (theme.type === 'checkpoint') {
-                launchSession(theme, theme.items || [], true);
-            } else {
-                renderGuideMode(theme);
-            }
-        });
-    });
-};
-
-// --- MODO GUÍA (TEORÍA + TRAMPA COMÚN) ---
-const renderGuideMode = (theme) => {
-    const isBookmarked = appState.bookmarks.includes(theme.theme_id);
-    const examplesHtml = (theme.theory?.examples || []).map(ex => `
-        <div class="bg-white border border-slate-200 p-4 rounded-2xl shadow-sm">
-            <div class="text-xl font-bold text-slate-800 leading-relaxed">${ex.ja}</div>
-            ${ex.romaji ? `<div class="romaji-text text-xs font-mono text-slate-500 mt-1">${ex.romaji}</div>` : ''}
-            ${ex.es ? `<div class="es-text text-sm font-medium text-slate-700 mt-1">${ex.es}</div>` : ''}
-        </div>
-    `).join('');
-
-    const trapHtml = theme.theory?.common_trap ? `
-        <section class="bg-amber-50 p-5 rounded-3xl border border-amber-200 space-y-2">
-            <h3 class="font-bold text-amber-900 text-sm flex items-center gap-2">
-                <i data-lucide="alert-triangle" class="w-4 h-4 text-amber-600"></i> Trampa común
-            </h3>
-            <p class="text-sm text-amber-900/90 leading-relaxed">${theme.theory.common_trap}</p>
-        </section>
-    ` : '';
-
-    document.getElementById('app-view').innerHTML = `
-        <div class="fade-in max-w-xl mx-auto w-full pt-3 pb-24 space-y-5">
-            <header class="flex items-center justify-between bg-white p-3 rounded-2xl shadow-sm border border-slate-200">
-                <button id="btn-back-dash" class="p-2 text-slate-500 hover:bg-slate-100 rounded-xl"><i data-lucide="arrow-left" class="w-5 h-5"></i></button>
-                <h2 class="font-bold text-slate-800 truncate px-3 text-base">${theme.theme_title}</h2>
-                <button id="btn-bookmark" class="p-2 rounded-xl ${isBookmarked ? 'text-amber-500 bg-amber-50' : 'text-slate-400 hover:bg-slate-100'}">
-                    <i data-lucide="pin" class="w-5 h-5 ${isBookmarked ? 'fill-current' : ''}"></i>
-                </button>
-            </header>
-
-            <section class="bg-indigo-900 rounded-3xl p-6 shadow-md text-center">
-                <h3 class="text-indigo-200 font-bold text-[11px] uppercase tracking-widest mb-3">Fórmula Estructural</h3>
-                <div class="bg-white p-4 rounded-2xl text-lg md:text-xl tracking-wide text-slate-900">
-                    ${theme.theory?.formula || ''}
-                </div>
-            </section>
-
-            <section class="bg-white p-5 rounded-3xl border border-slate-200 shadow-sm space-y-2">
-                <h3 class="font-bold text-slate-800 text-sm flex items-center gap-2">
-                    <i data-lucide="info" class="w-4 h-4 text-indigo-500"></i> Cómo funciona
-                </h3>
-                <div class="text-sm text-slate-600 leading-relaxed space-y-2">${theme.theory?.explanation || ''}</div>
-            </section>
-
-            ${trapHtml}
-
-            <section class="space-y-3">
-                <h3 class="font-bold text-slate-800 text-sm px-1">Ejemplos</h3>
-                ${examplesHtml}
-            </section>
-
-            <button id="btn-start-practice" class="w-full bg-slate-900 text-white py-4 rounded-2xl font-bold shadow-md hover:bg-slate-800 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
-                <i data-lucide="dumbbell" class="w-5 h-5"></i> Practicar (${(theme.exercises || []).length} ejercicios)
-            </button>
-        </div>
-    `;
-    lucide.createIcons();
-
-    document.getElementById('btn-back-dash').addEventListener('click', renderDashboard);
-    document.getElementById('btn-bookmark').addEventListener('click', () => {
-        appState.bookmarks = toggleBookmark(theme.theme_id);
-        renderGuideMode(theme);
-    });
-    document.getElementById('btn-start-practice').addEventListener('click', () => {
-        launchSession(theme, theme.exercises || [], false);
-    });
-};
-
-const launchSession = (theme, exercises, isExam) => {
-    if (!exercises.length) {
-        alert('Aún no hay ejercicios cargados en este tema.');
-        return;
-    }
-    startExerciseSession({
-        theme,
-        exercises,
-        isExam,
-        onExit: () => (isExam ? renderDashboard() : renderGuideMode(theme)),
-        onComplete: ({ passed, errors }) => {
-            if (!passed) {
-                alert(`Has cometido ${errors} fallo(s). El examen exige 100% de aciertos para desbloquear el siguiente bloque.`);
-                return renderDashboard();
-            }
-            if (!appState.completed_themes.includes(theme.theme_id)) {
-                appState.completed_themes.push(theme.theme_id);
-                saveProgress(appState);
-            }
-            alert(isExam ? '¡Examen superado al 100%! Has desbloqueado el siguiente bloque.' : '¡Tema dominado! Siguiente punto desbloqueado.');
-            renderDashboard();
-        }
-    });
-};
-
-// --- MODAL DE AJUSTES (EXPORTAR / IMPORTAR JSON) ---
-const setupSettingsModal = () => {
-    document.getElementById('btn-settings')?.addEventListener('click', () => {
-        if (document.getElementById('settings-modal')) return;
-        const modal = document.createElement('div');
-        modal.id = 'settings-modal';
-        modal.className = 'fixed inset-0 z-[100] flex items-end md:items-center justify-center';
-        modal.innerHTML = `
-            <div id="settings-overlay" class="absolute inset-0 bg-slate-900/40 backdrop-blur-sm"></div>
-            <div class="relative w-full md:w-[400px] bg-white rounded-t-3xl md:rounded-3xl shadow-2xl p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))] fade-in">
-                <div class="flex justify-between items-center mb-5">
-                    <h2 class="text-lg font-bold text-slate-900">Ajustes y Respaldo</h2>
-                    <button id="btn-close-settings" class="w-8 h-8 bg-slate-100 rounded-full flex items-center justify-center text-slate-500"><i data-lucide="x" class="w-4 h-4"></i></button>
-                </div>
-                <div class="space-y-3">
-                    <button id="btn-modal-export" class="w-full p-4 bg-white border-2 border-slate-100 rounded-2xl flex items-center gap-4 hover:border-indigo-200 active:scale-95 transition-all">
-                        <i data-lucide="download" class="text-indigo-600"></i>
-                        <div class="text-left"><p class="font-bold text-slate-800 text-sm">Exportar Progreso</p><p class="text-xs text-slate-500">Guardar archivo JSON</p></div>
-                    </button>
-                    <button id="btn-modal-import" class="w-full p-4 bg-white border-2 border-slate-100 rounded-2xl flex items-center gap-4 hover:border-emerald-200 active:scale-95 transition-all">
-                        <i data-lucide="upload" class="text-emerald-600"></i>
-                        <div class="text-left"><p class="font-bold text-slate-800 text-sm">Restaurar Progreso</p><p class="text-xs text-slate-500">Cargar JSON de respaldo</p></div>
-                    </button>
-                    <input type="file" id="file-import-hidden" accept=".json" class="hidden" />
-                </div>
-            </div>
-        `;
-        document.body.appendChild(modal);
-        lucide.createIcons({ root: modal });
-
-        const close = () => modal.remove();
-        document.getElementById('btn-close-settings').addEventListener('click', close);
-        document.getElementById('settings-overlay').addEventListener('click', close);
-        document.getElementById('btn-modal-export').addEventListener('click', () => { exportProgress(); close(); });
-        document.getElementById('btn-modal-import').addEventListener('click', () => document.getElementById('file-import-hidden').click());
-        document.getElementById('file-import-hidden').addEventListener('change', (e) => {
-            if (e.target.files[0] && confirm('¿Sobrescribir tu progreso actual?')) {
-                importProgress(e.target.files[0], () => location.reload());
-            }
-        });
-    });
-};
-
-document.addEventListener('DOMContentLoaded', initApp);
+        <div class="space-y-6 fade-in pt-3
