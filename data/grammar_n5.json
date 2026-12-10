@@ -1,947 +1,722 @@
 [
   {
-    "block_id": "g_block_01",
-    "block_title": "Bloque 1: Fundamentos y Estados",
+    "block_id": "n5_b1",
+    "block_title": "Bloque 1: Identidad y Relaciones Básicas",
     "themes": [
       {
-        "theme_id": "g_tema_1_1",
-        "theme_title": "La Cópula Base",
-        "status": "unlocked",
+        "theme_id": "n5_b1_t1",
+        "theme_title": "1. Negación: じゃないです / ではありません",
         "theory": {
-          "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> [Sust/Adj] <span class='color-verbo'>です</span>",
-          "explanation": "La partícula は (wa) marca de quién estamos hablando. El verbo です (desu) equivale a 'ser' y siempre va al final. <br><br><b>La Negación:</b> Para decir 'NO ser', el bloque <b>です</b> se convierte entero en <b>ではありません</b> (dewa arimasen). Fíjate en que sigue usando la letra は al principio, pero aquí forma parte de la palabra 'dewa'.",
+          "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> <span class='color-objeto'>[Sustantivo]</span> <span class='color-verbo'>じゃないです / ではありません</span>",
+          "explanation": "<p>Para negar un sustantivo («no ser X»), cambiamos <b>です</b> (desu) por una de estas dos formas:</p><p>• <b>じゃないです (janai desu):</b> Educada y natural para la conversación diaria con conocidos, compañeros o en tiendas.</p><p>• <b>ではありません (dewa arimasen):</b> Más formal. Se usa en entornos de trabajo, presentaciones oficiales, exámenes y textos escritos. Fíjate en que <b>は</b> aquí se pronuncia <i>wa</i>.</p>",
+          "common_trap": "Nunca pongas <b>です</b> después de <b>ではありません</b> (<s>ではありませんです</s> es incorrecto). En cambio, <b>じゃない</b> sí necesita <b>です</b> al final para mantener el tono educado (じゃないです).",
           "examples": [
             {
-              "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>です。",
-              "romaji": "Watashi wa gakusei desu.",
-              "es": "Yo soy estudiante."
+              "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>じゃないです。",
+              "romaji": "Watashi wa gakusei janai desu.",
+              "es": "No soy estudiante. (Conversación educada)"
             },
             {
-              "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>犬<rt>いぬ</rt></ruby>ではありません。",
-              "romaji": "Watashi wa inu dewa arimasen.",
-              "es": "Yo no soy un perro."
+              "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>ではありません。",
+              "romaji": "Watashi wa gakusei dewa arimasen.",
+              "es": "No soy estudiante. (Formal / Escrito)"
+            },
+            {
+              "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ではありません。",
+              "romaji": "Tanaka-san wa sensei dewa arimasen.",
+              "es": "El Sr. Tanaka no es profesor."
             }
           ]
         },
         "exercises": [
-            {
-                "type": "scramble",
-                "es": "Yo soy estudiante.",
-                "expected": ["私", "は", "学生", "です"],
-                "distractors": ["が", "を"]
-            },
-            {
-                "type": "cloze",
-                "es": "El Sr. Tanaka es profesor.",
-                "ja_template": "田中さん [?] 先生 です。",
-                "expected": "は",
-                "distractors": ["が", "を", "に", "で"]
-            },
-            {
-                "type": "classifier",
-                "instruction": "Clasifica si la frase es una afirmación o una negación",
-                "categories": ["Afirmación (desu)", "Negación (dewa arimasen)"],
-                "items": [
-                    { "word": "学生 です", "expected": "Afirmación (desu)", "rule": "Termina en です, por lo tanto está afirmando el estado." },
-                    { "word": "先生 ではありません", "expected": "Negación (dewa arimasen)", "rule": "Termina en ではありません, es la negación formal." },
-                    { "word": "日本人 です", "expected": "Afirmación (desu)", "rule": "Usa la cópula afirmativa です." }
-                ]
-            },
-            {
-                "type": "cloze",
-                "es": "Yo no soy estudiante.",
-                "ja_template": "私 は 学生 [?]。",
-                "expected": "ではありません",
-                "distractors": ["です", "ません", "ではない"]
-            }
+          {
+            "type": "transform",
+            "base_ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>です。",
+            "base_romaji": "Watashi wa gakusei desu.",
+            "base_es": "Yo soy estudiante.",
+            "instruction": "Pásala a negativa educada de conversación (じゃないです)",
+            "options": [
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>じゃないです。", "romaji": "Watashi wa gakusei janai desu.", "correct": true },
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>ですじゃない。", "romaji": "Watashi wa gakusei desu janai.", "correct": false },
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>じゃない<ruby>学生<rt>がくせい</rt></ruby>です。", "romaji": "Watashi janai gakusei desu.", "correct": false },
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>じゃありませんです。", "romaji": "Watashi wa gakusei ja arimasen desu.", "correct": false }
+            ],
+            "explanation": "Se sustituye です por el bloque completo じゃないです al final de la oración."
+          },
+          {
+            "type": "transform",
+            "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>です。",
+            "base_romaji": "Tanaka-san wa sensei desu.",
+            "base_es": "El Sr. Tanaka es profesor.",
+            "instruction": "Pásala a negativa formal (ではありません)",
+            "options": [
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ではありません。", "romaji": "Tanaka-san wa sensei dewa arimasen.", "correct": true },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ではありませんです。", "romaji": "Tanaka-san wa sensei dewa arimasen desu.", "correct": false },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>はありまん。", "romaji": "Tanaka-san wa sensei wa ariman.", "correct": false },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんではありません<ruby>先生<rt>せんせい</rt></ruby>。", "romaji": "Tanaka-san dewa arimasen sensei.", "correct": false }
+            ],
+            "explanation": "La negativa formal sustituye です por ではありません sin añadir です detrás."
+          },
+          {
+            "type": "dialogue",
+            "context": "Presentación en una reunión de trabajo (registro formal)",
+            "a_ja": "<ruby>マリア<rt>まりあ</rt></ruby>さんは<ruby>日本人<rt>にほんじん</rt></ruby>ですか。",
+            "a_romaji": "Maria-san wa nihonjin desu ka.",
+            "a_es": "¿María es japonesa?",
+            "b_ja": "いいえ、<ruby>日本人<rt>にほんじん</rt></ruby>[?]。スペイン<ruby>人<rt>じん</rt></ruby>です。",
+            "b_romaji": "Iie, nihonjin [?]. Supeinjin desu.",
+            "b_es": "No, no soy japonesa. Soy española.",
+            "options": [
+              { "ja": "ではありません", "romaji": "dewa arimasen", "correct": true },
+              { "ja": "です", "romaji": "desu", "correct": false },
+              { "ja": "ありません", "romaji": "arimasen", "correct": false },
+              { "ja": "じゃないではありません", "romaji": "janai dewa arimasen", "correct": false }
+            ],
+            "explanation": "Para negar un sustantivo (日本人) en tono formal necesitas el bloque entero ではありません, nunca solo ありません."
+          },
+          {
+            "type": "dialogue",
+            "context": "Charla relajada entre compañeros de clase",
+            "a_ja": "それは<ruby>犬<rt>いぬ</rt></ruby>ですか。",
+            "a_romaji": "Sore wa inu desu ka.",
+            "a_es": "¿Eso es un perro?",
+            "b_ja": "いいえ、<ruby>犬<rt>いぬ</rt></ruby>[?]。<ruby>猫<rt>ねこ</rt></ruby>です。",
+            "b_romaji": "Iie, inu [?]. Neko desu.",
+            "b_es": "No, no es un perro. Es un gato.",
+            "options": [
+              { "ja": "じゃないです", "romaji": "janai desu", "correct": true },
+              { "ja": "です", "romaji": "desu", "correct": false },
+              { "ja": "じゃないありません", "romaji": "janai arimasen", "correct": false },
+              { "ja": "ではです", "romaji": "dewa desu", "correct": false }
+            ],
+            "explanation": "En conversación educada cotidiana, じゃないです es la forma más natural de negar un sustantivo."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "El Sr. Yamada no es empleado de empresa. (Formal)",
+            "segments": [
+              { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さん", "romaji": "Yamada-san" },
+              { "ja": "は", "romaji": "wa" },
+              { "ja": "<ruby>会社員<rt>かいしゃいん</rt></ruby>", "romaji": "kaishain" },
+              { "ja": "ではありませんです。", "romaji": "dewa arimasen desu." }
+            ],
+            "error_index": 3,
+            "corrections": [
+              { "ja": "ではありません。", "romaji": "dewa arimasen.", "correct": true },
+              { "ja": "ですではありません。", "romaji": "desu dewa arimasen.", "correct": false },
+              { "ja": "ありませんです。", "romaji": "arimasen desu.", "correct": false },
+              { "ja": "ではないません。", "romaji": "dewa naimasen.", "correct": false }
+            ],
+            "explanation": "ではありません ya es formal por sí mismo; añadir です al final es un error muy habitual."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "Esto no es un bolígrafo. (Conversación educada)",
+            "segments": [
+              { "ja": "これ", "romaji": "kore" },
+              { "ja": "は", "romaji": "wa" },
+              { "ja": "ペン", "romaji": "pen" },
+              { "ja": "ですじゃない。", "romaji": "desu janai." }
+            ],
+            "error_index": 3,
+            "corrections": [
+              { "ja": "じゃないです。", "romaji": "janai desu.", "correct": true },
+              { "ja": "じゃですない。", "romaji": "ja desu nai.", "correct": false },
+              { "ja": "ないです。", "romaji": "nai desu.", "correct": false },
+              { "ja": "ではありませんです。", "romaji": "dewa arimasen desu.", "correct": false }
+            ],
+            "explanation": "El orden siempre es じゃない + です. Nunca pongas です delante de じゃない."
+          },
+          {
+            "type": "transform",
+            "base_ja": "これはコーヒーです。",
+            "base_romaji": "Kore wa koohii desu.",
+            "base_es": "Esto es café.",
+            "instruction": "Pásala a negativa formal (ではありません)",
+            "options": [
+              { "ja": "これはコーヒーではありません。", "romaji": "Kore wa koohii dewa arimasen.", "correct": true },
+              { "ja": "これはコーヒーありません。", "romaji": "Kore wa koohii arimasen.", "correct": false },
+              { "ja": "これではありませんコーヒー。", "romaji": "Kore dewa arimasen koohii.", "correct": false },
+              { "ja": "これはコーヒーではないます。", "romaji": "Kore wa koohii dewa naimasu.", "correct": false }
+            ],
+            "explanation": "Sustituimos です por ではありません al final de la frase."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "Yo no soy profesor. (Formal)",
+            "segments": [
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+              { "ja": "は", "romaji": "wa" },
+              { "ja": "<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "sensei" },
+              { "ja": "ありません。", "romaji": "arimasen." }
+            ],
+            "error_index": 3,
+            "corrections": [
+              { "ja": "ではありません。", "romaji": "dewa arimasen.", "correct": true },
+              { "ja": "はあります。", "romaji": "wa arimasu.", "correct": false },
+              { "ja": "じゃです。", "romaji": "ja desu.", "correct": false },
+              { "ja": "ないです。", "romaji": "nai desu.", "correct": false }
+            ],
+            "explanation": "ありません solo significa «no hay/no existe». Para «no ser» hace falta では delante: ではありません."
+          },
+          {
+            "type": "scramble",
+            "es": "Yo no soy japonés. (Conversación educada)",
+            "expected": [
+              { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+              { "key": "wa", "ja": "は", "romaji": "wa" },
+              { "key": "nihonjin", "ja": "<ruby>日本人<rt>にほんじん</rt></ruby>", "romaji": "nihonjin" },
+              { "key": "janai", "ja": "じゃないです。", "romaji": "janai desu." }
+            ],
+            "distractors": [
+              { "key": "desu", "ja": "です。", "romaji": "desu." },
+              { "key": "no", "ja": "の", "romaji": "no" }
+            ],
+            "explanation": "Orden base: [Sujeto] は [Sustantivo] じゃないです。"
+          },
+          {
+            "type": "scramble",
+            "es": "El Sr. Tanaka no es estudiante. (Formal)",
+            "expected": [
+              { "key": "tanaka", "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+              { "key": "wa", "ja": "は", "romaji": "wa" },
+              { "key": "gakusei", "ja": "<ruby>学生<rt>がくせい</rt></ruby>", "romaji": "gakusei" },
+              { "key": "dewa", "ja": "ではありません。", "romaji": "dewa arimasen." }
+            ],
+            "distractors": [
+              { "key": "desu", "ja": "です。", "romaji": "desu." },
+              { "key": "arimasen", "ja": "ありません。", "romaji": "arimasen." }
+            ],
+            "explanation": "En tono formal cerramos directamente con ではありません sin añadir です."
+          }
         ]
       },
       {
-        "theme_id": "g_tema_1_2",
-        "theme_title": "Adjetivos tipo I (い)",
-        "status": "locked",
+        "theme_id": "n5_b1_t2",
+        "theme_title": "2. Partícula 〜の〜 (Posesión y pertenencia)",
         "theory": {
-          "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> [Raíz Adj-I] <span class='color-verbo'>くない です</span>",
-          "explanation": "Los adjetivos que terminan en い (i) tienen su propia regla de conjugación. Para hacerlos negativos, quitas la 'い' final y añades 'くない' (kunai). Excepción: 'ii' (bueno) se convierte en 'yokunai'.",
+          "formula": "<span class='color-sujeto'>[Poseedor / Categoría A]</span> <span class='color-particula'>の</span> <span class='color-objeto'>[Sustantivo principal B]</span>",
+          "explanation": "<p>La partícula <b>の (no)</b> conecta dos sustantivos y equivale a «de» en español, pero <b>en orden inverso</b>.</p><p>En japonés, el elemento que describe o posee (A) siempre va <b>delante</b>, y el objeto principal (B) va <b>detrás</b>:</p><p>• <b><ruby>私<rt>わたし</rt></ruby>の<ruby>本<rt>ほん</rt></ruby></b> = «el libro de mí» → <i>mi libro</i>.<br>• <b><ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby></b> = «libro de japonés».<br>• <b><ruby>東京<rt>とうきょう</rt></ruby><ruby>大学<rt>だいがく</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby></b> = «estudiante de la Universidad de Tokio».</p><p>También se puede omitir el segundo sustantivo si ya se sabe de qué hablamos: <b>これは<ruby>私<rt>わたし</rt></ruby>のです</b> («Esto es mío»).</p>",
+          "common_trap": "El error número 1 de los hispanohablantes es mantener el orden del español. Si dices <b><ruby>車<rt>くるま</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby></b>, estás diciendo «el profesor del coche», no «el coche del profesor» (<b><ruby>先生<rt>せんせい</rt></ruby>の<ruby>車<rt>くるま</rt></ruby></b>).",
           "examples": [
             {
-              "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いです。",
-              "romaji": "Kono hon wa takai desu.",
-              "es": "Este libro es caro."
+              "ja": "これは<ruby>私<rt>わたし</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>です。",
+              "romaji": "Kore wa watashi no hon desu.",
+              "es": "Este es mi libro."
             },
             {
-              "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>くないです。",
-              "romaji": "Kono hon wa takakunai desu.",
-              "es": "Este libro no es caro."
+              "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です。",
+              "romaji": "Tanaka-san wa nihongo no sensei desu.",
+              "es": "El Sr. Tanaka es profesor de japonés."
+            },
+            {
+              "ja": "その<ruby>傘<rt>かさ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>のです。",
+              "romaji": "Sono kasa wa watashi no desu.",
+              "es": "Ese paraguas es mío."
             }
           ]
         },
         "exercises": [
-            {
-                "type": "scramble",
-                "es": "El coche no es nuevo.",
-                "expected": ["車", "は", "新しくない", "です"],
-                "distractors": ["新しい", "ではありません"]
-            },
-            {
-                "type": "cloze",
-                "es": "La película no es interesante.",
-                "ja_template": "映画 は 面白[?] です。",
-                "expected": "くない",
-                "distractors": ["い", "ではない", "かった"]
-            },
-            {
-                "type": "classifier",
-                "instruction": "Clasifica el estado del adjetivo",
-                "categories": ["Afirmativo (-i)", "Negativo (-kunai)"],
-                "items": [
-                    { "word": "新しい です", "expected": "Afirmativo (-i)", "rule": "Mantiene la 'i' final antes del desu." },
-                    { "word": "大きくない です", "expected": "Negativo (-kunai)", "rule": "Ha cambiado su terminación a kunai." },
-                    { "word": "高くない です", "expected": "Negativo (-kunai)", "rule": "Significa 'no es caro/alto'." }
-                ]
-            }
+          {
+            "type": "transform",
+            "base_ja": "<ruby>先生<rt>せんせい</rt></ruby> + <ruby>車<rt>くるま</rt></ruby>",
+            "base_romaji": "sensei (profesor) + kuruma (coche)",
+            "base_es": "Une ambos sustantivos con の",
+            "instruction": "Cómo se dice «el coche del profesor»",
+            "options": [
+              { "ja": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>", "romaji": "sensei no kuruma", "correct": true },
+              { "ja": "<ruby>車<rt>くるま</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "kuruma no sensei", "correct": false },
+              { "ja": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>車<rt>くるま</rt></ruby>", "romaji": "sensei wa kuruma", "correct": false },
+              { "ja": "の<ruby>先生<rt>せんせい</rt></ruby><ruby>車<rt>くるま</rt></ruby>", "romaji": "no sensei kuruma", "correct": false }
+            ],
+            "explanation": "El poseedor (先生) va antes de の, y el objeto principal (車) va al final."
+          },
+          {
+            "type": "transform",
+            "base_ja": "<ruby>日本語<rt>にほんご</rt></ruby> + <ruby>本<rt>ほん</rt></ruby>",
+            "base_romaji": "nihongo (japonés) + hon (libro)",
+            "base_es": "Une ambos sustantivos con の",
+            "instruction": "Cómo se dice «un libro de japonés»",
+            "options": [
+              { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>", "romaji": "nihongo no hon", "correct": true },
+              { "ja": "<ruby>本<rt>ほん</rt></ruby>の<ruby>日本語<rt>にほんご</rt></ruby>", "romaji": "hon no nihongo", "correct": false },
+              { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>は<ruby>本<rt>ほん</rt></ruby>", "romaji": "nihongo wa hon", "correct": false },
+              { "ja": "<ruby>本<rt>ほん</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>", "romaji": "hon wa nihongo", "correct": false }
+            ],
+            "explanation": "La temática (日本語) modifica al objeto principal (本), por eso va primero."
+          },
+          {
+            "type": "dialogue",
+            "context": "Encuentras un bolígrafo sobre la mesa y preguntas de quién es",
+            "a_ja": "これはマリアさん[?]ペンですか。",
+            "a_romaji": "Kore wa Maria-san [?] pen desu ka.",
+            "a_es": "¿Este es el bolígrafo de María?",
+            "b_ja": "いいえ、<ruby>私<rt>わたし</rt></ruby>のじゃないです。",
+            "b_romaji": "Iie, watashi no janai desu.",
+            "b_es": "No, no es mío.",
+            "options": [
+              { "ja": "の", "romaji": "no", "correct": true },
+              { "ja": "は", "romaji": "wa", "correct": false },
+              { "ja": "も", "romaji": "mo", "correct": false },
+              { "ja": "です", "romaji": "desu", "correct": false }
+            ],
+            "explanation": "Usamos の entre マリアさん y ペン para indicar posesión («el bolígrafo de María»)."
+          },
+          {
+            "type": "dialogue",
+            "context": "Alguien te pregunta por tu paraguas (sin repetir la palabra «paraguas»)",
+            "a_ja": "その<ruby>傘<rt>かさ</rt></ruby>は<ruby>田中<rt>たなか</rt></ruby>さんのですか。",
+            "a_romaji": "Sono kasa wa Tanaka-san no desu ka.",
+            "a_es": "¿Ese paraguas es del Sr. Tanaka?",
+            "b_ja": "いいえ、<ruby>私<rt>わたし</rt></ruby>[?]です。",
+            "b_romaji": "Iie, watashi [?] desu.",
+            "b_es": "No, es mío.",
+            "options": [
+              { "ja": "の", "romaji": "no", "correct": true },
+              { "ja": "は", "romaji": "wa", "correct": false },
+              { "ja": "じゃない", "romaji": "janai", "correct": false },
+              { "ja": "では", "romaji": "dewa", "correct": false }
+            ],
+            "explanation": "Cuando el objeto (傘) ya está claro por el contexto, basta con decir 私のです («es mío»)."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "El Sr. Tanaka es profesor de japonés.",
+            "segments": [
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+              { "ja": "は", "romaji": "wa" },
+              { "ja": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>日本語<rt>にほんご</rt></ruby>", "romaji": "sensei no nihongo" },
+              { "ja": "です。", "romaji": "desu." }
+            ],
+            "error_index": 2,
+            "corrections": [
+              { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "nihongo no sensei", "correct": true },
+              { "ja": "<ruby>先生<rt>せんせい</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>", "romaji": "sensei wa nihongo", "correct": false },
+              { "ja": "<ruby>日本語<rt>にほんご</rt></ruby><ruby>先生<rt>せんせい</rt></ruby>", "romaji": "nihongo sensei", "correct": false },
+              { "ja": "の<ruby>日本語<rt>にほんご</rt></ruby><ruby>先生<rt>せんせい</rt></ruby>", "romaji": "no nihongo sensei", "correct": false }
+            ],
+            "explanation": "先生の日本語 significaría «el japonés del profesor». Lo principal (profesor) va al final: 日本語の先生."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "Este es mi coche.",
+            "segments": [
+              { "ja": "これ", "romaji": "kore" },
+              { "ja": "は", "romaji": "wa" },
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+              { "ja": "は", "romaji": "wa" },
+              { "ja": "<ruby>車<rt>くるま</rt></ruby>", "romaji": "kuruma" },
+              { "ja": "です。", "romaji": "desu." }
+            ],
+            "error_index": 3,
+            "corrections": [
+              { "ja": "の", "romaji": "no", "correct": true },
+              { "ja": "も", "romaji": "mo", "correct": false },
+              { "ja": "です", "romaji": "desu", "correct": false },
+              { "ja": "では", "romaji": "dewa", "correct": false }
+            ],
+            "explanation": "Para unir dos sustantivos indicando posesión (mi coche = 私の車) se usa の, nunca は."
+          },
+          {
+            "type": "transform",
+            "base_ja": "これは<ruby>私<rt>わたし</rt></ruby>のカメラです。",
+            "base_romaji": "Kore wa watashi no kamera desu.",
+            "base_es": "Esta es mi cámara.",
+            "instruction": "Niégala en tono educado («Esta no es mi cámara»)",
+            "options": [
+              { "ja": "これは<ruby>私<rt>わたし</rt></ruby>のカメラじゃないです。", "romaji": "Kore wa watashi no kamera janai desu.", "correct": true },
+              { "ja": "これは<ruby>私<rt>わたし</rt></ruby>じゃないカメラです。", "romaji": "Kore wa watashi janai kamera desu.", "correct": false },
+              { "ja": "これはカメラの<ruby>私<rt>わたし</rt></ruby>じゃないです。", "romaji": "Kore wa kamera no watashi janai desu.", "correct": false },
+              { "ja": "これは<ruby>私<rt>わたし</rt></ruby>のカメラですじゃない。", "romaji": "Kore wa watashi no kamera desu janai.", "correct": false }
+            ],
+            "explanation": "El bloque 私のカメラ no se toca; solo negamos al final cambiando です por じゃないです."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "Es el amigo de mi hermano / del Sr. Tanaka (el amigo del Sr. Tanaka).",
+            "segments": [
+              { "ja": "<ruby>友達<rt>ともだち</rt></ruby>", "romaji": "tomodachi" },
+              { "ja": "の", "romaji": "no" },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+              { "ja": "です。", "romaji": "desu." }
+            ],
+            "error_index": 0,
+            "corrections": [
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>友達<rt>ともだち</rt></ruby>", "romaji": "Tanaka-san no tomodachi", "correct": true },
+              { "ja": "<ruby>友達<rt>ともだち</rt></ruby>は<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "tomodachi wa Tanaka-san", "correct": false },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>友達<rt>ともだち</rt></ruby>", "romaji": "Tanaka-san wa tomodachi", "correct": false },
+              { "ja": "の<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "no Tanaka-san", "correct": false }
+            ],
+            "explanation": "El referente principal («el amigo») debe ir detrás de の: 田中さんの友達."
+          },
+          {
+            "type": "scramble",
+            "es": "María es estudiante de la Universidad de Tokio.",
+            "expected": [
+              { "key": "maria", "ja": "マリアさん", "romaji": "Maria-san" },
+              { "key": "wa", "ja": "は", "romaji": "wa" },
+              { "key": "toukyou", "ja": "<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>", "romaji": "Toukyou daigaku" },
+              { "key": "no", "ja": "の", "romaji": "no" },
+              { "key": "gakusei", "ja": "<ruby>学生<rt>がくせい</rt></ruby>", "romaji": "gakusei" },
+              { "key": "desu", "ja": "です。", "romaji": "desu." }
+            ],
+            "distractors": [
+              { "key": "dewa", "ja": "ではありません。", "romaji": "dewa arimasen." }
+            ],
+            "explanation": "La institución (東京大学) va antes de の y la persona/rol (学生) después."
+          },
+          {
+            "type": "scramble",
+            "es": "Es el libro de japonés del profesor. (Encadenando dos の)",
+            "expected": [
+              { "key": "sensei", "ja": "<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "sensei" },
+              { "key": "no1", "ja": "の", "romaji": "no" },
+              { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>", "romaji": "nihongo" },
+              { "key": "no2", "ja": "の", "romaji": "no" },
+              { "key": "hon", "ja": "<ruby>本<rt>ほん</rt></ruby>", "romaji": "hon" },
+              { "key": "desu", "ja": "です。", "romaji": "desu." }
+            ],
+            "distractors": [
+              { "key": "wa", "ja": "は", "romaji": "wa" }
+            ],
+            "explanation": "Se encadena de lo más general a lo más concreto: [del profesor] の [de japonés] の [libro] です."
+          }
         ]
       },
       {
-        "theme_id": "g_tema_1_3",
-        "theme_title": "Adjetivos tipo NA (な)",
-        "status": "locked",
+        "theme_id": "n5_b1_t3",
+        "theme_title": "3. Partícula も (También / Tampoco)",
         "theory": {
-          "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> [Adj-NA] <span class='color-verbo'>ではありません</span>",
-          "explanation": "Los adjetivos tipo NA (como しずか - tranquilo) son diferentes: se comportan exactamente igual que los sustantivos. Para negarlos, NO usas 'kunai', usas ではありません (dewa arimasen). La 'na' solo aparece cuando se pegan a un sustantivo.",
+          "formula": "<span class='color-sujeto'>[Sujeto B]</span> <span class='color-particula'>も</span> <span class='color-objeto'>[Mismo estado]</span> <span class='color-verbo'>です / じゃないです</span>",
+          "explanation": "<p>La partícula <b>も (mo)</b> significa «también» (en afirmativa) o «tampoco» (en negativa) cuando se cumple exactamente lo mismo que se acaba de decir sobre otra persona o cosa.</p><p>Regla de oro: <b>も sustituye por completo a は</b>. Nunca se ponen juntas.</p><p>• A: <ruby>私<rt>わたし</rt></ruby><b>は</b><ruby>学生<rt>がくせい</rt></ruby>です。(Yo soy estudiante.)<br>• B: <ruby>私<rt>わたし</rt></ruby><b>も</b><ruby>学生<rt>がくせい</rt></ruby>です。(Yo <b>también</b> soy estudiante.)</p><p>Con negación funciona igual y se traduce como «tampoco»:<br>• <ruby>田中<rt>たなか</rt></ruby>さん<b>も</b><ruby>先生<rt>せんせい</rt></ruby>じゃないです。(El Sr. Tanaka <b>tampoco</b> es profesor.)</p>",
+          "common_trap": "Jamás escribas <s>はも</s> ni <s>もは</s>. Si pones <b>も</b>, la partícula <b>は</b> desaparece. Además, no uses <b>も</b> si el segundo sujeto tiene una cualidad diferente a la del primero.",
           "examples": [
             {
-              "ja": "ここは<ruby>静<rt>しず</rt></ruby>かです。",
-              "romaji": "Koko wa shizuka desu.",
-              "es": "Aquí es tranquilo."
+              "ja": "<ruby>私<rt>わたし</rt></ruby>もスペイン<ruby>人<rt>じん</rt></ruby>です。",
+              "romaji": "Watashi mo supeinjin desu.",
+              "es": "Yo también soy español."
             },
             {
-              "ja": "ここは<ruby>静<rt>しず</rt></ruby>かではありません。",
-              "romaji": "Koko wa shizuka dewa arimasen.",
-              "es": "Aquí no es tranquilo."
+              "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんも<ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+              "romaji": "Yamada-san mo kaishain desu.",
+              "es": "El Sr. Yamada también es empleado de empresa."
+            },
+            {
+              "ja": "<ruby>私<rt>わたし</rt></ruby>も<ruby>学生<rt>がくせい</rt></ruby>ではありません。",
+              "romaji": "Watashi mo gakusei dewa arimasen.",
+              "es": "Yo tampoco soy estudiante."
             }
           ]
         },
         "exercises": [
-            {
-                "type": "cloze",
-                "es": "El profesor no es amable (Shinsetsu).",
-                "ja_template": "先生 は 親切 [?]。",
-                "expected": "ではありません",
-                "distractors": ["くないです", "です", "くない"]
-            },
-            {
-                "type": "scramble",
-                "es": "La habitación no es tranquila.",
-                "expected": ["部屋", "は", "静か", "ではありません"],
-                "distractors": ["くない", "です"]
-            }
+          {
+            "type": "dialogue",
+            "context": "Dos estudiantes se conocen en clase",
+            "a_ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>です。",
+            "a_romaji": "Watashi wa gakusei desu.",
+            "a_es": "Yo soy estudiante.",
+            "b_ja": "<ruby>私<rt>わたし</rt></ruby>[?]<ruby>学生<rt>がくせい</rt></ruby>です。",
+            "b_romaji": "Watashi [?] gakusei desu.",
+            "b_es": "Yo también soy estudiante.",
+            "options": [
+              { "ja": "も", "romaji": "mo", "correct": true },
+              { "ja": "は", "romaji": "wa", "correct": false },
+              { "ja": "はも", "romaji": "wa mo", "correct": false },
+              { "ja": "の", "romaji": "no", "correct": false }
+            ],
+            "explanation": "Al compartir la misma condición (学生), は se sustituye por も."
+          },
+          {
+            "type": "dialogue",
+            "context": "Hablando de profesiones (fíjate si coinciden o NO)",
+            "a_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>です。",
+            "a_romaji": "Tanaka-san wa sensei desu.",
+            "a_es": "El Sr. Tanaka es profesor.",
+            "b_ja": "<ruby>私<rt>わたし</rt></ruby>[?]<ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+            "b_romaji": "Watashi [?] kaishain desu.",
+            "b_es": "Yo soy empleado de empresa.",
+            "options": [
+              { "ja": "は", "romaji": "wa", "correct": true },
+              { "ja": "も", "romaji": "mo", "correct": false },
+              { "ja": "の", "romaji": "no", "correct": false },
+              { "ja": "もは", "romaji": "mo wa", "correct": false }
+            ],
+            "explanation": "¡Ojo! Como la profesión es distinta (先生 vs 会社員), NO puedes usar も; debes usar は."
+          },
+          {
+            "type": "dialogue",
+            "context": "Negación compartida («tampoco»)",
+            "a_ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>日本人<rt>にほんじん</rt></ruby>じゃないです。",
+            "a_romaji": "Watashi wa nihonjin janai desu.",
+            "a_es": "Yo no soy japonés.",
+            "b_ja": "マリアさん[?]<ruby>日本人<rt>にほんじん</rt></ruby>じゃないです。",
+            "b_romaji": "Maria-san [?] nihonjin janai desu.",
+            "b_es": "María tampoco es japonesa.",
+            "options": [
+              { "ja": "も", "romaji": "mo", "correct": true },
+              { "ja": "は", "romaji": "wa", "correct": false },
+              { "ja": "の", "romaji": "no", "correct": false },
+              { "ja": "では", "romaji": "dewa", "correct": false }
+            ],
+            "explanation": "も funciona igual en frases negativas y equivale a «tampoco»."
+          },
+          {
+            "type": "transform",
+            "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+            "base_romaji": "Tanaka-san wa kaishain desu.",
+            "base_es": "El Sr. Tanaka es empleado de empresa.",
+            "instruction": "Di que el Sr. Yamada TAMBIÉN es empleado de empresa",
+            "options": [
+              { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんも<ruby>会社員<rt>かいしゃいん</rt></ruby>です。", "romaji": "Yamada-san mo kaishain desu.", "correct": true },
+              { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんはも<ruby>会社員<rt>かいしゃいん</rt></ruby>です。", "romaji": "Yamada-san wa mo kaishain desu.", "correct": false },
+              { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんもは<ruby>会社員<rt>かいしゃいん</rt></ruby>です。", "romaji": "Yamada-san mo wa kaishain desu.", "correct": false },
+              { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんの<ruby>会社員<rt>かいしゃいん</rt></ruby>もです。", "romaji": "Yamada-san no kaishain mo desu.", "correct": false }
+            ],
+            "explanation": "も reemplaza completamente a は después del sujeto (山田さんも)."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "Yo también soy español.",
+            "segments": [
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+              { "ja": "もは", "romaji": "mo wa" },
+              { "ja": "スペイン<ruby>人<rt>じん</rt></ruby>", "romaji": "supeinjin" },
+              { "ja": "です。", "romaji": "desu." }
+            ],
+            "error_index": 1,
+            "corrections": [
+              { "ja": "も", "romaji": "mo", "correct": true },
+              { "ja": "はも", "romaji": "wa mo", "correct": false },
+              { "ja": "の", "romaji": "no", "correct": false },
+              { "ja": "では", "romaji": "dewa", "correct": false }
+            ],
+            "explanation": "は y も jamás van juntas. Al añadir も, eliminas は."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "Esto también es mi libro.",
+            "segments": [
+              { "ja": "これ", "romaji": "kore" },
+              { "ja": "は", "romaji": "wa" },
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>", "romaji": "watashi no hon" },
+              { "ja": "もです。", "romaji": "mo desu." }
+            ],
+            "error_index": 3,
+            "corrections": [
+              { "ja": "です。(y cambiar は por も → これも)", "romaji": "desu. (kore mo)", "correct": true },
+              { "ja": "もじゃないです。", "romaji": "mo janai desu.", "correct": false },
+              { "ja": "のです。", "romaji": "no desu.", "correct": false },
+              { "ja": "はもです。", "romaji": "wa mo desu.", "correct": false }
+            ],
+            "explanation": "も siempre va pegado al sustantivo al que se aplica («esto también» = これも), nunca antes de です."
+          },
+          {
+            "type": "dialogue",
+            "context": "Señalando dos libros sobre la mesa",
+            "a_ja": "これは<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>です。",
+            "a_romaji": "Kore wa nihongo no hon desu.",
+            "a_es": "Este es un libro de japonés.",
+            "b_ja": "それ[?]<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>ですか。",
+            "b_romaji": "Sore [?] nihongo no hon desu ka.",
+            "b_es": "¿Ese también es un libro de japonés?",
+            "options": [
+              { "ja": "も", "romaji": "mo", "correct": true },
+              { "ja": "は", "romaji": "wa", "correct": false },
+              { "ja": "の", "romaji": "no", "correct": false },
+              { "ja": "はも", "romaji": "wa mo", "correct": false }
+            ],
+            "explanation": "Preguntamos si «ese también» (それも) es un libro de japonés."
+          },
+          {
+            "type": "transform",
+            "base_ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>ではありません。",
+            "base_romaji": "Watashi wa sensei dewa arimasen.",
+            "base_es": "Yo no soy profesor.",
+            "instruction": "Di que el Sr. Tanaka TAMPOCO es profesor (formal)",
+            "options": [
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんも<ruby>先生<rt>せんせい</rt></ruby>ではありません。", "romaji": "Tanaka-san mo sensei dewa arimasen.", "correct": true },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>もではありません。", "romaji": "Tanaka-san wa sensei mo dewa arimasen.", "correct": false },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんも<ruby>先生<rt>せんせい</rt></ruby>です。", "romaji": "Tanaka-san mo sensei desu.", "correct": false },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんはも<ruby>先生<rt>せんせい</rt></ruby>ではありません。", "romaji": "Tanaka-san wa mo sensei dewa arimasen.", "correct": false }
+            ],
+            "explanation": "Sujeto + も + Sustantivo + ではありません expresa «tampoco es...» en registro formal."
+          },
+          {
+            "type": "scramble",
+            "es": "El Sr. Yamada también es amigo de María.",
+            "expected": [
+              { "key": "yamada", "ja": "<ruby>山田<rt>やまだ</rt></ruby>さん", "romaji": "Yamada-san" },
+              { "key": "mo", "ja": "も", "romaji": "mo" },
+              { "key": "maria", "ja": "マリアさん", "romaji": "Maria-san" },
+              { "key": "no", "ja": "の", "romaji": "no" },
+              { "key": "tomodachi", "ja": "<ruby>友達<rt>ともだち</rt></ruby>", "romaji": "tomodachi" },
+              { "key": "desu", "ja": "です。", "romaji": "desu." }
+            ],
+            "distractors": [
+              { "key": "wa", "ja": "は", "romaji": "wa" }
+            ],
+            "explanation": "Combina も (sustituyendo a は) con el orden inverso de の: マリアさんの友達."
+          },
+          {
+            "type": "scramble",
+            "es": "Ese bolígrafo tampoco es mío. (Conversación educada)",
+            "expected": [
+              { "key": "sono", "ja": "そのペン", "romaji": "sono pen" },
+              { "key": "mo", "ja": "も", "romaji": "mo" },
+              { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+              { "key": "no", "ja": "の", "romaji": "no" },
+              { "key": "janai", "ja": "じゃないです。", "romaji": "janai desu." }
+            ],
+            "distractors": [
+              { "key": "wa", "ja": "は", "romaji": "wa" },
+              { "key": "desu", "ja": "です。", "romaji": "desu." }
+            ],
+            "explanation": "Aquí unes las 3 reglas del Bloque 1: も (tampoco) + 私の (mío) + じゃないです (negación educada)."
+          }
         ]
       },
       {
-        "theme_id": "g_tema_1_4",
-        "theme_title": "Demostrativos (Kosoado)",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-objeto'>これ / それ / あれ</span> <span class='color-particula'>は</span>",
-          "explanation": "Kore (Esto - cerca de ti), Sore (Eso - cerca del otro), Are (Aquello - lejos de ambos). Si quieres apuntar a un sustantivo (Este libro), cambian a Kono, Sono, Ano + Sustantivo.",
-          "examples": [
-            {
-              "ja": "これはペンです。",
-              "romaji": "Kore wa pen desu.",
-              "es": "Esto es un bolígrafo."
-            },
-            {
-              "ja": "その<ruby>本<rt>ほん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いです。",
-              "romaji": "Sono hon wa takai desu.",
-              "es": "Ese libro es caro."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "scramble",
-                "es": "Esto es un coche.",
-                "expected": ["これ", "は", "車", "です"],
-                "distractors": ["この", "それ"]
-            },
-            {
-                "type": "cloze",
-                "es": "Ese libro (cerca de ti) es caro.",
-                "ja_template": "[?] 本 は 高い です。",
-                "expected": "その",
-                "distractors": ["それ", "この", "あの"]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_1_5",
-        "theme_title": "Partículas de conexión",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-sujeto'>[A]</span> <span class='color-particula'>も</span> | <span class='color-sujeto'>[A]</span> <span class='color-particula'>と</span> <span class='color-sujeto'>[B]</span>",
-          "explanation": "も (Mo) significa 'también' y sustituye a 'wa'. <br>と (To) significa 'y' (solo para unir sustantivos). <br>の (No) marca propiedad, 'A no B' significa 'El B de A'.",
-          "examples": [
-            {
-              "ja": "<ruby>私<rt>わたし</rt></ruby>も<ruby>学生<rt>がくせい</rt></ruby>です。",
-              "romaji": "Watashi mo gakusei desu.",
-              "es": "Yo también soy estudiante."
-            },
-            {
-              "ja": "これは<ruby>私<rt>わたし</rt></ruby>のペンです。",
-              "romaji": "Kore wa watashi no pen desu.",
-              "es": "Este es mi bolígrafo (El bolígrafo de mí)."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "cloze",
-                "es": "Yo también soy español.",
-                "ja_template": "私 [?] スペイン人 です。",
-                "expected": "も",
-                "distractors": ["は", "と", "の"]
-            },
-            {
-                "type": "cloze",
-                "es": "El coche del Sr. Tanaka.",
-                "ja_template": "田中さん [?] 車",
-                "expected": "の",
-                "distractors": ["は", "と", "も"]
-            }
-        ]
-      },
-      {
-        "theme_id": "cp_g_01",
+        "theme_id": "n5_b1_cp",
         "type": "checkpoint",
         "theme_title": "Examen: Bloque 1",
-        "requires_count": 5,
         "items": [
-           {
-                "type": "scramble",
-                "es": "Ese coche (lejos) no es nuevo.",
-                "expected": ["あの", "車", "は", "新しくない", "です"],
-                "distractors": ["あれ", "ではありません", "が"]
-            },
-            {
-                "type": "cloze",
-                "es": "La habitación del profesor no es tranquila.",
-                "ja_template": "先生 [?] 部屋 は 静か ではありません。",
-                "expected": "の",
-                "distractors": ["が", "を", "に", "で"]
-            },
-            {
-                 "type": "reading_comprehension",
-                 "ja_text": "<ruby>私<rt>わたし</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>は<ruby>田中<rt>たなか</rt></ruby>です。<ruby>学生<rt>がくせい</rt></ruby>ではありません。<ruby>会社員<rt>かいしゃいん</rt></ruby>です。その<ruby>車<rt>くるま</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>のです。<ruby>新<rt>あたら</rt></ruby>しくないですが、とても<ruby>速<rt>はや</rt></ruby>いです。",
-                 "romaji_support": "Watashi no namae wa Tanaka desu. Gakusei dewa arimasen. Kaishain desu. Sono kuruma wa watashi no desu. Atarashikunai desu ga, totemo hayai desu.",
-                 "questions": [
-                     {
-                         "question": "¿Cuál es la profesión de Tanaka?",
-                         "options": ["Estudiante", "Profesor", "Empleado de empresa (会社員)"],
-                         "expected": "Empleado de empresa (会社員)"
-                     },
-                     {
-                         "question": "¿De quién es el coche del que habla?",
-                         "options": ["Del profesor.", "Suyo (de Tanaka).", "No se sabe."],
-                         "expected": "Suyo (de Tanaka)."
-                     },
-                     {
-                         "question": "¿Cómo describe Tanaka su coche?",
-                         "options": ["Es nuevo y rápido.", "No es nuevo, pero es rápido.", "No es rápido, pero es nuevo."],
-                         "expected": "No es nuevo, pero es rápido."
-                     }
-                 ]
-            }
-        ]
-      }
-    ]
-  },
-{
-    "block_id": "g_block_02",
-    "block_title": "Bloque 2: El Motor de la Acción",
-    "themes": [
-      {
-        "theme_id": "g_tema_2_1",
-        "theme_title": "Los 3 Grupos de Verbos",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>G1: -u</span> | <span class='color-verbo'>G2: -iru/-eru</span> | <span class='color-verbo'>G3: Irreg.</span>",
-          "explanation": "Para poder conjugar en japonés, primero debes saber a qué grupo pertenece el verbo en su forma de diccionario. G1 (Godan) termina en cualquier sílaba 'u'. G2 (Ichidan) termina siempre en 'iru' o 'eru'. G3 (Irregulares) solo son dos: する (hacer) y くる (venir).",
-          "examples": [
-            {
-              "ja": "<ruby>飲<rt>の</rt></ruby>む",
-              "romaji": "nomu (Termina en 'mu' -> G1)",
-              "es": "Beber"
-            },
-            {
-              "ja": "<ruby>食<rt>た</rt></ruby>べる",
-              "romaji": "taberu (Termina en 'eru' -> G2)",
-              "es": "Comer"
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "classifier",
-                "instruction": "Clasifica el verbo en su grupo correspondiente",
-                "categories": ["Grupo 1 (Godan)", "Grupo 2 (Ichidan)", "Grupo 3 (Irregular)"],
-                "items": [
-                    { "word": "行く (iku)", "expected": "Grupo 1 (Godan)", "rule": "Termina en 'ku'. No es 'iru' ni 'eru', así que es Grupo 1." },
-                    { "word": "食べる (taberu)", "expected": "Grupo 2 (Ichidan)", "rule": "Termina con sonido 'e' seguido de 'ru' (be-ru). Es Ichidan." },
-                    { "word": "する (suru)", "expected": "Grupo 3 (Irregular)", "rule": "¡El verbo hacer es el irregular por excelencia! Pertenece al Grupo 3." },
-                    { "word": "飲む (nomu)", "expected": "Grupo 1 (Godan)", "rule": "Termina en 'mu'. Al no terminar en 'ru', es automáticamente Grupo 1." },
-                    { "word": "見る (miru)", "expected": "Grupo 2 (Ichidan)", "rule": "Termina en sonido 'i' seguido de 'ru' (mi-ru). Es Ichidan." }
-                ]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_2_2",
-        "theme_title": "Presente Formal (〜ます)",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> <span class='color-objeto'>[Objeto]</span> <span class='color-particula'>を</span> <span class='color-verbo'>V-ます / ません</span>",
-          "explanation": "La forma MASU (ます) indica presente/futuro formal. Para el negativo se usa MASEN (ません).<br><br><b>Regla:</b><br>- G1: Cambia el sonido 'u' final por 'i' (iku -> iki) + masu.<br>- G2: Quita 'ru' (taberu -> tabe) + masu.<br>- G3: suru -> shimasu, kuru -> kimasu.",
-          "examples": [
-            {
-              "ja": "<ruby>私<rt>わたし</rt></ruby>はリンゴを<ruby>食<rt>た</rt></ruby>べます。",
-              "romaji": "Watashi wa ringo o tabemasu.",
-              "es": "Yo como una manzana."
-            },
-            {
-              "ja": "お<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みません。",
-              "romaji": "Osake o nomimasen.",
-              "es": "No bebo alcohol."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "cloze",
-                "es": "Yo leo un libro.",
-                "ja_template": "私 は 本 を 読み[?]。",
-                "expected": "ます",
-                "distractors": ["ません", "です", "む"]
-            },
-            {
-                "type": "classifier",
-                "instruction": "Identifica si la oración es afirmativa o negativa",
-                "categories": ["Afirmativa (masu)", "Negativa (masen)"],
-                "items": [
-                    { "word": "行きます", "expected": "Afirmativa (masu)", "rule": "Termina en ます." },
-                    { "word": "食べません", "expected": "Negativa (masen)", "rule": "Termina en ません." },
-                    { "word": "見ます", "expected": "Afirmativa (masu)", "rule": "Termina en ます." }
-                ]
-            },
-            {
-                "type": "scramble",
-                "es": "No bebo agua.",
-                "expected": ["水", "を", "飲みません"],
-                "distractors": ["は", "飲みます"]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_2_3",
-        "theme_title": "Pasado Formal (〜ました)",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>V-ました / ませんでした</span>",
-          "explanation": "Para hablar en pasado formal, cambiamos ます por <b>ました</b> (mashita). Para el negativo en pasado, usamos <b>ませんでした</b> (masen deshita).",
-          "examples": [
-            {
-              "ja": "きのう、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました。",
-              "romaji": "Kinou, eiga o mimashita.",
-              "es": "Ayer, vi una película."
-            },
-            {
-              "ja": "なにも<ruby>食<rt>た</rt></ruby>べませんでした。",
-              "romaji": "Nani mo tabemasen deshita.",
-              "es": "No comí nada."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "cloze",
-                "es": "Ayer fui a Kioto.",
-                "ja_template": "きのう、京都 へ 行き[?]。",
-                "expected": "ました",
-                "distractors": ["ます", "ませんでした", "ません"]
-            },
-            {
-                "type": "scramble",
-                "es": "No vi la televisión.",
-                "expected": ["テレビ", "を", "見ませんでした"],
-                "distractors": ["見ました", "です"]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_2_4",
-        "theme_title": "Invitaciones y Propuestas",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>V-ませんか / V-ましょう</span>",
-          "explanation": "Para invitar a alguien, usa la forma negativa interrogativa <b>ませんか</b> (masen ka) que significa '¿No te gustaría...?'. Para proponer hacer algo juntos, usa <b>ましょう</b> (mashou) que significa '¡Hagamos...! / Let's...'.",
-          "examples": [
-            {
-              "ja": "お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みませんか。",
-              "romaji": "Ocha o nomimasen ka.",
-              "es": "¿No te gustaría beber té verde?"
-            },
-            {
-              "ja": "はい、<ruby>飲<rt>の</rt></ruby>みましょう。",
-              "romaji": "Hai, nomimashou.",
-              "es": "Sí, ¡bebamos!"
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "cloze",
-                "es": "¿No te gustaría ir al cine?",
-                "ja_template": "映画 へ 行き[?]。",
-                "expected": "ませんか",
-                "distractors": ["ましょう", "ますか", "ましたか"]
-            },
-            {
-                "type": "scramble",
-                "es": "¡Comamos sushi!",
-                "expected": ["お寿司", "を", "食べましょう"],
-                "distractors": ["食べませんか", "が"]
-            }
-        ]
-      },
-      {
-        "theme_id": "cp_g_02",
-        "type": "checkpoint",
-        "theme_title": "Examen: Bloque 2",
-        "requires_count": 4,
-        "items": [
-           {
-                "type": "scramble",
-                "es": "Ayer no fui al parque.",
-                "expected": ["きのう", "公園", "へ", "行きませんでした"],
-                "distractors": ["行きました", "は", "が"]
-            },
-            {
-                "type": "cloze",
-                "es": "¿No te gustaría beber café?",
-                "ja_template": "コーヒー を 飲み[?]。",
-                "expected": "ませんか",
-                "distractors": ["ましょう", "ます", "ました"]
-            },
-            {
-                 "type": "reading_comprehension",
-                 "ja_text": "きのう、<ruby>山田<rt>やまだ</rt></ruby>さんとレストランへ<ruby>行<rt>い</rt></ruby>きました。お<ruby>寿司<rt>すし</rt></ruby>を<ruby>食<rt>た</rt></ruby>べました。おいしかったです。でも、お<ruby>酒<rt>さけ</rt></ruby>は<ruby>飲<rt>の</rt></ruby>みませんでした。あした、また<ruby>山田<rt>やまだ</rt></ruby>さんと<ruby>行<rt>い</rt></ruby>きます。",
-                 "romaji_support": "Kinou, Yamada-san to resutoran e ikimashita. Osushi o tabemashita. Oishikatta desu. Demo, osake wa nomimasen deshita. Ashita, mata Yamada-san to ikimasu.",
-                 "questions": [
-                     {
-                         "question": "¿Qué comieron en el restaurante?",
-                         "options": ["Sushi", "Carne", "Pescado asado"],
-                         "expected": "Sushi"
-                     },
-                     {
-                         "question": "¿Bebieron alcohol?",
-                         "options": ["Sí.", "No.", "No se sabe."],
-                         "expected": "No."
-                     },
-                     {
-                         "question": "¿Qué van a hacer mañana?",
-                         "options": ["Ir otra vez con Yamada.", "Ir solos.", "No hacer nada."],
-                         "expected": "Ir otra vez con Yamada."
-                     }
-                 ]
-            }
-        ]
-      }
-    ]
-  },
-  {
-    "block_id": "g_block_midterm",
-    "block_title": "EVALUACIÓN: Mitad de Nivel N5",
-    "themes": [
-      {
-        "theme_id": "cp_g_midterm",
-        "type": "global_exam",
-        "theme_title": "Simulacro: Bloques 1 y 2",
-        "status": "locked",
-        "requires_count": 0,
-        "exam_config": {
-            "source_blocks": ["g_block_01", "g_block_02"],
-            "total_questions": 12
-        },
-        "theory": {
-            "formula": "<span class='color-objeto'>[ SIMULACRO ALEATORIO ]</span>",
-            "explanation": "Has llegado a la mitad del nivel N5. Este examen generará 12 preguntas al azar de los Bloques 1 y 2. Debes conseguir el 100% para demostrar que dominas la cópula, los adjetivos y los tiempos formales de los verbos antes de enfrentarte a la Forma TE.",
-            "examples": []
-        },
-        "exercises": []
-      }
-    ]
-  },
-  {
-    "block_id": "g_block_03",
-    "block_title": "Bloque 3: La Forma TE",
-    "themes": [
-      {
-        "theme_id": "g_tema_3_1",
-        "theme_title": "Reglas de la Forma TE",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>G1: -って, -んで, -いて...</span> | <span class='color-verbo'>G2: -て</span>",
-          "explanation": "La Forma TE conecta verbos y crea estructuras avanzadas. <br><br><b>Grupo 2:</b> Quita 'masu' y pon 'te' (tabe-te).<br><b>Grupo 3:</b> shimasu -> shite, kimasu -> kite.<br><b>Grupo 1 (La regla dura):</b> Depende de la sílaba antes de masu:<br>- i, chi, ri -> って (tte)<br>- mi, bi, ni -> んで (nde)<br>- ki -> いて (ite) / gi -> いで (ide)<br><i>*Excepción: ikimasu (ir) -> itte.</i>",
-          "examples": [
-            {
-              "ja": "見ます -> <ruby>見<rt>み</rt></ruby>て",
-              "romaji": "mimasu -> mite",
-              "es": "Mirar (G2: directo a 'te')"
-            },
-            {
-              "ja": "飲みます -> <ruby>飲<rt>の</rt></ruby>んで",
-              "romaji": "nomimasu -> nonde",
-              "es": "Beber (G1: 'mi' cambia a 'nde')"
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "classifier",
-                "instruction": "Clasifica cómo termina la Forma TE de estos verbos del Grupo 1",
-                "categories": ["-って (tte)", "-んで (nde)", "-いて/いで (ite/ide)"],
-                "items": [
-                    { "word": "買います (kai-masu)", "expected": "-って (tte)", "rule": "Termina en 'i', por lo que cambia a 'tte' (katte)." },
-                    { "word": "読みます (yomi-masu)", "expected": "-んで (nde)", "rule": "Termina en 'mi', por lo que cambia a 'nde' (yonde)." },
-                    { "word": "聞きます (kiki-masu)", "expected": "-いて/いで (ite/ide)", "rule": "Termina en 'ki', por lo que cambia a 'ite' (kiite)." },
-                    { "word": "待ちます (machi-masu)", "expected": "-って (tte)", "rule": "Termina en 'chi', por lo que cambia a 'tte' (matte)." }
-                ]
-            },
-            {
-                "type": "forge",
-                "instruction": "Forja la Forma TE correcta",
-                "es": "Beber (nomimasu)",
-                "base": "の",
-                "expected": "んで",
-                "options": ["って", "んで", "いて", "て"]
-            },
-            {
-                "type": "forge",
-                "instruction": "Forja la Forma TE correcta",
-                "es": "Comer (tabemasu - G2)",
-                "base": "たべ",
-                "expected": "て",
-                "options": ["って", "んで", "いて", "て"]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_3_2",
-        "theme_title": "Peticiones (〜てください)",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>[V-Forma TE]</span> <span class='color-verbo'>ください</span>",
-          "explanation": "Al añadir ください (kudasai) después de un verbo en Forma TE, estás haciendo una petición formal amable: 'Por favor, haz [X]'.",
-          "examples": [
-            {
-              "ja": "ちょっと<ruby>待<rt>ま</rt></ruby>ってください。",
-              "romaji": "Chotto matte kudasai.",
-              "es": "Por favor, espere un momento."
-            },
-            {
-              "ja": "この<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでください。",
-              "romaji": "Kono hon o yonde kudasai.",
-              "es": "Por favor, lea este libro."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "scramble",
-                "es": "Por favor, coma sushi.",
-                "expected": ["お寿司", "を", "食べて", "ください"],
-                "distractors": ["は", "て"]
-            },
-            {
-                "type": "cloze",
-                "es": "Por favor, mire esto.",
-                "ja_template": "これ を 見[?] ください。",
-                "expected": "て",
-                "distractors": ["って", "んで", "いて"]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_3_3",
-        "theme_title": "Acciones en curso (〜ています)",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>[V-Forma TE]</span> <span class='color-verbo'>います</span>",
-          "explanation": "La Forma TE + います (imasu) equivale al gerundio en español ('estoy comiendo'). También se usa para estados continuos (ej. 'estar casado' o 'vivir en un lugar').",
-          "examples": [
-            {
-              "ja": "今、<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べています。",
-              "romaji": "Ima, hirugohan o tabete imasu.",
-              "es": "Ahora estoy comiendo el almuerzo."
-            },
-            {
-              "ja": "<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。",
-              "romaji": "Toukyou ni sunde imasu.",
-              "es": "Vivo (estoy viviendo) en Tokio."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "cloze",
-                "es": "Ahora estoy leyendo un libro.",
-                "ja_template": "今、本 を 読んで [?]。",
-                "expected": "います",
-                "distractors": ["ください", "あります", "です"]
-            },
-            {
-                "type": "scramble",
-                "es": "Estoy bebiendo café.",
-                "expected": ["コーヒー", "を", "飲んで", "います"],
-                "distractors": ["飲んでください", "が"]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_3_4",
-        "theme_title": "Secuencias de acción",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>[V1-Forma TE]</span>、 <span class='color-verbo'>[V2-ます]</span>",
-          "explanation": "Para decir 'Hago A y luego hago B', pones el primer verbo en Forma TE y el último verbo en la forma y tiempo normal (masu/mashita). El último verbo decide el tiempo de toda la frase.",
-          "examples": [
-            {
-              "ja": "<ruby>朝<rt>あさ</rt></ruby>ごはんでパンを<ruby>食<rt>た</rt></ruby>べて、コーヒーを<ruby>飲<rt>の</rt></ruby>みます。",
-              "romaji": "Asagohan de pan o tabete, koohii o nomimasu.",
-              "es": "Para desayunar como pan y (luego) bebo café."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "cloze",
-                "es": "Ayer compré un libro y volví a casa.",
-                "ja_template": "きのう、本 を 買っ[?]、 家 へ 帰りました。",
-                "expected": "て",
-                "distractors": ["ます", "ました", "で"]
-            },
-            {
-                "type": "scramble",
-                "es": "Me levanto a las 7 y voy a la escuela.",
-                "expected": ["７時", "に", "起きて、", "学校", "へ", "行きます"],
-                "distractors": ["起きます", "で"]
-            }
-        ]
-      },
-      {
-        "theme_id": "cp_g_03",
-        "type": "checkpoint",
-        "theme_title": "Examen: Bloque 3",
-        "requires_count": 4,
-        "items": [
-           {
-                "type": "forge",
-                "instruction": "Forja la Forma TE correcta",
-                "es": "Hablar (hanashimasu)",
-                "base": "はな",
-                "expected": "して",
-                "options": ["して", "って", "んで", "いて"]
-            },
-            {
-                "type": "scramble",
-                "es": "Por favor, beba agua.",
-                "expected": ["お水", "を", "飲んで", "ください"],
-                "distractors": ["飲みます", "は"]
-            },
-            {
-                 "type": "reading_comprehension",
-                 "image": "https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=600&auto=format&fit=crop",
-                 "ja_text": "<ruby>毎朝<rt>まいあさ</rt></ruby>６<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、コーヒーを<ruby>飲<rt>の</rt></ruby>みます。それから、<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>会社<rt>かいしゃ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>今<rt>いま</rt></ruby>、<ruby>会社<rt>かいしゃ</rt></ruby>でレポートを<ruby>書<rt>か</rt></ruby>いています。",
-                 "romaji_support": "Maiasa rokuji ni okite, koohii o nomimasu. Sorekara, densha de kaisha e ikimasu. Ima, kaisha de repooto o kaite imasu.",
-                 "questions": [
-                     {
-                         "question": "¿Qué hace justo después de levantarse?",
-                         "options": ["Va a la empresa.", "Bebe café.", "Escribe un informe."],
-                         "expected": "Bebe café."
-                     },
-                     {
-                         "question": "¿Qué está haciendo en este preciso momento (今)?",
-                         "options": ["Escribiendo un informe.", "Bebiendo café.", "Viajando en tren."],
-                         "expected": "Escribiendo un informe."
-                     }
-                 ]
-            }
-        ]
-      }
-    ]
-  },
-  {
-    "block_id": "g_block_04",
-    "block_title": "Bloque 4: Permisos, Prohibiciones y Deseos",
-    "themes": [
-      {
-        "theme_id": "g_tema_4_1",
-        "theme_title": "Pedir Permiso",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>[V-Forma TE]</span> <span class='color-particula'>も</span> <span class='color-verbo'>いいですか</span>",
-          "explanation": "Para pedir permiso para hacer algo, se usa el verbo en Forma TE seguido de 'mo ii desu ka' (literalmente: '¿Incluso si hago X, está bien?').",
-          "examples": [
-            {
-              "ja": "ここで<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってもいいですか。",
-              "romaji": "Koko de shashin o totte mo ii desu ka.",
-              "es": "¿Puedo hacer fotos aquí?"
-            },
-            {
-              "ja": "はい、いいですよ。",
-              "romaji": "Hai, ii desu yo.",
-              "es": "Sí, está bien. (Respuesta positiva)"
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "scramble",
-                "es": "¿Puedo sentarme aquí?",
-                "expected": ["ここ", "に", "座って", "も", "いいですか"],
-                "distractors": ["は", "座ります"]
-            },
-            {
-                "type": "cloze",
-                "es": "¿Puedo ver la televisión?",
-                "ja_template": "テレビ を 見て [?] いいですか。",
-                "expected": "も",
-                "distractors": ["は", "が", "を"]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_4_2",
-        "theme_title": "Prohibiciones Fuertes",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>[V-Forma TE]</span> <span class='color-particula'>は</span> <span class='color-verbo'>いけません</span>",
-          "explanation": "Para indicar que algo está prohibido o que no se debe hacer bajo ninguna circunstancia, se usa la Forma TE seguida de 'wa ikemasen'.",
-          "examples": [
-            {
-              "ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>ってはいけません。",
-              "romaji": "Koko de tabako o sutte wa ikemasen.",
-              "es": "No debes fumar aquí."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "cloze",
-                "es": "No debes beber alcohol.",
-                "ja_template": "お酒 を 飲んで [?] いけません。",
-                "expected": "は",
-                "distractors": ["が", "も", "を"]
-            },
-            {
-                "type": "forge",
-                "instruction": "Construye la prohibición (No debes entrar)",
-                "es": "Entrar (hairimasu - G1)",
-                "base": "はい",
-                "expected": "ってはいけません",
-                "options": ["ってはいけません", "んでいいですか", "てはいいです", "てください"]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_4_3",
-        "theme_title": "Expresar Deseo",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>[V-raíz masu]</span> <span class='color-verbo'>たいです</span>",
-          "explanation": "Para decir 'Quiero hacer [X]', quita el 'masu' del verbo y añade 'tai desu' (ej. tabe-masu -> tabe-tai desu). ¡Importante! Esta forma se conjuga exactamente igual que un Adjetivo tipo I (negativo: takunai desu).",
-          "examples": [
-            {
-              "ja": "わたしは<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きたいです。",
-              "romaji": "Watashi wa nihon e ikitai desu.",
-              "es": "Quiero ir a Japón."
-            },
-            {
-              "ja": "なにも<ruby>食<rt>た</rt></ruby>べたくないです。",
-              "romaji": "Nani mo tabetakunai desu.",
-              "es": "No quiero comer nada."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "cloze",
-                "es": "No quiero beber agua.",
-                "ja_template": "水 を 飲み[?] です。",
-                "expected": "たくない",
-                "distractors": ["たい", "たくありません", "ません"]
-            },
-            {
-                "type": "scramble",
-                "es": "Quiero ver una película.",
-                "expected": ["映画", "を", "見たい", "です"],
-                "distractors": ["見ます", "たくない"]
-            }
-        ]
-      },
-      {
-        "theme_id": "g_tema_4_4",
-        "theme_title": "Movimiento con Propósito",
-        "status": "locked",
-        "theory": {
-          "formula": "<span class='color-verbo'>[V-raíz masu / Sust]</span> <span class='color-particula'>に</span> <span class='color-verbo'>行きます</span>",
-          "explanation": "Para expresar 'Voy a [hacer algo]', usa la raíz del verbo (sin masu) o un sustantivo de acción, añade la partícula に (ni) y el verbo de movimiento (ikimasu, kimasu, kaerimasu).",
-          "examples": [
-            {
-              "ja": "デパートへくつを<ruby>買<rt>か</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きます。",
-              "romaji": "Depaato e kutsu o kai ni ikimasu.",
-              "es": "Voy a los grandes almacenes a comprar zapatos."
-            },
-            {
-              "ja": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>勉強<rt>べんきょう</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました。",
-              "romaji": "Nihon e benkyou ni kimashita.",
-              "es": "Vine a Japón a estudiar."
-            }
-          ]
-        },
-        "exercises": [
-            {
-                "type": "cloze",
-                "es": "Voy a Tokio a jugar.",
-                "ja_template": "東京 へ 遊び [?] 行きます。",
-                "expected": "に",
-                "distractors": ["を", "が", "で"]
-            },
-            {
-                "type": "scramble",
-                "es": "Fui al restaurante a comer.",
-                "expected": ["レストラン", "へ", "食べ", "に", "行きました"],
-                "distractors": ["て", "食べます"]
-            }
-        ]
-      },
-      {
-        "theme_id": "cp_g_04",
-        "type": "checkpoint",
-        "theme_title": "Examen: Bloque 4",
-        "requires_count": 4,
-        "items": [
-            {
-                "type": "cloze",
-                "es": "¿Puedo leer este libro?",
-                "ja_template": "この 本 を [?] もいいですか。",
-                "expected": "読んで",
-                "distractors": ["読みて", "読み", "読む"]
-            },
-            {
-                "type": "scramble",
-                "es": "No quiero ir a la escuela.",
-                "expected": ["学校", "へ", "行き", "たくない", "です"],
-                "distractors": ["て", "いけません"]
-            },
-            {
-                 "type": "reading_comprehension",
-                 "image": "https://images.unsplash.com/photo-1528164344705-47542687000d?q=80&w=600&auto=format&fit=crop",
-                 "ja_text": "あした、<ruby>友<rt>とも</rt></ruby>だちと<ruby>海<rt>うみ</rt></ruby>へ<ruby>泳<rt>およ</rt></ruby>ぎに<ruby>行<rt>い</rt></ruby>きたいです。でも、<ruby>今日<rt>きょう</rt></ruby>は<ruby>風邪<rt>かぜ</rt></ruby>をひきましたから、<ruby>外<rt>そと</rt></ruby>へ<ruby>出<rt>で</rt></ruby>てはいけません。うちで<ruby>寝<rt>ね</rt></ruby>ます。",
-                 "romaji_support": "Ashita, tomodachi to umi e oyogi ni ikitai desu. Demo, kyou wa kaze o hikimashita kara, soto e dete wa ikemasen. Uchi de nemasu.",
-                 "questions": [
-                     {
-                         "question": "¿Qué desea hacer mañana?",
-                         "options": ["Ir a la playa a nadar con amigos.", "Ir al hospital.", "Dormir en casa."],
-                         "expected": "Ir a la playa a nadar con amigos."
-                     },
-                     {
-                         "question": "¿Por qué no puede salir de casa?",
-                         "options": ["Porque está lloviendo.", "Porque ha pillado un resfriado (風邪).", "Porque no quiere."],
-                         "expected": "Porque ha pillado un resfriado (風邪)."
-                     },
-                     {
-                         "question": "¿Qué significa \"出てはいけません\" en este contexto?",
-                         "options": ["No quiero salir.", "No debo salir.", "Voy a salir."],
-                         "expected": "No debo salir."
-                     }
-                 ]
-            }
-        ]
-      }
-    ]
-  },
-  {
-    "block_id": "g_block_final",
-    "block_title": "EVALUACIÓN FINAL JLPT N5",
-    "themes": [
-      {
-        "theme_id": "cp_g_final_random",
-        "type": "global_exam",
-        "theme_title": "Simulacro Aleatorio N5",
-        "status": "locked",
-        "requires_count": 0,
-        "exam_config": {
-            "source_blocks": ["g_block_01", "g_block_02", "g_block_03", "g_block_04"],
-            "total_questions": 20
-        },
-        "theory": {
-            "formula": "<span class='color-objeto'>[ RULETA DEL N5 ]</span>",
-            "explanation": "El simulacro definitivo. 20 preguntas extraídas al azar de todo el nivel N5. Pasarás de conjugar adjetivos a prohibiciones en cuestión de segundos. Entrena tu agilidad mental.",
-            "examples": []
-        },
-        "exercises": []
-      },
-      {
-        "theme_id": "cp_g_final_new",
-        "type": "checkpoint",
-        "theme_title": "Prueba de Maestría (Inédito)",
-        "status": "locked",
-        "requires_count": 1,
-        "items": [
-            {
-                "type": "scramble",
-                "es": "Ayer compré un libro, pero no lo leí.",
-                "expected": ["きのう、", "本", "を", "買って、", "読みませんでした"],
-                "distractors": ["読みます", "は"]
-            },
-            {
-                "type": "cloze",
-                "es": "No quiero beber té caliente.",
-                "ja_template": "熱い お茶 を [?] です。",
-                "expected": "飲みたくない",
-                "distractors": ["飲みたくないくない", "飲んで", "飲みません"]
-            },
-            {
-                "type": "forge",
-                "instruction": "Construye la prohibición (No debes hacer fotos)",
-                "es": "Hacer fotos (shashin o torimasu)",
-                "base": "と",
-                "expected": "ってはいけません",
-                "options": ["ってはいけません", "んではいけません", "てはいいです", "てください"]
-            },
-            {
-                 "type": "reading_comprehension",
-                 "ja_text": "<ruby>昨日<rt>きのう</rt></ruby>、デパートへ<ruby>新<rt>あたら</rt></ruby>しいかばんを<ruby>買<rt>か</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きました。でも、とても<ruby>高<rt>たか</rt></ruby>かったですから、<ruby>買<rt>か</rt></ruby>いませんでした。そして、レストランでラーメンを<ruby>食<rt>た</rt></ruby>べて、うちへ<ruby>帰<rt>かえ</rt></ruby>りました。<ruby>今日<rt>きょう</rt></ruby>は<ruby>疲<rt>つか</rt></ruby>れましたから、どこも<ruby>行<rt>い</rt></ruby>きたくないです。",
-                 "romaji_support": "Kinou, depaato e atarashii kaban o kai ni ikimashita. Demo, totemo takakatta desu kara, kaimasen deshita. Soshite, resutoran de raamen o tabete, uchi e kaerimashita. Kyou wa tsukaremashita kara, doko mo ikitakunai desu.",
-                 "questions": [
-                     {
-                         "question": "¿Por qué no compró el bolso nuevo?",
-                         "options": ["Porque era muy caro.", "Porque no le gustaba.", "Porque la tienda estaba cerrada."],
-                         "expected": "Porque era muy caro."
-                     },
-                     {
-                         "question": "¿Qué secuencia de acciones hizo en realidad?",
-                         "options": ["Fue al gran almacén, comió ramen y volvió a casa.", "Compró un bolso, comió ramen y volvió a casa.", "Fue al restaurante y luego compró un bolso."],
-                         "expected": "Fue al gran almacén, comió ramen y volvió a casa."
-                     },
-                     {
-                         "question": "¿Qué quiere hacer hoy?",
-                         "options": ["No quiere ir a ningún sitio.", "Quiere volver al gran almacén.", "Quiere descansar en un restaurante."],
-                         "expected": "No quiere ir a ningún sitio."
-                     }
-                 ]
-            }
+          {
+            "type": "transform",
+            "base_ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+            "base_romaji": "Watashi wa kaishain desu.",
+            "base_es": "Yo soy empleado de empresa.",
+            "instruction": "Pásala a negativa formal",
+            "options": [
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>ではありません。", "romaji": "Watashi wa kaishain dewa arimasen.", "correct": true },
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>ではありませんです。", "romaji": "Watashi wa kaishain dewa arimasen desu.", "correct": false },
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>ありません。", "romaji": "Watashi wa kaishain arimasen.", "correct": false },
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>ですじゃない。", "romaji": "Watashi wa kaishain desu janai.", "correct": false }
+            ],
+            "explanation": "La forma negativa formal de です es ではありません (sin です al final)."
+          },
+          {
+            "type": "dialogue",
+            "context": "Conversación sobre nacionalidades",
+            "a_ja": "<ruby>私<rt>わたし</rt></ruby>はスペイン<ruby>人<rt>じん</rt></ruby>です。",
+            "a_romaji": "Watashi wa supeinjin desu.",
+            "a_es": "Yo soy español.",
+            "b_ja": "マリアさん[?]スペイン<ruby>人<rt>じん</rt></ruby>ですか。",
+            "b_romaji": "Maria-san [?] supeinjin desu ka.",
+            "b_es": "¿María también es española?",
+            "options": [
+              { "ja": "も", "romaji": "mo", "correct": true },
+              { "ja": "はも", "romaji": "wa mo", "correct": false },
+              { "ja": "の", "romaji": "no", "correct": false },
+              { "ja": "では", "romaji": "dewa", "correct": false }
+            ],
+            "explanation": "も reemplaza a は cuando preguntamos si otra persona comparte el mismo rasgo."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "Este no es el coche del Sr. Tanaka.",
+            "segments": [
+              { "ja": "これ", "romaji": "kore" },
+              { "ja": "は", "romaji": "wa" },
+              { "ja": "<ruby>車<rt>くるま</rt></ruby>の<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "kuruma no Tanaka-san" },
+              { "ja": "じゃないです。", "romaji": "janai desu." }
+            ],
+            "error_index": 2,
+            "corrections": [
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>車<rt>くるま</rt></ruby>", "romaji": "Tanaka-san no kuruma", "correct": true },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>車<rt>くるま</rt></ruby>", "romaji": "Tanaka-san wa kuruma", "correct": false },
+              { "ja": "<ruby>車<rt>くるま</rt></ruby>は<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "kuruma wa Tanaka-san", "correct": false },
+              { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんも<ruby>車<rt>くるま</rt></ruby>", "romaji": "Tanaka-san mo kuruma", "correct": false }
+            ],
+            "explanation": "Con の, el poseedor (田中さん) siempre va delante del objeto (車)."
+          },
+          {
+            "type": "error_hunt",
+            "target_es": "Yo tampoco soy profesor.",
+            "segments": [
+              { "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+              { "ja": "はも", "romaji": "wa mo" },
+              { "ja": "<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "sensei" },
+              { "ja": "じゃないです。", "romaji": "janai desu." }
+            ],
+            "error_index": 1,
+            "corrections": [
+              { "ja": "も", "romaji": "mo", "correct": true },
+              { "ja": "もは", "romaji": "mo wa", "correct": false },
+              { "ja": "の", "romaji": "no", "correct": false },
+              { "ja": "は", "romaji": "wa", "correct": false }
+            ],
+            "explanation": "も sustituye a は; nunca pueden aparecer juntas."
+          },
+          {
+            "type": "scramble",
+            "es": "El Sr. Yamada tampoco es estudiante de la Universidad de Tokio.",
+            "expected": [
+              { "key": "yamada", "ja": "<ruby>山田<rt>やまだ</rt></ruby>さん", "romaji": "Yamada-san" },
+              { "key": "mo", "ja": "も", "romaji": "mo" },
+              { "key": "toukyou", "ja": "<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>", "romaji": "Toukyou daigaku" },
+              { "key": "no", "ja": "の", "romaji": "no" },
+              { "key": "gakusei", "ja": "<ruby>学生<rt>がくせい</rt></ruby>", "romaji": "gakusei" },
+              { "key": "dewa", "ja": "ではありません。", "romaji": "dewa arimasen." }
+            ],
+            "distractors": [
+              { "key": "wa", "ja": "は", "romaji": "wa" },
+              { "key": "desu", "ja": "です。", "romaji": "desu." }
+            ],
+            "explanation": "Sujeto + も + [Universidad の Estudiante] + ではありません。"
+          },
+          {
+            "type": "scramble",
+            "es": "Ese no es mi libro de japonés. (Conversación educada)",
+            "expected": [
+              { "key": "sore", "ja": "それ", "romaji": "sore" },
+              { "key": "wa", "ja": "は", "romaji": "wa" },
+              { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+              { "key": "no1", "ja": "の", "romaji": "no" },
+              { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>", "romaji": "nihongo" },
+              { "key": "no2", "ja": "の", "romaji": "no" },
+              { "key": "hon", "ja": "<ruby>本<rt>ほん</rt></ruby>", "romaji": "hon" },
+              { "key": "janai", "ja": "じゃないです。", "romaji": "janai desu." }
+            ],
+            "distractors": [
+              { "key": "mo", "ja": "も", "romaji": "mo" }
+            ],
+            "explanation": "Encadenamos poseedor (私) の materia (日本語) の objeto (本) + じゃないです。"
+          },
+          {
+            "type": "reading",
+            "ja_text": "<ruby>私<rt>わたし</rt></ruby>はマリアです。スペイン<ruby>人<rt>じん</rt></ruby>です。<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>です。<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>私<rt>わたし</rt></ruby>の<ruby>友達<rt>ともだち</rt></ruby>です。<ruby>田中<rt>たなか</rt></ruby>さんも<ruby>学生<rt>がくせい</rt></ruby>です。<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>学生<rt>がくせい</rt></ruby>ではありません。<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です。",
+            "romaji_support": "Watashi wa Maria desu. Supeinjin desu. Toukyou daigaku no gakusei desu. Tanaka-san wa watashi no tomodachi desu. Tanaka-san mo gakusei desu. Yamada-san wa gakusei dewa arimasen. Nihongo no sensei desu.",
+            "es_support": "Soy María. Soy española. Soy estudiante de la Universidad de Tokio. El Sr. Tanaka es mi amigo. El Sr. Tanaka también es estudiante. El Sr. Yamada no es estudiante. Es profesor de japonés.",
+            "questions": [
+              {
+                "question": "¿Quiénes son estudiantes según el texto?",
+                "options": [
+                  "Solo María",
+                  "María y el Sr. Tanaka",
+                  "María y el Sr. Yamada"
+                ],
+                "expected": "María y el Sr. Tanaka"
+              },
+              {
+                "question": "¿Cuál es la profesión del Sr. Yamada?",
+                "options": [
+                  "Estudiante de la Universidad de Tokio",
+                  "Empleado de empresa",
+                  "Profesor de japonés"
+                ],
+                "expected": "Profesor de japonés"
+              },
+              {
+                "question": "¿Qué relación tiene el Sr. Tanaka con María?",
+                "options": [
+                  "Es su profesor",
+                  "Es su amigo",
+                  "No se menciona"
+                ],
+                "expected": "Es su amigo"
+              }
+            ]
+          }
         ]
       }
     ]
