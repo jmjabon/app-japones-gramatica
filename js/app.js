@@ -19,13 +19,17 @@ const initApp = async () => {
     setupSettingsModal();
 
     try {
-        const res = await fetch('./data/levels.json');
+        const res = await fetch(`./data/levels.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error(`HTTP ${res.status} al buscar ./data/levels.json`);
         levelsCatalog = await res.json();
-        await loadActiveLevelData();
-    } catch {
+    } catch (err) {
+        console.error(err);
         document.getElementById('app-view').innerHTML =
-            '<p class="text-rose-500 font-bold mt-10 text-center">No se pudo cargar data/levels.json.</p>';
+            `<p class="text-rose-500 font-bold mt-10 text-center">No se pudo cargar data/levels.json.<br><span class="text-xs font-mono text-slate-500">${err.message}</span></p>`;
+        return;
     }
+
+    await loadActiveLevelData();
 };
 
 const loadActiveLevelData = async () => {
