@@ -16,6 +16,9 @@ const LEVEL_STYLES = {
 const getActiveLevel = () =>
     levelsCatalog.find(l => l.id === appState.current_level) || levelsCatalog[0];
 
+const isLevelUnlocked = (lvl) =>
+    !lvl.requires_theme || appState.completed_themes.includes(lvl.requires_theme);
+
 const initApp = async () => {
     lucide.createIcons();
     setupToggles();
@@ -30,6 +33,13 @@ const initApp = async () => {
         document.getElementById('app-view').innerHTML =
             `<p class="text-rose-500 font-bold mt-10 text-center">No se pudo cargar data/levels.json.<br><span class="text-xs font-mono text-slate-500">${err.message}</span></p>`;
         return;
+    }
+
+    // Si el nivel guardado está bloqueado, vuelve a N5
+    const active = getActiveLevel();
+    if (active && !isLevelUnlocked(active)) {
+        appState.current_level = 'n5';
+        saveProgress(appState);
     }
 
     await loadActiveLevelData();
@@ -75,6 +85,19 @@ const setupToggles = () => {
     });
 };
 
+// Genera una batería aleatoria desde los bloques indicados para un Simulacro
+const buildMockExercises = (theme) => {
+    const sourceSet = new Set(theme.source_blocks || []);
+    const pool = grammarData
+        .filter(b => sourceSet.has(b.block_id))
+        .flatMap(b => b.themes || [])
+        .filter(t => !t.type) // Solo temas normales
+        .flatMap(t => t.exercises || []);
+
+    const shuffled = [...pool].sort(() => Math.random() - 0.5);
+    return shuffled.slice(0, theme.question_count || 15);
+};
+
 // --- DASHBOARD MULTINIVEL (N5 - N1) ---
 const renderDashboard = () => {
     const level = getActiveLevel();
@@ -88,10 +111,12 @@ const renderDashboard = () => {
         <div class="bg-slate-200/80 p-1 rounded-2xl grid grid-cols-5 gap-1">
             ${levelsCatalog.map(lvl => {
                 const isActive = lvl.id === level.id;
+                const unlocked = isLevelUnlocked(lvl);
                 const s = LEVEL_STYLES[lvl.color] || LEVEL_STYLES.indigo;
                 return `
-                    <button class="lvl-btn py-2 rounded-xl text-xs font-extrabold transition-all active:scale-95 ${isActive ? s.pill : 'text-slate-500 hover:text-slate-800'}" data-lvl="${lvl.id}">
-                        ${lvl.label}
+                    <button class="lvl-btn py-2 rounded-xl text-xs font-extrabold transition-all active:scale-95 flex items-center justify-center gap-1 ${isActive ? s.pill : (unlocked ? 'text-slate-600 hover:text-slate-900' : 'text-slate-400 opacity-60')}" data-lvl="${lvl.id}" data-unlocked="${unlocked}">
+                        ${!unlocked ? '<i data-lucide="lock" class="w-3 h-3"></i>' : ''}
+                        <span>${lvl.label}</span>
                     </button>
                 `;
             }).join('')}
@@ -120,7 +145,7 @@ const renderDashboard = () => {
                 <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-400 mx-auto flex items-center justify-center">
                     <i data-lucide="layers" class="w-6 h-6"></i>
                 </div>
-                <h3 class="font-bold text-slate-800">Nivel ${level.label} preparado</h3>
+                <h3 class="font-bold text-slate-800">Nivel ${level.label} desbloqueado</h3>
                 <p class="text-sm text-slate-500">Añade bloques en <code>data/levels.json</code> para empezar a estudiar este nivel.</p>
             </div>
         `;
@@ -128,8 +153,10 @@ const renderDashboard = () => {
         let isPreviousBlockCleared = true;
 
         grammarData.forEach(block => {
-            const normalThemes = block.themes.filter(t => t.type !== 'checkpoint');
+            const normalThemes = block.themes.filter(t => !t.type);
             const completedNormal = normalThemes.filter(t => appState.completed_themes.includes(t.theme_id)).length;
+            const mockThemes = block.themes.filter(t => t.type === 'mock');
+            const completedMocks = mockThemes.filter(t => appState.completed_themes.includes(t.theme_id)).length;
             let previousThemeCompleted = true;
 
             blocksHtml += `
@@ -141,18 +168,9 @@ const renderDashboard = () => {
             block.themes.forEach(theme => {
                 const isCompleted = appState.completed_themes.includes(theme.theme_id);
                 const isBookmarked = appState.bookmarks.includes(theme.theme_id);
-                const isCheckpoint = theme.type === 'checkpoint';
 
-                let isLocked = true;
-                if (!isPreviousBlockCleared) {
-                    isLocked = true;
-                } else if (isCheckpoint) {
-                    isLocked = completedNormal < normalThemes.length;
-                } else {
-                    isLocked = !previousThemeCompleted;
-                }
-
-                if (isCheckpoint) {
+                if (theme.type === 'checkpoint') {
+                    const isLocked = !isPreviousBlockCleared || completedNormal < normalThemes.length;
                     blocksHtml += `
                         <div class="theme-card md:col-span-2 p-5 rounded-2xl border-2 ${isLocked ? 'border-slate-200 bg-slate-50 opacity-50' : 'border-amber-400 bg-gradient-to-r from-amber-50 to-orange-50 shadow-sm cursor-pointer active:scale-[0.99]'} transition-all flex items-center justify-between" data-id="${theme.theme_id}" data-locked="${isLocked}">
                             <div>
@@ -168,7 +186,43 @@ const renderDashboard = () => {
                         </div>
                     `;
                     isPreviousBlockCleared = isCompleted;
+                } else if (theme.type === 'mock') {
+                    const isLocked = !isPreviousBlockCleared;
+                    const passReq = theme.pass_percent || 80;
+                    blocksHtml += `
+                        <div class="theme-card bg-white p-5 rounded-2xl border-2 ${isLocked ? 'border-slate-100 bg-slate-50 opacity-50' : 'border-violet-200 hover:border-violet-400 shadow-sm cursor-pointer active:scale-[0.98]'} transition-all" data-id="${theme.theme_id}" data-locked="${isLocked}">
+                            <div class="flex justify-between items-start gap-2">
+                                <h4 class="font-bold ${isLocked ? 'text-slate-500' : 'text-violet-900'} flex items-center gap-2 text-base">
+                                    <i data-lucide="${isLocked ? 'lock' : 'shuffle'}" class="w-4 h-4 ${isLocked ? 'text-slate-400' : 'text-violet-600'} shrink-0"></i>
+                                    <span>${theme.theme_title}</span>
+                                </h4>
+                                ${isCompleted ? '<span class="bg-violet-100 text-violet-700 p-1 rounded-full shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>' : ''}
+                            </div>
+                            <p class="text-xs text-slate-500 mt-2">
+                                ${isLocked ? 'Supera el Bloque 12 para desbloquear' : `${theme.question_count || 15} preguntas aleatorias · Aprobado ≥ ${passReq}%`}
+                            </p>
+                        </div>
+                    `;
+                } else if (theme.type === 'final_exam') {
+                    const isLocked = !isPreviousBlockCleared || completedMocks < mockThemes.length;
+                    const passReq = theme.pass_percent || 90;
+                    blocksHtml += `
+                        <div class="theme-card md:col-span-2 p-6 rounded-3xl border-2 ${isLocked ? 'border-slate-200 bg-slate-50 opacity-50' : 'border-emerald-500 bg-gradient-to-r from-emerald-50 via-teal-50 to-indigo-50 shadow-md cursor-pointer active:scale-[0.99]'} transition-all flex items-center justify-between" data-id="${theme.theme_id}" data-locked="${isLocked}">
+                            <div>
+                                <span class="text-[10px] font-extrabold uppercase tracking-widest ${isLocked ? 'text-slate-400' : 'text-emerald-700'}">Certificación de Nivel</span>
+                                <h4 class="font-extrabold ${isLocked ? 'text-slate-500' : 'text-slate-900'} flex items-center gap-2 text-lg mt-0.5">
+                                    <i data-lucide="${isLocked ? 'lock' : 'trophy'}" class="w-5 h-5 ${isLocked ? 'text-slate-400' : 'text-emerald-600'}"></i>
+                                    ${theme.theme_title}
+                                </h4>
+                                <p class="text-xs ${isLocked ? 'text-slate-400' : 'text-emerald-800'} mt-1 font-semibold">
+                                    ${isLocked ? `Aprueba los ${mockThemes.length} simulacros para desbloquear` : `Nota mínima ${passReq}% · ${theme.unlock_label || 'Desbloquea el siguiente nivel'}`}
+                                </p>
+                            </div>
+                            ${isCompleted ? '<span class="bg-emerald-600 text-white p-2 rounded-full shadow-sm"><i data-lucide="crown" class="w-5 h-5"></i></span>' : ''}
+                        </div>
+                    `;
                 } else {
+                    const isLocked = !isPreviousBlockCleared || !previousThemeCompleted;
                     const exCount = theme.exercises ? theme.exercises.length : 0;
                     blocksHtml += `
                         <div class="theme-card bg-white p-5 rounded-2xl border ${isLocked ? 'border-slate-100 bg-slate-50 opacity-50' : 'border-slate-200 hover:border-indigo-300 shadow-sm cursor-pointer active:scale-[0.98]'} transition-all relative overflow-hidden" data-id="${theme.theme_id}" data-locked="${isLocked}">
@@ -205,6 +259,11 @@ const renderDashboard = () => {
     document.querySelectorAll('.lvl-btn').forEach(btn => {
         btn.addEventListener('click', async (e) => {
             const newLvl = e.currentTarget.dataset.lvl;
+            const unlocked = e.currentTarget.dataset.unlocked === 'true';
+            if (!unlocked) {
+                alert(`Supera el Examen Final del nivel anterior para desbloquear ${newLvl.toUpperCase()}.`);
+                return;
+            }
             if (newLvl !== appState.current_level) {
                 appState.current_level = newLvl;
                 saveProgress(appState);
@@ -221,7 +280,12 @@ const renderDashboard = () => {
             if (!theme) return;
 
             if (theme.type === 'checkpoint') {
-                launchSession(theme, theme.items || [], true);
+                launchSession(theme, theme.items || [], true, 100);
+            } else if (theme.type === 'mock') {
+                const dynamicItems = buildMockExercises(theme);
+                launchSession(theme, dynamicItems, true, theme.pass_percent || 80);
+            } else if (theme.type === 'final_exam') {
+                launchSession(theme, theme.items || [], true, theme.pass_percent || 90);
             } else {
                 renderGuideMode(theme);
             }
@@ -293,11 +357,11 @@ const renderGuideMode = (theme) => {
         renderGuideMode(theme);
     });
     document.getElementById('btn-start-practice').addEventListener('click', () => {
-        launchSession(theme, theme.exercises || [], false);
+        launchSession(theme, theme.exercises || [], false, 100);
     });
 };
 
-const launchSession = (theme, exercises, isExam) => {
+const launchSession = (theme, exercises, isExam, passPercent = 100) => {
     if (!exercises.length) {
         alert('Aún no hay ejercicios cargados en este tema.');
         return;
@@ -306,17 +370,27 @@ const launchSession = (theme, exercises, isExam) => {
         theme,
         exercises,
         isExam,
+        passPercent,
         onExit: () => (isExam ? renderDashboard() : renderGuideMode(theme)),
-        onComplete: ({ passed, errors }) => {
+        onComplete: ({ passed, errors, scorePercent }) => {
             if (!passed) {
-                alert(`Has cometido ${errors} fallo(s). El examen exige 100% de aciertos para desbloquear el siguiente bloque.`);
+                alert(`Has sacado un ${scorePercent}% (${errors} fallo/s). Necesitas al menos un ${passPercent}% para superar esta prueba.`);
                 return renderDashboard();
             }
             if (!appState.completed_themes.includes(theme.theme_id)) {
                 appState.completed_themes.push(theme.theme_id);
                 saveProgress(appState);
             }
-            alert(isExam ? '¡Examen superado al 100%! Has desbloqueado el siguiente bloque.' : '¡Tema dominado! Siguiente punto desbloqueado.');
+
+            if (theme.type === 'final_exam') {
+                alert(`¡ENHORABUENA! Has superado el Examen Final con un ${scorePercent}%. ${theme.unlock_label || 'Has desbloqueado el siguiente nivel.'}`);
+            } else if (theme.type === 'mock') {
+                alert(`¡Simulacro aprobado con un ${scorePercent}%!`);
+            } else if (theme.type === 'checkpoint') {
+                alert('¡Examen superado al 100%! Has desbloqueado el siguiente bloque.');
+            } else {
+                alert('¡Tema dominado! Siguiente punto desbloqueado.');
+            }
             renderDashboard();
         }
     });

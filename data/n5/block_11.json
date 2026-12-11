@@ -1,0 +1,886 @@
+{
+  "block_id": "n5_b11",
+  "block_title": "Bloque 11: Deseos, Propuestas y Conectores",
+  "themes": [
+    {
+      "theme_id": "n5_b11_t1",
+      "theme_title": "1. Deseos: 〜たいです (querer hacer) y 〜がほしいです (querer algo)",
+      "theory": {
+        "formula": "<span class='color-verbo'>[Raíz sin ます] + たいです</span> &nbsp;|&nbsp; <span class='color-objeto'>[Objeto]</span> <span class='color-particula'>が</span> <span class='color-verbo'>ほしいです</span>",
+        "explanation": "<p>En japonés se distingue claramente entre <b>querer hacer una acción</b> y <b>querer un objeto</b>:</p><p>• <b>Querer hacer algo (〜たいです):</b> Quita <b>ます</b> al verbo y añade <b>たいです</b>. Se conjuga exactamente como un <b>adjetivo-i</b>:<br>  - <ruby>行<rt>い</rt></ruby>きたいです (quiero ir) → <ruby>行<rt>い</rt></ruby>き<b>たくない</b>です (no quiero ir) → <ruby>行<rt>い</rt></ruby>き<b>たかった</b>です (quería ir).<br>  - El objeto directo puede llevar <b>を</b> o <b>が</b> (<ruby>水<rt>みず</rt></ruby>を / が<ruby>飲<rt>の</rt></ruby>みたいです).</p><p>• <b>Querer una cosa (〜がほしいです):</b> <b>ほしい</b> también es un <b>adjetivo-i</b> y siempre usa la partícula <b>が</b> delante del objeto deseado:<br>  - <ruby>新<rt>あたら</rt></ruby>しいカメラ<b>が</b>ほしいです。(Quiero una cámara nueva.)</p><p><i>Matiz:</i> Ambas formas se usan para tus propios deseos o para preguntar directamente a alguien (¿qué quieres?).</p>",
+        "common_trap": "1) Nunca uses <b>ほしい</b> con un verbo (<s>食べるがほしい</s> ❌ → <b>食べたいです</b> ✅).<br>2) <b>〜たい</b> y <b>ほしい</b> son adjetivos-i: se niegan con <b>たくないです / ほしくないです</b> (nunca <s>たいじゃないです</s> ❌ ni <s>たいません</s> ❌).<br>3) Con <b>ほしい</b> la partícula es siempre <b>が</b>, nunca を.",
+        "examples": [
+          {
+            "ja": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きたいです。",
+            "romaji": "Nihon e ikitai desu.",
+            "es": "Quiero ir a Japón."
+          },
+          {
+            "ja": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>何<rt>なに</rt></ruby>も<ruby>食<rt>た</rt></ruby>べたくないです。",
+            "romaji": "Kyou wa nanimo tabetakunai desu.",
+            "es": "Hoy no quiero comer nada."
+          },
+          {
+            "ja": "<ruby>新<rt>あたら</rt></ruby>しいパソコンがほしいです。",
+            "romaji": "Atarashii pasokon ga hoshii desu.",
+            "es": "Quiero un ordenador nuevo."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "コーヒーを<ruby>飲<rt>の</rt></ruby>みます。",
+          "base_romaji": "Koohii o nomimasu.",
+          "base_es": "Bebo café.",
+          "instruction": "Expresa deseo («Quiero beber café»)",
+          "options": [
+            { "ja": "コーヒーを<ruby>飲<rt>の</rt></ruby>みたいです。", "romaji": "Koohii o nomitai desu.", "correct": true },
+            { "ja": "コーヒーを<ruby>飲<rt>の</rt></ruby>むたいです。", "romaji": "Koohii o nomutai desu.", "correct": false },
+            { "ja": "コーヒーを<ruby>飲<rt>の</rt></ruby>んでたいです。", "romaji": "Koohii o nondetai desu.", "correct": false },
+            { "ja": "コーヒーを<ruby>飲<rt>の</rt></ruby>みがほしいです。", "romaji": "Koohii o nomi ga hoshii desu.", "correct": false }
+          ],
+          "explanation": "Quitamos ます a 飲みます y añadimos たいです → 飲みたいです."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>たいです。",
+          "base_romaji": "Eiga o mitai desu.",
+          "base_es": "Quiero ver una película.",
+          "instruction": "Pásala a negativa («No quiero ver una película»)",
+          "options": [
+            { "ja": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>たくないです。", "romaji": "Eiga o mitakunai desu.", "correct": true },
+            { "ja": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>たいじゃないです。", "romaji": "Eiga o mitai janai desu.", "correct": false },
+            { "ja": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>たいません。", "romaji": "Eiga o mitaimasen.", "correct": false },
+            { "ja": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>たくなかったです。", "romaji": "Eiga o mitakunakatta desu.", "correct": false }
+          ],
+          "explanation": "〜たい se conjuga como un adjetivo-i: quita い y añade くないです → 見たくないです."
+        },
+        {
+          "type": "dialogue",
+          "context": "Te preguntan qué regalo quieres para tu cumpleaños (un objeto)",
+          "a_ja": "<ruby>誕生日<rt>たんじょうび</rt></ruby>に<ruby>何<rt>なに</rt></ruby>がほしいですか。",
+          "a_romaji": "Tanjoubi ni nani ga hoshii desu ka.",
+          "a_es": "¿Qué quieres por tu cumpleaños?",
+          "b_ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>時計<rt>とけい</rt></ruby> [?] ほしいです。",
+          "b_romaji": "Atarashii tokei [?] hoshii desu.",
+          "b_es": "Quiero un reloj nuevo.",
+          "options": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "ほしい es un adjetivo-i y siempre marca el objeto deseado con が."
+        },
+        {
+          "type": "dialogue",
+          "context": "Planes para las vacaciones",
+          "a_ja": "<ruby>夏休<rt>なつやす</rt></ruby>みにどこへ<ruby>行<rt>い</rt></ruby>きたいですか。",
+          "a_romaji": "Natsuyasumi ni doko e ikitai desu ka.",
+          "a_es": "¿A dónde quieres ir en vacaciones de verano?",
+          "b_ja": "<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、<ruby>写真<rt>しゃしん</rt></ruby>を [?] です。",
+          "b_romaji": "Kyouto e itte, shashin o [?] desu.",
+          "b_es": "Quiero ir a Kioto y sacar fotos.",
+          "options": [
+            { "ja": "<ruby>撮<rt>と</rt></ruby>りたい", "romaji": "toritai", "correct": true },
+            { "ja": "<ruby>撮<rt>と</rt></ruby>るたい", "romaji": "torutai", "correct": false },
+            { "ja": "<ruby>撮<rt>と</rt></ruby>ってたい", "romaji": "tottetai", "correct": false },
+            { "ja": "<ruby>撮<rt>と</rt></ruby>りほしい", "romaji": "tori hoshii", "correct": false }
+          ],
+          "explanation": "撮ります sin ます → 撮り + たいです = 撮りたいです."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Quiero un coche nuevo.",
+          "segments": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は", "romaji": "watashi wa" },
+            { "ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>車<rt>くるま</rt></ruby>", "romaji": "atarashii kuruma" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "ほしいです。", "romaji": "hoshii desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "Delante de ほしい siempre se usa が, nunca を."
+        },
+        {
+          "type": "scramble",
+          "es": "Quiero comprar un diccionario de japonés (日本語の辞書).",
+          "expected": [
+            { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>の", "romaji": "nihongo no" },
+            { "key": "jisho", "ja": "<ruby>辞書<rt>じしょ</rt></ruby>を", "romaji": "jisho o" },
+            { "key": "kaitai", "ja": "<ruby>買<rt>か</rt></ruby>いたい", "romaji": "kaitai" },
+            { "key": "desu", "ja": "です。", "romaji": "desu." }
+          ],
+          "distractors": [
+            { "key": "hoshii", "ja": "ほしい", "romaji": "hoshii" },
+            { "key": "kautai", "ja": "<ruby>買<rt>か</rt></ruby>うたい", "romaji": "kautai" }
+          ],
+          "explanation": "買います → 買いたい + です."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b11_t2",
+      "theme_title": "2. Invitaciones y propuestas: 〜ませんか / 〜ましょう / 〜ましょうか",
+      "theory": {
+        "formula": "<span class='color-verbo'>[Raíz] + ませんか</span> (invitar) | <span class='color-verbo'>+ ましょう</span> (¡hagamos!) | <span class='color-verbo'>+ ましょうか</span> (¿te ayudo?)",
+        "explanation": "<p>Estas tres terminaciones se forman sobre la <b>raíz sin ます</b> y cubren toda la interacción social básica:</p><p>• <b>〜ませんか (masen ka) — Invitación cortés («¿No quieres hacer X conmigo?»):</b> Deja espacio al otro para aceptar o rechazar educadamente.<br>  Ej. <ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>昼<rt>ひる</rt></ruby>ごはんを<b><ruby>食<rt>た</rt></ruby>べませんか</b>。(¿Almorzamos juntos?)</p><p>• <b>〜ましょう (mashou) — Propuesta directa o aceptación («¡Hagamos X!»):</b><br>  Ej. ええ、<b><ruby>食<rt>た</rt></ruby>べましょう</b>！(¡Sí, comamos!) / ちょっと<ruby>休<rt>やす</rt></ruby>み<b>ましょう</b>。(Descansemos un poco.)</p><p>• <b>〜ましょうか (mashou ka) — Ofrecer ayuda («¿Te hago X?») o proponer:</b><br>  Ej. <ruby>荷物<rt>にもつ</rt></ruby>を<b><ruby>持<rt>も</rt></ruby>ちましょうか</b>。(¿Te llevo el equipaje?)</p>",
+        "common_trap": "1) Para <b>invitar</b> a alguien por primera vez, <b>〜ませんか</b> es más educado que 〜ましょうか.<br>2) Al <b>aceptar</b> una invitación con 〜ませんか, responde con <b>ええ、〜ましょう</b> (¡Sí, hagámoslo!), no con 〜ません.",
+        "examples": [
+          {
+            "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ませんか。",
+            "romaji": "Ashita, eiga o mimasen ka.",
+            "es": "¿Vamos a ver una película mañana? (Invitación)"
+          },
+          {
+            "ja": "ええ、<ruby>見<rt>み</rt></ruby>ましょう！",
+            "romaji": "Ee, mimashou!",
+            "es": "¡Sí, veámosla! (Aceptación)"
+          },
+          {
+            "ja": "<ruby>手伝<rt>てつだ</rt></ruby>いましょうか。",
+            "romaji": "Tetsudaimashou ka.",
+            "es": "¿Te ayudo? (Ofrecimiento)"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Invitas educadamente a María a tomar un café juntos",
+          "a_ja": "<ruby>一緒<rt>いっしょ</rt></ruby>にコーヒーを [?]。",
+          "a_romaji": "Issho ni koohii o [?].",
+          "a_es": "¿Tomamos un café juntos?",
+          "b_ja": "ええ、いいですね。",
+          "b_romaji": "Ee, ii desu ne.",
+          "b_es": "Sí, ¡qué buena idea!",
+          "options": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みませんか", "romaji": "nomimasen ka", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みましたか", "romaji": "nomimashita ka", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みません", "romaji": "nomimasen", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みたいです", "romaji": "nomitai desu", "correct": false }
+          ],
+          "explanation": "〜ませんか es la forma estándar y educada para invitar a alguien."
+        },
+        {
+          "type": "dialogue",
+          "context": "Aceptas con entusiasmo la invitación de tu compañero",
+          "a_ja": "<ruby>日曜日<rt>にちようび</rt></ruby>にテニスをしませんか。",
+          "a_romaji": "Nichiyoubi ni tenisu o shimasen ka.",
+          "a_es": "¿Jugamos al tenis el domingo?",
+          "b_ja": "ええ、[?]！",
+          "b_romaji": "Ee, [?]!",
+          "b_es": "¡Sí, juguemos!",
+          "options": [
+            { "ja": "しましょう", "romaji": "shimashou", "correct": true },
+            { "ja": "しません", "romaji": "shimasen", "correct": false },
+            { "ja": "しました", "romaji": "shimashita", "correct": false },
+            { "ja": "してください", "romaji": "shite kudasai", "correct": false }
+          ],
+          "explanation": "Una invitación con 〜ませんか se acepta de forma natural con 〜ましょう."
+        },
+        {
+          "type": "dialogue",
+          "context": "Ves a alguien cargando una maleta muy pesada y le ofreces ayuda",
+          "a_ja": "重そうですね。<ruby>荷物<rt>にもつ</rt></ruby>を [?]。",
+          "a_romaji": "Omosou desu ne. Nimotsu o [?].",
+          "a_es": "Parece pesado. ¿Le llevo el equipaje?",
+          "b_ja": "ありがとうございます。お<ruby>願<rt>ねが</rt></ruby>いします。",
+          "b_romaji": "Arigatou gozaimasu. Onegai shimasu.",
+          "b_es": "Muchas gracias. Por favor.",
+          "options": [
+            { "ja": "<ruby>持<rt>も</rt></ruby>ちましょうか", "romaji": "mochimashou ka", "correct": true },
+            { "ja": "<ruby>持<rt>も</rt></ruby>ってください", "romaji": "motte kudasai", "correct": false },
+            { "ja": "<ruby>持<rt>も</rt></ruby>ちません", "romaji": "mochimasen", "correct": false },
+            { "ja": "<ruby>持<rt>も</rt></ruby>ちたいです", "romaji": "mochitai desu", "correct": false }
+          ],
+          "explanation": "〜ましょうか expresa el ofrecimiento de hacer algo por la otra persona."
+        },
+        {
+          "type": "transform",
+          "base_ja": "ちょっと<ruby>休<rt>やす</rt></ruby>みます。",
+          "base_romaji": "Chotto yasumimasu.",
+          "base_es": "Descanso un poco.",
+          "instruction": "Transfórmala en propuesta directa («¡Descansemos un poco!»)",
+          "options": [
+            { "ja": "ちょっと<ruby>休<rt>やす</rt></ruby>みましょう。", "romaji": "Chotto yasumimashou.", "correct": true },
+            { "ja": "ちょっと<ruby>休<rt>やす</rt></ruby>むましょう。", "romaji": "Chotto yasumumashou.", "correct": false },
+            { "ja": "ちょっと<ruby>休<rt>やす</rt></ruby>みましょうです。", "romaji": "Chotto yasumimashou desu.", "correct": false },
+            { "ja": "ちょっと<ruby>休<rt>やす</rt></ruby>んでましょう。", "romaji": "Chotto yasundemashou.", "correct": false }
+          ],
+          "explanation": "Cambiamos ます por ましょう directamente (sin añadir です)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "¿Vamos juntos a Kioto? (Invitación)",
+          "segments": [
+            { "ja": "<ruby>一緒<rt>いっしょ</rt></ruby>に", "romaji": "issho ni" },
+            { "ja": "<ruby>京都<rt>きょうと</rt></ruby>へ", "romaji": "Kyouto e" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>くませんか。", "romaji": "ikumasen ka." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>行<rt>い</rt></ruby>きませんか。", "romaji": "ikimasen ka.", "correct": true },
+            { "ja": "<ruby>行<rt>い</rt></ruby>ってませんか。", "romaji": "ittemasen ka.", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きません。", "romaji": "ikimasen.", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きたいか。", "romaji": "ikitai ka.", "correct": false }
+          ],
+          "explanation": "Se forma sobre la raíz formal (行きます → 行きませんか)."
+        },
+        {
+          "type": "scramble",
+          "es": "Mañana estudiemos japonés en la biblioteca.",
+          "expected": [
+            { "key": "ashita", "ja": "<ruby>明日<rt>あした</rt></ruby>、", "romaji": "ashita," },
+            { "key": "toshokan", "ja": "<ruby>図書館<rt>としょかん</rt></ruby>で", "romaji": "toshokan de" },
+            { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>を", "romaji": "nihongo o" },
+            { "key": "benkyou", "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しましょう。", "romaji": "benkyou shimashou." }
+          ],
+          "distractors": [
+            { "key": "shimasen", "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しません。", "romaji": "benkyou shimasen." }
+          ],
+          "explanation": "勉強します → 勉強しましょう («¡Estudiemos!»)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b11_t3",
+      "theme_title": "3. Rangos de tiempo y lugar: 〜から〜まで (desde ... hasta ...)",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Inicio]</span> <span class='color-particula'>から</span> <span class='color-objeto'>[Final]</span> <span class='color-particula'>まで</span> <span class='color-verbo'>です / [Verbo]</span>",
+        "explanation": "<p>Las partículas <b>から (desde)</b> y <b>まで (hasta)</b> marcan el principio y el fin tanto de un <b>periodo de tiempo</b> como de un <b>recorrido espacial</b>:</p><p>• <b>Tiempo:</b> <ruby>仕事<rt>しごと</rt></ruby>は9<ruby>時<rt>じ</rt></ruby><b>から</b>5<ruby>時<rt>じ</rt></ruby><b>まで</b>です。(El trabajo es <b>de</b> 9 <b>a</b> 5.)<br>• <b>Días:</b> <ruby>月曜日<rt>げつようび</rt></ruby><b>から</b><ruby>金曜日<rt>きんようび</rt></ruby><b>まで</b><ruby>勉強<rt>べんきょう</rt></ruby>します。(Estudio <b>de</b> lunes <b>a</b> viernes.)<br>• <b>Espacio:</b> <ruby>東京<rt>とうきょう</rt></ruby><b>から</b><ruby>京都<rt>きょうと</rt></ruby><b>まで</b><ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。(Voy en tren <b>desde</b> Tokio <b>hasta</b> Kioto.)</p><p>También pueden usarse por separado: クラスは10<ruby>時<rt>じ</rt></ruby><b>から</b>です (La clase es a partir de las 10).</p>",
+        "common_trap": "1) En japonés las partículas van <b>detrás</b> de la palabra: «desde Tokio» es <b>東京から</b> (nunca <s>から東京</s> ❌).<br>2) No añadas <b>に</b> junto a から ni まで (<s>9時にから5時まで</s> ❌ → <b>9時から5時まで</b> ✅).",
+        "examples": [
+          {
+            "ja": "<ruby>図書館<rt>としょかん</rt></ruby>は9<ruby>時<rt>じ</rt></ruby>から6<ruby>時<rt>じ</rt></ruby>までです。",
+            "romaji": "Toshokan wa kuji kara rokuji made desu.",
+            "es": "La biblioteca abre de 9 a 6."
+          },
+          {
+            "ja": "うちから<ruby>駅<rt>えき</rt></ruby>まで<ruby>歩<rt>ある</rt></ruby>いて<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Uchi kara eki made aruite ikimasu.",
+            "es": "Voy caminando desde casa hasta la estación."
+          },
+          {
+            "ja": "<ruby>何時<rt>なんじ</rt></ruby>から<ruby>何時<rt>なんじ</rt></ruby>まで<ruby>働<rt>はたら</rt></ruby>きますか。",
+            "romaji": "Nanji kara nanji made hatarakimasu ka.",
+            "es": "¿De qué hora a qué hora trabajas?"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Preguntas el horario de apertura del banco (銀行 / ぎんこう)",
+          "a_ja": "<ruby>銀行<rt>ぎんこう</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>から<ruby>何時<rt>なんじ</rt></ruby>までですか。",
+          "a_romaji": "Ginkou wa nanji kara nanji made desu ka.",
+          "a_es": "¿De qué hora a qué hora abre el banco?",
+          "b_ja": "9<ruby>時<rt>じ</rt></ruby> [?] 3<ruby>時<rt>じ</rt></ruby>までです。",
+          "b_romaji": "Kuji [?] sanji made desu.",
+          "b_es": "De 9 a 3.",
+          "options": [
+            { "ja": "から", "romaji": "kara", "correct": true },
+            { "ja": "まで", "romaji": "made", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "から marca el punto de inicio («desde las 9»)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntas hasta qué hora estudias hoy",
+          "a_ja": "<ruby>今日<rt>きょう</rt></ruby>、<ruby>何時<rt>なんじ</rt></ruby> [?] <ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
+          "a_romaji": "Kyou, nanji [?] benkyou shimasu ka.",
+          "a_es": "¿Hasta qué hora estudias hoy?",
+          "b_ja": "8<ruby>時<rt>じ</rt></ruby>まで<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+          "b_romaji": "Hachiji made benkyou shimasu.",
+          "b_es": "Estudio hasta las 8.",
+          "options": [
+            { "ja": "まで", "romaji": "made", "correct": true },
+            { "ja": "から", "romaji": "kara", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "まで marca el límite final («¿hasta qué hora?»)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>東京<rt>とうきょう</rt></ruby> (origen) / <ruby>大阪<rt>おおさか</rt></ruby> (destino) / <ruby>電車<rt>でんしゃ</rt></ruby>",
+          "base_romaji": "Toukyou / Oosaka / densha",
+          "base_es": "Expresa el trayecto en tren",
+          "instruction": "Di «Voy en tren desde Tokio hasta Osaka»",
+          "options": [
+            { "ja": "<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>大阪<rt>おおさか</rt></ruby>まで<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Toukyou kara Oosaka made densha de ikimasu.", "correct": true },
+            { "ja": "<ruby>東京<rt>とうきょう</rt></ruby>まで<ruby>大阪<rt>おおさか</rt></ruby>から<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Toukyou made Oosaka kara densha de ikimasu.", "correct": false },
+            { "ja": "から<ruby>東京<rt>とうきょう</rt></ruby>まで<ruby>大阪<rt>おおさか</rt></ruby><ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Kara Toukyou made Oosaka densha de ikimasu.", "correct": false },
+            { "ja": "<ruby>東京<rt>とうきょう</rt></ruby>から<ruby>大阪<rt>おおさか</rt></ruby>まで<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Toukyou kara Oosaka made densha ni ikimasu.", "correct": false }
+          ],
+          "explanation": "東京から (desde Tokio) + 大阪まで (hasta Osaka) + 電車で (en tren) + 行きます."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Trabajo de lunes a viernes.",
+          "segments": [
+            { "ja": "<ruby>月曜日<rt>げつようび</rt></ruby>にから", "romaji": "getsuyoubi ni kara" },
+            { "ja": "<ruby>金曜日<rt>きんようび</rt></ruby>まで", "romaji": "kinyoubi made" },
+            { "ja": "<ruby>働<rt>はたら</rt></ruby>きます。", "romaji": "hatarakimasu." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "<ruby>月曜日<rt>げつようび</rt></ruby>から", "romaji": "getsuyoubi kara", "correct": true },
+            { "ja": "<ruby>月曜日<rt>げつようび</rt></ruby>まで", "romaji": "getsuyoubi made", "correct": false },
+            { "ja": "<ruby>月曜日<rt>げつようび</rt></ruby>でから", "romaji": "getsuyoubi de kara", "correct": false },
+            { "ja": "から<ruby>月曜日<rt>げつようび</rt></ruby>", "romaji": "kara getsuyoubi", "correct": false }
+          ],
+          "explanation": "から sustituye a に; nunca se ponen juntas (月曜日から)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "La clase de japonés es desde las 10 hasta las 12.",
+          "segments": [
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>のクラスは", "romaji": "nihongo no kurasu wa" },
+            { "ja": "10<ruby>時<rt>じ</rt></ruby>まで", "romaji": "juuji made" },
+            { "ja": "12<ruby>時<rt>じ</rt></ruby>からです。", "romaji": "juuniji kara desu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "10<ruby>時<rt>じ</rt></ruby>から (y 12時まで)", "romaji": "juuji kara (juuniji made)", "correct": true },
+            { "ja": "10<ruby>時<rt>じ</rt></ruby>に", "romaji": "juuji ni", "correct": false },
+            { "ja": "10<ruby>時<rt>じ</rt></ruby>で", "romaji": "juuji de", "correct": false },
+            { "ja": "10<ruby>時<rt>じ</rt></ruby>を", "romaji": "juuji o", "correct": false }
+          ],
+          "explanation": "から siempre acompaña a la hora de inicio (10時から) y まで a la de cierre (12時まで)."
+        },
+        {
+          "type": "scramble",
+          "es": "Ayer dormí desde las 11 hasta las 7.",
+          "expected": [
+            { "key": "kinou", "ja": "<ruby>昨日<rt>きのう</rt></ruby>、", "romaji": "kinou," },
+            { "key": "juuichi", "ja": "11<ruby>時<rt>じ</rt></ruby>から", "romaji": "juuichiji kara" },
+            { "key": "shichi", "ja": "7<ruby>時<rt>じ</rt></ruby>まで", "romaji": "shichiji made" },
+            { "key": "nemashita", "ja": "<ruby>寝<rt>ね</rt></ruby>ました。", "romaji": "nemashita." }
+          ],
+          "distractors": [
+            { "key": "ni", "ja": "に", "romaji": "ni" }
+          ],
+          "explanation": "11時から 7時まで marca el rango completo de tiempo sin necesidad de に."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b11_t4",
+      "theme_title": "4. Petición negativa: 〜ないでください (Por favor, no hagas X)",
+      "theory": {
+        "formula": "<span class='color-verbo'>[V-Forma ない]</span> + <span class='color-verbo'>でください</span>",
+        "explanation": "<p>Es la pareja negativa de <b>〜てください</b> (Bloque 9). Para pedir educadamente a alguien que <b>no haga algo</b>, tomamos la <b>Forma ない</b> (Bloque 10) y añadimos <b>でください</b>:</p><p>• <ruby>撮<rt>と</rt></ruby>らない → <b><ruby>撮<rt>と</rt></ruby>らないでください</b> (Por favor, no saque fotos.)<br>• <ruby>忘<rt>わす</rt></ruby>れない → <b><ruby>忘<rt>わす</rt></ruby>れないでください</b> (Por favor, no lo olvide.)<br>• しない → <b>しないでください</b> (Por favor, no lo haga.)<br>• <ruby>来<rt>こ</rt></ruby>ない → <b><ruby>来<rt>こ</rt></ruby>ないでください</b> (Por favor, no venga.)</p><p><b>Diferencia con 〜てはいけません:</b><br>• <b>〜てはいけません</b> es una <b>prohibición / norma estricta</b> («Está prohibido»).<br>• <b>〜ないでください</b> es una <b>petición amable o consejo</b> («Por favor, no lo hagas»).</p>",
+        "common_trap": "1) Nunca uses <b>〜ません</b> delante de でください (<s>撮りませんでください</s> ❌ → <b>撮らないでください</b> ✅).<br>2) No olvides la sílaba <b>で</b> entre ない y ください (<s>食べないください</s> ❌ → <b>食べないでください</b> ✅).",
+        "examples": [
+          {
+            "ja": "ここで<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>らないでください。",
+            "romaji": "Koko de shashin o toranaide kudasai.",
+            "es": "Por favor, no saque fotos aquí."
+          },
+          {
+            "ja": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れないでください。",
+            "romaji": "Kasa o wasurenaide kudasai.",
+            "es": "Por favor, no olvides el paraguas."
+          },
+          {
+            "ja": "<ruby>心配<rt>しんぱい</rt></ruby>しないでください。",
+            "romaji": "Shinpai shinaide kudasai.",
+            "es": "Por favor, no te preocupes."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "ここに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてください。",
+          "base_romaji": "Koko ni namae o kaite kudasai.",
+          "base_es": "Por favor, escribe tu nombre aquí.",
+          "instruction": "Pásala a petición negativa («Por favor, NO escribas tu nombre aquí»)",
+          "options": [
+            { "ja": "ここに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>かないでください。", "romaji": "Koko ni namae o kakanaide kudasai.", "correct": true },
+            { "ja": "ここに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きませんでください。", "romaji": "Koko ni namae o kakimasen de kudasai.", "correct": false },
+            { "ja": "ここに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>かないください。", "romaji": "Koko ni namae o kakanai kudasai.", "correct": false },
+            { "ja": "ここに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてないでください。", "romaji": "Koko ni namae o kaitenaide kudasai.", "correct": false }
+          ],
+          "explanation": "書く → 書かない (Forma ない) + でください = 書かないでください."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>心配<rt>しんぱい</rt></ruby>します。",
+          "base_romaji": "Shinpai shimasu (Preocuparse)",
+          "base_es": "Preocuparse",
+          "instruction": "Di «Por favor, no te preocupes»",
+          "options": [
+            { "ja": "<ruby>心配<rt>しんぱい</rt></ruby>しないでください。", "romaji": "Shinpai shinaide kudasai.", "correct": true },
+            { "ja": "<ruby>心配<rt>しんぱい</rt></ruby>すないでください。", "romaji": "Shinpai sunaide kudasai.", "correct": false },
+            { "ja": "<ruby>心配<rt>しんぱい</rt></ruby>しませんでください。", "romaji": "Shinpai shimasen de kudasai.", "correct": false },
+            { "ja": "<ruby>心配<rt>しんぱい</rt></ruby>してないでください。", "romaji": "Shinpai shitenaide kudasai.", "correct": false }
+          ],
+          "explanation": "する → しない + でください = しないでください."
+        },
+        {
+          "type": "dialogue",
+          "context": "Alguien va a beber un vaso de agua que no es potable",
+          "a_ja": "この<ruby>水<rt>みず</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んでもいいですか。",
+          "a_romaji": "Kono mizu o nonde mo ii desu ka.",
+          "a_es": "¿Puedo beber esta agua?",
+          "b_ja": "いいえ、[?] でください。",
+          "b_romaji": "Iie, [?] de kudasai.",
+          "b_es": "No, por favor no la bebas.",
+          "options": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>まない", "romaji": "nomanai", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みない", "romaji": "nominai", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>んで", "romaji": "nonde", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みません", "romaji": "nomimasen", "correct": false }
+          ],
+          "explanation": "飲む (Grupo 1) pasa a 飲まない delante de でください."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Por favor, no entres en esta habitación.",
+          "segments": [
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>に", "romaji": "kono heya ni" },
+            { "ja": "<ruby>入<rt>はい</rt></ruby>らない", "romaji": "hairanai" },
+            { "ja": "ください。", "romaji": "kudasai." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>入<rt>はい</rt></ruby>らないで", "romaji": "hairanaide", "correct": true },
+            { "ja": "<ruby>入<rt>はい</rt></ruby>らないを", "romaji": "hairanai o", "correct": false },
+            { "ja": "<ruby>入<rt>はい</rt></ruby>りませんで", "romaji": "hairimasen de", "correct": false },
+            { "ja": "<ruby>入<rt>はい</rt></ruby>ってない", "romaji": "haittenai", "correct": false }
+          ],
+          "explanation": "Siempre hace falta で entre ない y ください: 入らないでください."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Por favor, no uses este bolígrafo.",
+          "segments": [
+            { "ja": "このペンを", "romaji": "kono pen o" },
+            { "ja": "<ruby>使<rt>つか</rt></ruby>あないで", "romaji": "tsukaanaide" },
+            { "ja": "ください。", "romaji": "kudasai." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>使<rt>つか</rt></ruby>わないで", "romaji": "tsukawanaide", "correct": true },
+            { "ja": "<ruby>使<rt>つか</rt></ruby>いないで", "romaji": "tsukainaide", "correct": false },
+            { "ja": "<ruby>使<rt>つか</rt></ruby>わない", "romaji": "tsukawanai", "correct": false },
+            { "ja": "<ruby>使<rt>つか</rt></ruby>ってないで", "romaji": "tsukattenaide", "correct": false }
+          ],
+          "explanation": "使う termina en う, así que cambia a わ delante de ない: 使わないでください."
+        },
+        {
+          "type": "scramble",
+          "es": "Por favor, no olvides el libro de japonés.",
+          "expected": [
+            { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>の", "romaji": "nihongo no" },
+            { "key": "hon", "ja": "<ruby>本<rt>ほん</rt></ruby>を", "romaji": "hon o" },
+            { "key": "wasurenaide", "ja": "<ruby>忘<rt>わす</rt></ruby>れないで", "romaji": "wasurenaide" },
+            { "key": "kudasai", "ja": "ください。", "romaji": "kudasai." }
+          ],
+          "distractors": [
+            { "key": "wasurete", "ja": "<ruby>忘<rt>わす</rt></ruby>れて", "romaji": "wasurete" }
+          ],
+          "explanation": "忘れる (Grupo 2) → 忘れない + でください."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b11_t5",
+      "theme_title": "5. Causa y razón: 〜から (porque ...)",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Causa / Razón]</span> <span class='color-particula'>から</span>、<span class='color-verbo'>[Resultado / Acción]</span>",
+        "explanation": "<p>Además de significar «desde», la partícula <b>から</b> colocada al final de una cláusula significa <b>«porque / como»</b>:</p><p>• <b>Orden en japonés:</b> La <b>razón + から</b> va <b>PRIMERO</b>, y la <b>consecuencia</b> va <b>DESPUÉS</b>:<br>  - <ruby>時間<rt>じかん</rt></ruby>がありません<b>から</b>、タクシーで<ruby>行<rt>い</rt></ruby>きます。(<b>Como</b> no tengo tiempo, voy en taxi.)<br>  - <ruby>安<rt>やす</rt></ruby>いです<b>から</b>、これを<ruby>買<rt>か</rt></ruby>います。(<b>Porque</b> es barato, compro esto.)</p><p>• <b>Respuesta directa a «¿Por qué?» (どうして):</b> Puedes cerrar directamente con <b>〜からです</b>:<br>  - A: どうして<ruby>来<rt>き</rt></ruby>ませんでしたか。(¿Por qué no viniste?)<br>  - B: <ruby>病気<rt>びょうき</rt></ruby>でした<b>から</b>。(Porque estuve enfermo.)</p>",
+        "common_trap": "1) <b>No pongas から delante de la razón</b> como en español (<s>から雨です、行きません</s> ❌ → <b>雨ですから、行きません</b> ✅).<br>2) Con sustantivos y adjetivos-na en registro formal va <b>ですから</b> (雨ですから); en registro informal lleva <b>だから</b> (雨だから).",
+        "examples": [
+          {
+            "ja": "<ruby>雨<rt>あめ</rt></ruby>ですから、<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きません。",
+            "romaji": "Ame desu kara, kouen e ikimasen.",
+            "es": "Como llueve, no voy al parque."
+          },
+          {
+            "ja": "<ruby>明日<rt>あした</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>がありますから、<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+            "romaji": "Ashita wa shiken ga arimasu kara, benkyou shimasu.",
+            "es": "Estudio porque mañana tengo examen."
+          },
+          {
+            "ja": "おいしいですから、よく<ruby>食<rt>た</rt></ruby>べます。",
+            "romaji": "Oishii desu kara, yoku tabemasu.",
+            "es": "Lo como a menudo porque está delicioso."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Te preguntan por qué no compraste aquel bolso",
+          "a_ja": "どうしてあのかばんを<ruby>買<rt>か</rt></ruby>いませんでしたか。",
+          "a_romaji": "Doushite ano kaban o kaimasen deshita ka.",
+          "a_es": "¿Por qué no compraste aquel bolso?",
+          "b_ja": "とても<ruby>高<rt>たか</rt></ruby>かったです [?]。",
+          "b_romaji": "Totemo takakatta desu [?].",
+          "b_es": "Porque era muy caro.",
+          "options": [
+            { "ja": "から", "romaji": "kara", "correct": true },
+            { "ja": "まで", "romaji": "made", "correct": false },
+            { "ja": "が", "romaji": "ga", "correct": false },
+            { "ja": "と", "romaji": "to", "correct": false }
+          ],
+          "explanation": "A la pregunta どうして (¿por qué?) se responde cerrando la causa con から."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>寒<rt>さむ</rt></ruby>いです。コーヒーを<ruby>飲<rt>の</rt></ruby>みたいです。",
+          "base_romaji": "Samui desu. Koohii o nomitai desu.",
+          "base_es": "Hace frío. Quiero beber café.",
+          "instruction": "Únelas expresando causa («Como hace frío, quiero beber café»)",
+          "options": [
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>いですから、コーヒーを<ruby>飲<rt>の</rt></ruby>みたいです。", "romaji": "Samui desu kara, koohii o nomitai desu.", "correct": true },
+            { "ja": "から<ruby>寒<rt>さむ</rt></ruby>いです、コーヒーを<ruby>飲<rt>の</rt></ruby>みたいです。", "romaji": "Kara samui desu, koohii o nomitai desu.", "correct": false },
+            { "ja": "コーヒーを<ruby>飲<rt>の</rt></ruby>みたいですから、<ruby>寒<rt>さむ</rt></ruby>いです。", "romaji": "Koohii o nomitai desu kara, samui desu.", "correct": false },
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>いですまで、コーヒーを<ruby>飲<rt>の</rt></ruby>みたいです。", "romaji": "Samui desu made, koohii o nomitai desu.", "correct": false }
+          ],
+          "explanation": "Primero va la causa (寒いです) + から, y después la consecuencia (コーヒーを飲みたいです)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Explicas por qué vas en taxi hoy",
+          "a_ja": "<ruby>今日<rt>きょう</rt></ruby>はタクシーで<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Kyou wa takushii de ikimasu ka.",
+          "a_es": "¿Hoy vas en taxi?",
+          "b_ja": "はい、<ruby>時間<rt>じかん</rt></ruby>がありません [?]、タクシーで<ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Hai, jikan ga arimasen [?], takushii de ikimasu.",
+          "b_es": "Sí, como no tengo tiempo, voy en taxi.",
+          "options": [
+            { "ja": "から", "romaji": "kara", "correct": true },
+            { "ja": "まで", "romaji": "made", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "時間がありませんから expresa la causa antes de la decisión."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Como hoy es fiesta, no voy a la empresa.",
+          "segments": [
+            { "ja": "から<ruby>今日<rt>きょう</rt></ruby>は", "romaji": "kara kyou wa" },
+            { "ja": "<ruby>休<rt>やす</rt></ruby>みです、", "romaji": "yasumi desu," },
+            { "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きません。", "romaji": "kaisha e ikimasen." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "<ruby>今日<rt>きょう</rt></ruby>は (y poner から tras です: 休みですから)", "romaji": "kyou wa (yasumi desu kara)", "correct": true },
+            { "ja": "まで<ruby>今日<rt>きょう</rt></ruby>は", "romaji": "made kyou wa", "correct": false },
+            { "ja": "<ruby>今日<rt>きょう</rt></ruby>に", "romaji": "kyou ni", "correct": false },
+            { "ja": "<ruby>今日<rt>きょう</rt></ruby>が", "romaji": "kyou ga", "correct": false }
+          ],
+          "explanation": "から nunca encabeza la frase; siempre se coloca al final de la cláusula causal (今日は休みですから)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Como me gusta el japonés, estudio todos los días.",
+          "segments": [
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>が", "romaji": "nihongo ga" },
+            { "ja": "<ruby>好<rt>す</rt></ruby>きなから、", "romaji": "suki na kara," },
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>します。", "romaji": "mainichi benkyou shimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>好<rt>す</rt></ruby>きですから、", "romaji": "suki desu kara,", "correct": true },
+            { "ja": "<ruby>好<rt>す</rt></ruby>きから、", "romaji": "suki kara,", "correct": false },
+            { "ja": "<ruby>好<rt>す</rt></ruby>きくから、", "romaji": "sukiku kara,", "correct": false },
+            { "ja": "<ruby>好<rt>す</rt></ruby>きまで、", "romaji": "suki made,", "correct": false }
+          ],
+          "explanation": "Con adjetivos-na en formal se usa ですから (好きですから), nunca なから."
+        },
+        {
+          "type": "scramble",
+          "es": "Como mañana hace buen tiempo, vayamos al parque.",
+          "expected": [
+            { "key": "ashita", "ja": "<ruby>明日<rt>あした</rt></ruby>は", "romaji": "ashita wa" },
+            { "key": "tenki", "ja": "<ruby>天気<rt>てんき</rt></ruby>がいい", "romaji": "tenki ga ii" },
+            { "key": "desukara", "ja": "ですから、", "romaji": "desu kara," },
+            { "key": "kouen", "ja": "<ruby>公園<rt>こうえん</rt></ruby>へ", "romaji": "kouen e" },
+            { "key": "ikimashou", "ja": "<ruby>行<rt>い</rt></ruby>きましょう。", "romaji": "ikimashou." }
+          ],
+          "distractors": [
+            { "key": "made", "ja": "まで、", "romaji": "made," }
+          ],
+          "explanation": "Combinamos 〜ですから (razón) con 〜ましょう (propuesta)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b11_t6",
+      "theme_title": "6. Contraste: 〜が / 〜けど (pero ...)",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Oración A]</span> <span class='color-particula'>が / けど</span>、<span class='color-verbo'>[Oración B]</span>",
+        "explanation": "<p>Para unir dos ideas que contrastan («A, <b>pero</b> B») dentro de una misma oración, usamos <b>が</b> o <b>けど</b> justo al final de la primera cláusula:</p><p>• <b>〜が (ga):</b> Neutro y formal. Sirve tanto para hablar como para escribir.<br>  Ej. このラーメンは<ruby>高<rt>たか</rt></ruby>いです<b>が</b>、とてもおいしいです。(Este ramen es caro, <b>pero</b> está muy rico.)</p><p>• <b>〜けど (kedo):</b> Más conversacional y natural al hablar (en muy formal se alarga a <i>けれども</i>).<br>  Ej. <ruby>日本語<rt>にほんご</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しいです<b>けど</b>、<ruby>面白<rt>おもしろ</rt></ruby>いです。(El japonés es difícil, <b>pero</b> es interesante.)</p><p><b>Uso de cortesía:</b> <b>すみませんが、...</b> («Disculpe, pero...») suaviza cualquier pregunta o petición.</p>",
+        "common_trap": "1) No confundas <b>が / けど</b> (conector en medio de la frase) con <b>でも</b> (que siempre inicia una frase nueva tras punto).<br>2) A diferencia de la Forma TE (安くておいしい = barato <i>y</i> rico), cuando mezclas una cualidad <b>positiva y otra negativa</b> debes usar <b>が / けど</b> (高いですが、おいしいです).",
+        "examples": [
+          {
+            "ja": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>狭<rt>せま</rt></ruby>いですが、きれいです。",
+            "romaji": "Kono heya wa semai desu ga, kirei desu.",
+            "es": "Esta habitación es estrecha, pero está limpia."
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートへ<ruby>行<rt>い</rt></ruby>きましたが、<ruby>何<rt>なに</rt></ruby>も<ruby>買<rt>か</rt></ruby>いませんでした。",
+            "romaji": "Kinou, depaato e ikimashita ga, nanimo kaimasen deshita.",
+            "es": "Ayer fui a los grandes almacenes, pero no compré nada."
+          },
+          {
+            "ja": "すみませんが、トイレはどこですか。",
+            "romaji": "Sumimasen ga, toire wa doko desu ka.",
+            "es": "Disculpe, ¿dónde está el baño?"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Opinando sobre el japonés (contraste: difícil vs interesante)",
+          "a_ja": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>はどうですか。",
+          "a_romaji": "Nihongo no benkyou wa dou desu ka.",
+          "a_es": "¿Qué tal el estudio de japonés?",
+          "b_ja": "<ruby>難<rt>むずか</rt></ruby>しいです [?]、とても<ruby>面白<rt>おもしろ</rt></ruby>いです。",
+          "b_romaji": "Muzukashii desu [?], totemo omoshiroi desu.",
+          "b_es": "Es difícil, pero es muy interesante.",
+          "options": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "から", "romaji": "kara", "correct": false },
+            { "ja": "と", "romaji": "to", "correct": false },
+            { "ja": "まで", "romaji": "made", "correct": false }
+          ],
+          "explanation": "Al contrastar una idea negativa (難しい) con una positiva (面白い), usamos が (o けど)."
+        },
+        {
+          "type": "dialogue",
+          "context": "En conversación casual dices que te gusta el café, pero hoy bebes té",
+          "a_ja": "コーヒーを<ruby>飲<rt>の</rt></ruby>みますか。",
+          "a_romaji": "Koohii o nomimasu ka.",
+          "a_es": "¿Bebes café?",
+          "b_ja": "コーヒーは<ruby>好<rt>す</rt></ruby>きです [?]、<ruby>今日<rt>きょう</rt></ruby>はお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みたいです。",
+          "b_romaji": "Koohii wa suki desu [?], kyou wa ocha o nomitai desu.",
+          "b_es": "Me gusta el café, pero hoy quiero beber té verde.",
+          "options": [
+            { "ja": "けど", "romaji": "kedo", "correct": true },
+            { "ja": "から", "romaji": "kara", "correct": false },
+            { "ja": "も", "romaji": "mo", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "けど es el conector conversacional natural para «pero»."
+        },
+        {
+          "type": "transform",
+          "base_ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>いです。<ruby>面白<rt>おもしろ</rt></ruby>いです。",
+          "base_romaji": "Kono hon wa furui desu. Omoshiroi desu.",
+          "base_es": "Este libro es viejo. Es interesante.",
+          "instruction": "Únelas con contraste formal («Este libro es viejo, pero es interesante»)",
+          "options": [
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>いですが、<ruby>面白<rt>おもしろ</rt></ruby>いです。", "romaji": "Kono hon wa furui desu ga, omoshiroi desu.", "correct": true },
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>いですから、<ruby>面白<rt>おもしろ</rt></ruby>いです。", "romaji": "Kono hon wa furui desu kara, omoshiroi desu.", "correct": false },
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>くて、<ruby>面白<rt>おもしろ</rt></ruby>いです。", "romaji": "Kono hon wa furukute, omoshiroi desu.", "correct": false },
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>古<rt>ふる</rt></ruby>いでも、<ruby>面白<rt>おもしろ</rt></ruby>いです。", "romaji": "Kono hon wa furui demo, omoshiroi desu.", "correct": false }
+          ],
+          "explanation": "古い (negativo) vs 面白い (positivo) se conectan con ですが."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Aquel restaurante es caro, pero está delicioso.",
+          "segments": [
+            { "ja": "あのレストランは", "romaji": "ano resutoran wa" },
+            { "ja": "<ruby>高<rt>たか</rt></ruby>いですから、", "romaji": "takai desu kara," },
+            { "ja": "おいしいです。", "romaji": "oishii desu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>高<rt>たか</rt></ruby>いですが、", "romaji": "takai desu ga,", "correct": true },
+            { "ja": "<ruby>高<rt>たか</rt></ruby>くても、", "romaji": "takakutemo,", "correct": false },
+            { "ja": "<ruby>高<rt>たか</rt></ruby>いまで、", "romaji": "takai made,", "correct": false },
+            { "ja": "<ruby>高<rt>たか</rt></ruby>いでも、", "romaji": "takai demo,", "correct": false }
+          ],
+          "explanation": "から significa «porque»; para expresar «pero» debemos usar が (o けど)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Disculpe, pero ¿dónde está la estación?",
+          "segments": [
+            { "ja": "すみません", "romaji": "sumimasen" },
+            { "ja": "から、", "romaji": "kara," },
+            { "ja": "<ruby>駅<rt>えき</rt></ruby>はどこですか。", "romaji": "eki wa doko desu ka." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "が、", "romaji": "ga,", "correct": true },
+            { "ja": "まで、", "romaji": "made,", "correct": false },
+            { "ja": "と、", "romaji": "to,", "correct": false },
+            { "ja": "を、", "romaji": "o,", "correct": false }
+          ],
+          "explanation": "La fórmula educada para abordar a alguien siempre es すみませんが (o すみませんけど)."
+        },
+        {
+          "type": "scramble",
+          "es": "Quiero ir a Japón, pero no tengo dinero (お金).",
+          "expected": [
+            { "key": "nihon", "ja": "<ruby>日本<rt>にほん</rt></ruby>へ", "romaji": "Nihon e" },
+            { "key": "ikitai", "ja": "<ruby>行<rt>い</rt></ruby>きたい", "romaji": "ikitai" },
+            { "key": "desuga", "ja": "ですが、", "romaji": "desu ga," },
+            { "key": "okane", "ja": "お<ruby>金<rt>かね</rt></ruby>が", "romaji": "okane ga" },
+            { "key": "arimasen", "ja": "ありません。", "romaji": "arimasen." }
+          ],
+          "distractors": [
+            { "key": "kara", "ja": "ですから、", "romaji": "desu kara," }
+          ],
+          "explanation": "行きたいですが (quiero ir, pero...) + お金がありません (no tengo dinero)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b11_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 11",
+      "items": [
+        {
+          "type": "dialogue",
+          "context": "Pidiendo un objeto deseado (ほしい) vs acción deseada (たい)",
+          "a_ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>何<rt>なに</rt></ruby>がいちばんほしいですか。",
+          "a_romaji": "Ima, nani ga ichiban hoshii desu ka.",
+          "a_es": "¿Qué es lo que más quieres ahora?",
+          "b_ja": "<ruby>新<rt>あたら</rt></ruby>しいカメラ [?] ほしいです。",
+          "b_romaji": "Atarashii kamera [?] hoshii desu.",
+          "b_es": "Quiero una cámara nueva.",
+          "options": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "Con ほしい siempre usamos が delante del sustantivo deseado."
+        },
+        {
+          "type": "dialogue",
+          "context": "Aceptando una invitación a comer",
+          "a_ja": "<ruby>一緒<rt>いっしょ</rt></ruby>にラーメンを<ruby>食<rt>た</rt></ruby>べませんか。",
+          "a_romaji": "Issho ni raamen o tabemasen ka.",
+          "a_es": "¿Comemos ramen juntos?",
+          "b_ja": "ええ、[?]！",
+          "b_romaji": "Ee, [?]!",
+          "b_es": "¡Sí, comamos!",
+          "options": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べましょう", "romaji": "tabemashou", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べません", "romaji": "tabemasen", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べないでください", "romaji": "tabenaide kudasai", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べたくないです", "romaji": "tabetakunai desu", "correct": false }
+          ],
+          "explanation": "Se acepta la invitación con 〜ましょう."
+        },
+        {
+          "type": "transform",
+          "base_ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>います。",
+          "base_romaji": "Koko de tabako o suimasu.",
+          "base_es": "Fumo aquí.",
+          "instruction": "Pide educadamente que NO fumen aquí (〜ないでください)",
+          "options": [
+            { "ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>わないでください。", "romaji": "Koko de tabako o suwanaide kudasai.", "correct": true },
+            { "ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>あないでください。", "romaji": "Koko de tabako o suaanaide kudasai.", "correct": false },
+            { "ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>いませんでください。", "romaji": "Koko de tabako o suimasen de kudasai.", "correct": false },
+            { "ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>わないください。", "romaji": "Koko de tabako o suwanai kudasai.", "correct": false }
+          ],
+          "explanation": "吸う (termina en う) → 吸わない + でください."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Trabajo desde las 9 hasta las 5.",
+          "segments": [
+            { "ja": "9<ruby>時<rt>じ</rt></ruby>にから", "romaji": "kuji ni kara" },
+            { "ja": "5<ruby>時<rt>じ</rt></ruby>まで", "romaji": "goji made" },
+            { "ja": "<ruby>働<rt>はたら</rt></ruby>きます。", "romaji": "hatarakimasu." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "9<ruby>時<rt>じ</rt></ruby>から", "romaji": "kuji kara", "correct": true },
+            { "ja": "9<ruby>時<rt>じ</rt></ruby>まで", "romaji": "kuji made", "correct": false },
+            { "ja": "9<ruby>時<rt>じ</rt></ruby>でから", "romaji": "kuji de kara", "correct": false },
+            { "ja": "から9<ruby>時<rt>じ</rt></ruby>", "romaji": "kara kuji", "correct": false }
+          ],
+          "explanation": "から reemplaza a に; nunca se escriben juntas."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Hoy no quiero estudiar japonés.",
+          "segments": [
+            { "ja": "<ruby>今日<rt>きょう</rt></ruby>は", "romaji": "kyou wa" },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>を", "romaji": "nihongo o" },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>したいじゃないです。", "romaji": "benkyou shitai janai desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>したくないです。", "romaji": "benkyou shitakunai desu.", "correct": true },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>したいません。", "romaji": "benkyou shitaimasen.", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>するたくないです。", "romaji": "benkyou surutakunai desu.", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しほしくないです。", "romaji": "benkyou shi hoshikunai desu.", "correct": false }
+          ],
+          "explanation": "〜たい se conjuga como adjetivo-i: したい → したくないです."
+        },
+        {
+          "type": "scramble",
+          "es": "Como hace calor hoy, quiero beber agua fría (冷たい水 / つめたいみず).",
+          "expected": [
+            { "key": "kyou", "ja": "<ruby>今日<rt>きょう</rt></ruby>は", "romaji": "kyou wa" },
+            { "key": "atsui", "ja": "<ruby>暑<rt>あつ</rt></ruby>いですから、", "romaji": "atsui desu kara," },
+            { "key": "tsumetai", "ja": "<ruby>冷<rt>つめ</rt></ruby>たい<ruby>水<rt>みず</rt></ruby>を", "romaji": "tsumetai mizu o" },
+            { "key": "nomitai", "ja": "<ruby>飲<rt>の</rt></ruby>みたいです。", "romaji": "nomitai desu." }
+          ],
+          "distractors": [
+            { "key": "ga", "ja": "<ruby>暑<rt>あつ</rt></ruby>いですが、", "romaji": "atsui desu ga," }
+          ],
+          "explanation": "暑いですから (causa) + 冷たい水を飲みたいです (deseo)."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>私<rt>わたし</rt></ruby>は<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>金曜日<rt>きんようび</rt></ruby>まで9<ruby>時<rt>じ</rt></ruby>から5<ruby>時<rt>じ</rt></ruby>まで<ruby>働<rt>はたら</rt></ruby>きます。<ruby>仕事<rt>しごと</rt></ruby>は<ruby>大変<rt>たいへん</rt></ruby>ですが、とても<ruby>面白<rt>おもしろ</rt></ruby>いです。<ruby>今年<rt>ことし</rt></ruby>の<ruby>夏<rt>なつ</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きたいですから、<ruby>毎日<rt>まいにち</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。<ruby>新<rt>あたら</rt></ruby>しいカメラもほしいです。<ruby>明日<rt>あした</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>とデパートへ<ruby>行<rt>い</rt></ruby>きましょう。",
+          "romaji_support": "Watashi wa getsuyoubi kara kinyoubi made kuji kara goji made hatarakimasu. Shigoto wa taihen desu ga, totemo omoshiroi desu. Kotoshi no natsu, Nihon e ikitai desu kara, mainichi nihongo o benkyou shite imasu. Atarashii kamera mo hoshii desu. Ashita, tomodachi to depaato e ikimashou.",
+          "es_support": "Trabajo de lunes a viernes, de 9 a 5. El trabajo es duro, pero es muy interesante. Como quiero ir a Japón este verano, estoy estudiando japonés todos los días. También quiero una cámara nueva. Mañana vayamos a los grandes almacenes con un amigo.",
+          "questions": [
+            {
+              "question": "¿Cuál es el horario de trabajo del narrador?",
+              "options": [
+                "De lunes a sábado, de 9 a 5",
+                "De lunes a viernes, de 9 a 5",
+                "De lunes a viernes, de 10 a 6"
+              ],
+              "expected": "De lunes a viernes, de 9 a 5"
+            },
+            {
+              "question": "¿Por qué está estudiando japonés todos los días?",
+              "options": [
+                "Porque su trabajo es aburrido",
+                "Porque quiere ir a Japón este verano",
+                "Porque quiere comprar un libro"
+              ],
+              "expected": "Porque quiere ir a Japón este verano"
+            },
+            {
+              "question": "¿Qué objeto quiere conseguir el narrador?",
+              "options": [
+                "Un reloj nuevo",
+                "Un coche nuevo",
+                "Una cámara nueva"
+              ],
+              "expected": "Una cámara nueva"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

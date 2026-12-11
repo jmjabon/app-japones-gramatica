@@ -1,0 +1,265 @@
+{
+  "block_id": "n5_final",
+  "block_title": "Certificación JLPT N5: Simulacros y Examen Final",
+  "themes": [
+    {
+      "theme_id": "n5_mock_1",
+      "type": "mock",
+      "theme_title": "Simulacro 1: Fundamentos y Partículas (B1–B6)",
+      "source_blocks": ["n5_b1", "n5_b2", "n5_b3", "n5_b4", "n5_b5", "n5_b6"],
+      "question_count": 15,
+      "pass_percent": 100
+    },
+    {
+      "theme_id": "n5_mock_2",
+      "type": "mock",
+      "theme_title": "Simulacro 2: Pasado, Adjetivos y Forma TE (B7–B12)",
+      "source_blocks": ["n5_b7", "n5_b8", "n5_b9", "n5_b10", "n5_b11", "n5_b12"],
+      "question_count": 15,
+      "pass_percent": 100
+    },
+    {
+      "theme_id": "n5_mock_3",
+      "type": "mock",
+      "theme_title": "Simulacro 3: Repaso Global N5 (B1–B12)",
+      "source_blocks": ["n5_b1", "n5_b2", "n5_b3", "n5_b4", "n5_b5", "n5_b6", "n5_b7", "n5_b8", "n5_b9", "n5_b10", "n5_b11", "n5_b12"],
+      "question_count": 20,
+      "pass_percent": 100
+    },
+    {
+      "theme_id": "n5_final_exam",
+      "type": "final_exam",
+      "theme_title": "Examen Final JLPT N5",
+      "pass_percent": 100,
+      "unlock_label": "Desbloquea el nivel N4",
+      "items": [
+        {
+          "type": "dialogue",
+          "context": "A tiene un libro en su mano y pregunta. B responde con el demostrativo correcto y negación formal.",
+          "a_ja": "これは<ruby>先生<rt>せんせい</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>ですか。",
+          "a_romaji": "Kore wa sensei no hon desu ka.",
+          "a_es": "¿Este es el libro del profesor?",
+          "b_ja": "いいえ、[?] は<ruby>先生<rt>せんせい</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>ではありません。",
+          "b_romaji": "Iie, [?] wa sensei no hon dewa arimasen.",
+          "b_es": "No, ese no es el libro del profesor.",
+          "options": [
+            { "ja": "それ", "romaji": "sore", "correct": true },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "その", "romaji": "sono", "correct": false },
+            { "ja": "そこ", "romaji": "soko", "correct": false }
+          ],
+          "explanation": "Lo que está en manos de A (これ) es それ para B, y va sin sustantivo detrás."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Todos los días me levanto a las 7 y voy a la escuela en tren.",
+          "segments": [
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>に", "romaji": "mainichi ni" },
+            { "ja": "7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、", "romaji": "shichiji ni okite," },
+            { "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>で", "romaji": "densha de" },
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "gakkou e ikimasu." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>、", "romaji": "mainichi,", "correct": true },
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>で", "romaji": "mainichi de", "correct": false },
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>を", "romaji": "mainichi o", "correct": false },
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>へ", "romaji": "mainichi e", "correct": false }
+          ],
+          "explanation": "毎日 es una referencia temporal relativa y nunca lleva に detrás."
+        },
+        {
+          "type": "dialogue",
+          "context": "Adverbio de frecuencia negativa + pasado",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>、よく<ruby>勉強<rt>べんきょう</rt></ruby>しましたか。",
+          "a_romaji": "Kinou, yoku benkyou shimashita ka.",
+          "a_es": "¿Estudiaste mucho ayer?",
+          "b_ja": "いいえ、あまり [?]。",
+          "b_romaji": "Iie, amari [?].",
+          "b_es": "No, casi no estudié.",
+          "options": [
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しませんでした", "romaji": "benkyou shimasen deshita", "correct": true },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しました", "romaji": "benkyou shimashita", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しません", "romaji": "benkyou shimasen", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>じゃなかったです", "romaji": "benkyou janakatta desu", "correct": false }
+          ],
+          "explanation": "Con 昨日 (pasado) y あまり (negativa obligatoria), corresponde 勉強しませんでした."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>天気<rt>てんき</rt></ruby>はいいです。",
+          "base_romaji": "Kinou no tenki wa ii desu.",
+          "base_es": "Corrige el tiempo verbal usando la excepción いい",
+          "instruction": "Di «El tiempo de ayer estuvo bueno y cálido (暖かい)»",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がよくて、<ruby>暖<rt>あたた</rt></ruby>かかったです。", "romaji": "Kinou wa tenki ga yokute, atatakakatta desu.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がいくて、<ruby>暖<rt>あたた</rt></ruby>かかったです。", "romaji": "Kinou wa tenki ga ikute, atatakakatta desu.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がよかったで、<ruby>暖<rt>あたた</rt></ruby>かかったです。", "romaji": "Kinou wa tenki ga yokatta de, atatakakatta desu.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がいいで、<ruby>暖<rt>あたた</rt></ruby>かいでした。", "romaji": "Kinou wa tenki ga ii de, atatakai deshita.", "correct": false }
+          ],
+          "explanation": "いい en Forma TE es よくて, y el pasado recae únicamente en el último adjetivo (暖かかったです)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "La habitación se volvió limpia y tranquila.",
+          "segments": [
+            { "ja": "<ruby>部屋<rt>へや</rt></ruby>は", "romaji": "heya wa" },
+            { "ja": "きれくて、", "romaji": "kirekute," },
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かに", "romaji": "shizuka ni" },
+            { "ja": "なりました。", "romaji": "narimashita." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "きれいで、", "romaji": "kirei de,", "correct": true },
+            { "ja": "きれいなで、", "romaji": "kirei na de,", "correct": false },
+            { "ja": "きれいくて、", "romaji": "kireikute,", "correct": false },
+            { "ja": "きれいと、", "romaji": "kirei to,", "correct": false }
+          ],
+          "explanation": "きれい es adjetivo-NA (falso adjetivo-i), por lo que su Forma TE es きれいで."
+        },
+        {
+          "type": "dialogue",
+          "context": "Pidiendo permiso vs norma estricta en una biblioteca",
+          "a_ja": "すみませんが、ここでパンを<ruby>食<rt>た</rt></ruby>べてもいいですか。",
+          "a_romaji": "Sumimasen ga, koko de pan o tabete mo ii desu ka.",
+          "a_es": "Disculpe, ¿puedo comer pan aquí?",
+          "b_ja": "いいえ、ここでは<ruby>食<rt>た</rt></ruby>べて [?]。",
+          "b_romaji": "Iie, koko de wa tabete [?].",
+          "b_es": "No, aquí está prohibido comer.",
+          "options": [
+            { "ja": "はいけません", "romaji": "wa ikemasen", "correct": true },
+            { "ja": "もいけません", "romaji": "mo ikemasen", "correct": false },
+            { "ja": "いません", "romaji": "imasen", "correct": false },
+            { "ja": "ください", "romaji": "kudasai", "correct": false }
+          ],
+          "explanation": "La prohibición siempre se construye con Forma TE + はいけません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Este es el café que preparó María.",
+          "segments": [
+            { "ja": "これは", "romaji": "kore wa" },
+            { "ja": "マリアさんは", "romaji": "Maria-san wa" },
+            { "ja": "<ruby>作<rt>つく</rt></ruby>った", "romaji": "tsukutta" },
+            { "ja": "コーヒーです。", "romaji": "koohii desu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "マリアさんが", "romaji": "Maria-san ga", "correct": true },
+            { "ja": "マリアさんを", "romaji": "Maria-san o", "correct": false },
+            { "ja": "マリアさんに", "romaji": "Maria-san ni", "correct": false },
+            { "ja": "マリアさんで", "romaji": "Maria-san de", "correct": false }
+          ],
+          "explanation": "Dentro de una oración subordinada que modifica a un sustantivo, el sujeto lleva が (nunca は)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Te preguntan si ya has visto la nueva película",
+          "a_ja": "もうあの<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ましたか。",
+          "a_romaji": "Mou ano eiga o mimashita ka.",
+          "a_es": "¿Ya viste aquella película?",
+          "b_ja": "いいえ、まだ [?]。",
+          "b_romaji": "Iie, mada [?].",
+          "b_es": "No, todavía no la he visto.",
+          "options": [
+            { "ja": "<ruby>見<rt>み</rt></ruby>ていません", "romaji": "mite imasen", "correct": true },
+            { "ja": "<ruby>見<rt>み</rt></ruby>ませんでした", "romaji": "mimasen deshita", "correct": false },
+            { "ja": "<ruby>見<rt>み</rt></ruby>ません", "romaji": "mimasen", "correct": false },
+            { "ja": "<ruby>見<rt>み</rt></ruby>っていません", "romaji": "mitte imasen", "correct": false }
+          ],
+          "explanation": "«Todavía no» siempre se expresa con まだ + Forma TE + いません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。",
+          "base_romaji": "Nihon e ikimasu. Nihongo o benkyou shimashita.",
+          "base_es": "Secuencia temporal en pasado con 前に",
+          "instruction": "Di «Antes de ir a Japón, estudié japonés»",
+          "options": [
+            { "ja": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>く<ruby>前<rt>まえ</rt></ruby>に、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。", "romaji": "Nihon e iku mae ni, nihongo o benkyou shimashita.", "correct": true },
+            { "ja": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>った<ruby>前<rt>まえ</rt></ruby>に、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。", "romaji": "Nihon e itta mae ni, nihongo o benkyou shimashita.", "correct": false },
+            { "ja": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って<ruby>前<rt>まえ</rt></ruby>に、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。", "romaji": "Nihon e itte mae ni, nihongo o benkyou shimashita.", "correct": false },
+            { "ja": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くから、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しました。", "romaji": "Nihon e iku kara, nihongo o benkyou shimashita.", "correct": false }
+          ],
+          "explanation": "Delante de 前に siempre se usa la forma de diccionario (行く前に), incluso si la oración principal está en pasado."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Por favor, no olvides el paraguas.",
+          "segments": [
+            { "ja": "<ruby>傘<rt>かさ</rt></ruby>を", "romaji": "kasa o" },
+            { "ja": "<ruby>忘<rt>わす</rt></ruby>れませんで", "romaji": "wasuremasen de" },
+            { "ja": "ください。", "romaji": "kudasai." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>忘<rt>わす</rt></ruby>れないで", "romaji": "wasurenaide", "correct": true },
+            { "ja": "<ruby>忘<rt>わす</rt></ruby>れない", "romaji": "wasurenai", "correct": false },
+            { "ja": "<ruby>忘<rt>わす</rt></ruby>れてないで", "romaji": "wasuretenaide", "correct": false },
+            { "ja": "<ruby>忘<rt>わす</rt></ruby>れらないで", "romaji": "wasureranaide", "correct": false }
+          ],
+          "explanation": "La petición negativa siempre usa Forma ない + でください: 忘れないでください."
+        },
+        {
+          "type": "scramble",
+          "es": "Creo que el tren es más rápido que el autobús.",
+          "expected": [
+            { "key": "densha", "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>は", "romaji": "densha wa" },
+            { "key": "basu", "ja": "バスより", "romaji": "basu yori" },
+            { "key": "hayai", "ja": "<ruby>速<rt>はや</rt></ruby>いと", "romaji": "hayai to" },
+            { "key": "omoimasu", "ja": "<ruby>思<rt>おも</rt></ruby>います。", "romaji": "omoimasu." }
+          ],
+          "distractors": [
+            { "key": "hayaida", "ja": "<ruby>速<rt>はや</rt></ruby>いだと", "romaji": "hayai da to" },
+            { "key": "nohouga", "ja": "バスのほうが", "romaji": "basu no hou ga" }
+          ],
+          "explanation": "Combinamos el comparativo より con la opinión と思います (sin だ tras adjetivo-i)."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>私<rt>わたし</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>大学<rt>だいがく</rt></ruby>で<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。<ruby>月曜日<rt>げつようび</rt></ruby>から<ruby>金曜日<rt>きんようび</rt></ruby>まで9<ruby>時<rt>じ</rt></ruby>から3<ruby>時<rt>じ</rt></ruby>までクラスがあります。<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>遊<rt>あそ</rt></ruby>びに<ruby>行<rt>い</rt></ruby>きました。<ruby>京都<rt>きょうと</rt></ruby>は<ruby>東京<rt>とうきょう</rt></ruby>より<ruby>静<rt>しず</rt></ruby>かで、とてもきれいでした。<ruby>京都<rt>きょうと</rt></ruby>で<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ったり、おいしいお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んだりしました。<ruby>日本<rt>にほん</rt></ruby>の<ruby>町<rt>まち</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>京都<rt>きょうと</rt></ruby>がいちばん<ruby>好<rt>す</rt></ruby>きになりました。まだ<ruby>大阪<rt>おおさか</rt></ruby>へ<ruby>行<rt>い</rt></ruby>ったことがありませんから、<ruby>来月<rt>らいげつ</rt></ruby><ruby>行<rt>い</rt></ruby>きたいと<ruby>思<rt>おも</rt></ruby>います。",
+          "romaji_support": "Watashi wa ima, Toukyou no daigaku de nihongo o benkyou shite imasu. Getsuyoubi kara kinyoubi made kuji kara sanji made kurasu ga arimasu. Senshuu no nichiyoubi, tomodachi to densha de Kyouto e asobi ni ikimashita. Kyouto wa Toukyou yori shizuka de, totemo kirei deshita. Kyouto de shashin o tottari, oishii ocha o nondari shimashita. Nihon no machi no naka de Kyouto ga ichiban suki ni narimashita. Mada Oosaka e itta koto ga arimasen kara, raigetsu ikitai to omoimasu.",
+          "es_support": "Ahora estoy estudiando japonés en una universidad de Tokio. Tengo clase de lunes a viernes, de 9 a 3. El domingo pasado fui a Kioto en tren con un amigo a pasar el día. Kioto era más tranquilo que Tokio y muy bonito. En Kioto hice cosas como sacar fotos y beber un té verde delicioso. De entre las ciudades de Japón, Kioto se ha convertido en la que más me gusta. Como todavía no he ido nunca a Osaka, creo que quiero ir el mes que viene.",
+          "questions": [
+            {
+              "question": "¿Cuál es el horario de clases del narrador?",
+              "options": [
+                "De lunes a viernes, de 9 a 3",
+                "Todos los días, de 9 a 5",
+                "Los fines de semana, de 9 a 3"
+              ],
+              "expected": "De lunes a viernes, de 9 a 3"
+            },
+            {
+              "question": "¿Cómo compara el narrador Kioto con Tokio?",
+              "options": [
+                "Tokio es más tranquilo que Kioto",
+                "Kioto es más tranquilo que Tokio y muy bonito",
+                "Kioto es más grande que Tokio"
+              ],
+              "expected": "Kioto es más tranquilo que Tokio y muy bonito"
+            },
+            {
+              "question": "¿Qué actividades hizo en Kioto?",
+              "options": [
+                "Estudió japonés y compró libros",
+                "Sacó fotos y bebió té verde, entre otras cosas",
+                "No hizo nada porque llovió"
+              ],
+              "expected": "Sacó fotos y bebió té verde, entre otras cosas"
+            },
+            {
+              "question": "¿Por qué quiere ir a Osaka el mes que viene?",
+              "options": [
+                "Porque ya fue una vez y le encantó",
+                "Porque tiene clase allí",
+                "Porque todavía no ha ido nunca a Osaka"
+              ],
+              "expected": "Porque todavía no ha ido nunca a Osaka"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

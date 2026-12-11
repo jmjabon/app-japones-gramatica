@@ -2,9 +2,7 @@
 
 const shuffle = (arr) => [...arr].sort(() => Math.random() - 0.5);
 
-export const startExerciseSession = ({ theme, exercises, isExam, onComplete, onExit }) => {
-    // En práctica normal usamos cola dinámica (si fallas, vuelve al final)
-    // En examen se recorre una sola vez y exige 0 errores
+export const startExerciseSession = ({ theme, exercises, isExam, passPercent = 100, onComplete, onExit }) => {
     let queue = exercises.map((ex, idx) => ({ ...ex, _uid: idx }));
     const totalInitial = queue.length;
     let completedCount = 0;
@@ -19,13 +17,16 @@ export const startExerciseSession = ({ theme, exercises, isExam, onComplete, onE
             if (isExam) {
                 examErrors++;
             } else {
-                // Reencolar al final para volver a practicarlo sin reiniciar la lección
                 queue.push({ ...currentItem, _retry: true });
             }
         }
 
         if (queue.length === 0) {
-            return onComplete({ passed: isExam ? examErrors === 0 : true, errors: examErrors });
+            const scorePercent = totalInitial > 0
+                ? Math.round(((totalInitial - examErrors) / totalInitial) * 100)
+                : 100;
+            const passed = isExam ? scorePercent >= passPercent : true;
+            return onComplete({ passed, errors: examErrors, scorePercent, passPercent });
         }
         renderCurrent();
     };

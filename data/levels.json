@@ -14,7 +14,10 @@
       "./data/n5/block_07.json",
       "./data/n5/block_08.json",
       "./data/n5/block_09.json",
-      "./data/n5/block_10.json"
+      "./data/n5/block_10.json",
+      "./data/n5/block_11.json",
+      "./data/n5/block_12.json",
+      "./data/n5/final_n5.json"
     ]
   },
   {
@@ -22,6 +25,7 @@
     "label": "N4",
     "subtitle": "Básico",
     "color": "emerald",
+    "requires_theme": "n5_final_exam",
     "blocks": []
   },
   {
@@ -29,6 +33,7 @@
     "label": "N3",
     "subtitle": "Intermedio",
     "color": "amber",
+    "requires_theme": "n4_final_exam",
     "blocks": []
   },
   {
@@ -36,6 +41,7 @@
     "label": "N2",
     "subtitle": "Avanzado",
     "color": "rose",
+    "requires_theme": "n3_final_exam",
     "blocks": []
   },
   {
@@ -43,6 +49,7 @@
     "label": "N1",
     "subtitle": "Maestría",
     "color": "slate",
+    "requires_theme": "n2_final_exam",
     "blocks": []
   }
 ]
