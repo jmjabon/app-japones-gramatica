@@ -1,0 +1,1151 @@
+{
+  "block_id": "n5_b4",
+  "block_title": "Bloque 4: Partículas Esenciales (を・で・へ・に)",
+  "themes": [
+    {
+      "theme_id": "n5_b4_t1",
+      "theme_title": "1. Partícula を (Objeto directo)",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> <span class='color-objeto'>[Objeto]</span> <span class='color-particula'>を</span> <span class='color-verbo'>[Verbo de acción]</span>",
+        "explanation": "<p>La partícula <b>を</b> marca el <b>objeto directo</b>: la cosa que recibe directamente la acción del verbo (lo que comes, bebes, lees, ves, compras o estudias).</p><p>• Se escribe <b>を</b> (<i>wo</i> en teclado), pero en el japonés moderno se pronuncia simplemente <b>o</b>.<br>• A diferencia del español («bebo agua»), en japonés el objeto + <b>を</b> siempre va <b>delante del verbo</b>: <ruby>水<rt>みず</rt></ruby><b>を</b><ruby>飲<rt>の</rt></ruby>みます.</p>",
+        "common_trap": "1) Nunca uses <b>を</b> con el verbo <b>です</b> ni con verbos de movimiento como <b><ruby>行<rt>い</rt></ruby>きます</b> (<s>学校を行きます</s> ❌).<br>2) No pongas el objeto detrás del verbo como en español (<s>食べますパンを</s> ❌ → <b>パンを食べます</b> ✅).",
+        "examples": [
+          {
+            "ja": "<ruby>私<rt>わたし</rt></ruby>はパンを<ruby>食<rt>た</rt></ruby>べます。",
+            "romaji": "Watashi wa pan o tabemasu.",
+            "es": "Yo como pan."
+          },
+          {
+            "ja": "<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+            "romaji": "Mainichi, nihongo o benkyou shimasu.",
+            "es": "Todos los días estudio japonés."
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます。",
+            "romaji": "Tanaka-san wa ongaku o kikimasu.",
+            "es": "El Sr. Tanaka escucha música."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "En la cafetería, un amigo te pregunta qué tomas por la mañana",
+          "a_ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みますか。",
+          "a_romaji": "Maiasa, nani o nomimasu ka.",
+          "a_es": "¿Qué bebes todas las mañanas?",
+          "b_ja": "コーヒー [?] <ruby>飲<rt>の</rt></ruby>みます。",
+          "b_romaji": "Koohii [?] nomimasu.",
+          "b_es": "Bebo café.",
+          "options": [
+            { "ja": "を", "romaji": "o (wo)", "correct": true },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "コーヒー es el objeto directo de 飲みます (beber), por eso lleva を."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando qué estás leyendo ahora",
+          "a_ja": "<ruby>何<rt>なに</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みますか。",
+          "a_romaji": "Nani o yomimasu ka.",
+          "a_es": "¿Qué lees?",
+          "b_ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>新聞<rt>しんぶん</rt></ruby> [?] <ruby>読<rt>よ</rt></ruby>みます。",
+          "b_romaji": "Nihon no shinbun [?] yomimasu.",
+          "b_es": "Leo el periódico de Japón.",
+          "options": [
+            { "ja": "を", "romaji": "o (wo)", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "El bloque 日本の新聞 es lo que se lee (objeto directo), marcado con を."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>水<rt>みず</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。",
+          "base_romaji": "Watashi wa mizu o nomimasu.",
+          "base_es": "Yo bebo agua.",
+          "instruction": "Cambia el objeto directo por «té verde» (お茶)",
+          "options": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "Watashi wa ocha o nomimasu.", "correct": true },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はお<ruby>茶<rt>ちゃ</rt></ruby>は<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "Watashi wa ocha wa nomimasu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>を<ruby>茶<rt>ちゃ</rt></ruby>は<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "Watashi o cha wa nomimasu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>飲<rt>の</rt></ruby>みますお<ruby>茶<rt>ちゃ</rt></ruby>を。", "romaji": "Watashi wa nomimasu ocha o.", "correct": false }
+          ],
+          "explanation": "El objeto directo お茶 siempre va antes del verbo seguido de を."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+          "base_romaji": "Eiga o mimasu.",
+          "base_es": "Veo una película.",
+          "instruction": "Cambia la frase para decir «No compro este libro» (この本 / 買います)",
+          "options": [
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>を<ruby>買<rt>か</rt></ruby>いません。", "romaji": "Kono hon o kaimasen.", "correct": true },
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>の<ruby>買<rt>か</rt></ruby>いません。", "romaji": "Kono hon no kaimasen.", "correct": false },
+            { "ja": "これ<ruby>本<rt>ほん</rt></ruby>を<ruby>買<rt>か</rt></ruby>いません。", "romaji": "Kore hon o kaimasen.", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いませんこの<ruby>本<rt>ほん</rt></ruby>を。", "romaji": "Kaimasen kono hon o.", "correct": false }
+          ],
+          "explanation": "この本 (este libro) es el objeto directo y lleva を delante del verbo negativo 買いません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Tanaka escribe una carta.",
+          "segments": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>手紙<rt>てがみ</rt></ruby>", "romaji": "tegami" },
+            { "ja": "の", "romaji": "no" },
+            { "ja": "<ruby>書<rt>か</rt></ruby>きます。", "romaji": "kakimasu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "を", "romaji": "o (wo)", "correct": true },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "も", "romaji": "mo", "correct": false },
+            { "ja": "です", "romaji": "desu", "correct": false }
+          ],
+          "explanation": "の solo une sustantivos; para unir el objeto directo (手紙) con el verbo (書きます) hace falta を."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Yo soy estudiante. (¡Atención: aquí NO hay verbo de acción!)",
+          "segments": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>学生<rt>がくせい</rt></ruby>", "romaji": "gakusei" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "です。", "romaji": "desu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "です no lleva objeto directo. Entre el sustantivo 学生 y です no va ninguna partícula."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablando sobre estudios de idiomas",
+          "a_ja": "マリアさんは<ruby>英語<rt>えいご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
+          "a_romaji": "Maria-san wa eigo o benkyou shimasu ka.",
+          "a_es": "¿María estudia inglés?",
+          "b_ja": "いいえ、<ruby>日本語<rt>にほんご</rt></ruby> [?] <ruby>勉強<rt>べんきょう</rt></ruby>します。",
+          "b_romaji": "Iie, nihongo [?] benkyou shimasu.",
+          "b_es": "No, estudia japonés.",
+          "options": [
+            { "ja": "を", "romaji": "o (wo)", "correct": true },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "日本語 es lo que se estudia (objeto directo de 勉強します), por eso usamos を."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Yo como pescado.",
+          "segments": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>魚<rt>さかな</rt></ruby>", "romaji": "sakana" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べます。", "romaji": "tabemasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "は (y 魚を)", "romaji": "wa (y sakana o)", "correct": true },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "Si pones を después de 私, el pescado te estaría comiendo a ti. El sujeto lleva は y el objeto lleva を."
+        },
+        {
+          "type": "scramble",
+          "es": "El Sr. Yamada escucha música.",
+          "expected": [
+            { "key": "yamada", "ja": "<ruby>山田<rt>やまだ</rt></ruby>さん", "romaji": "Yamada-san" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "ongaku", "ja": "<ruby>音楽<rt>おんがく</rt></ruby>", "romaji": "ongaku" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "kikimasu", "ja": "<ruby>聞<rt>き</rt></ruby>きます。", "romaji": "kikimasu." }
+          ],
+          "distractors": [
+            { "key": "de", "ja": "で", "romaji": "de" }
+          ],
+          "explanation": "Estructura base: [Sujeto] は [Objeto] を [Verbo]."
+        },
+        {
+          "type": "scramble",
+          "es": "Yo también saco fotos (写真を撮ります).",
+          "expected": [
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "shashin", "ja": "<ruby>写真<rt>しゃしん</rt></ruby>", "romaji": "shashin" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "torimasu", "ja": "<ruby>撮<rt>と</rt></ruby>ります。", "romaji": "torimasu." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "no", "ja": "の", "romaji": "no" }
+          ],
+          "explanation": "も sustituye a は, mientras que 写真 mantiene su partícula を delante de 撮ります."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b4_t2",
+      "theme_title": "2. Partícula で (Lugar de acción y medio)",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Lugar de acción / Medio]</span> <span class='color-particula'>で</span> <span class='color-verbo'>[Verbo]</span>",
+        "explanation": "<p>La partícula <b>で (de)</b> tiene dos usos fundamentales en el nivel N5:</p><p>1. <b>Escenario donde ocurre una acción («en»):</b> Siempre que realices una acción activa (comer, estudiar, comprar, leer, trabajar) en un lugar, ese lugar lleva <b>で</b>.<br>• <ruby>図書館<rt>としょかん</rt></ruby><b>で</b><ruby>勉強<rt>べんきょう</rt></ruby>します。(Estudio <b>en</b> la biblioteca.)</p><p>2. <b>Medio, transporte, herramienta o idioma («en / con»):</b><br>• <b>Transporte:</b> <ruby>電車<rt>でんしゃ</rt></ruby><b>で</b><ruby>行<rt>い</rt></ruby>きます。(Voy <b>en</b> tren.)<br>• <b>Herramienta:</b> はし<b>で</b><ruby>食<rt>た</rt></ruby>べます。(Como <b>con</b> palillos.)<br>• <b>Idioma:</b> <ruby>日本語<rt>にほんご</rt></ruby><b>で</b><ruby>話<rt>はな</rt></ruby>します。(Hablo <b>en</b> japonés.)</p>",
+        "common_trap": "1) No confundas <b>で</b> con <b>に</b> para el lugar de una acción: «comer en un restaurante» es <b>レストランで</b><ruby>食<rt>た</rt></ruby>べます (nunca <s>レストランに食べます</s>).<br>2) No uses <b>で</b> para indicar el destino al que vas (para eso usaremos <b>へ / に</b> en el siguiente tema).",
+        "examples": [
+          {
+            "ja": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+            "romaji": "Toshokan de hon o yomimasu.",
+            "es": "Leo un libro en la biblioteca. (Lugar de acción)"
+          },
+          {
+            "ja": "バスで<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Basu de gakkou e ikimasu.",
+            "es": "Voy a la escuela en autobús. (Medio de transporte)"
+          },
+          {
+            "ja": "ペンで<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。",
+            "romaji": "Pen de tegami o kakimasu.",
+            "es": "Escribo una carta con bolígrafo. (Herramienta)"
+          },
+          {
+            "ja": "クラスで<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>話<rt>はな</rt></ruby>します。",
+            "romaji": "Kurasu de nihongo de hanashimasu.",
+            "es": "En clase hablamos en japonés. (Lugar + idioma)"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Un amigo te pregunta dónde sueles estudiar",
+          "a_ja": "どこで<ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
+          "a_romaji": "Doko de benkyou shimasu ka.",
+          "a_es": "¿Dónde estudias?",
+          "b_ja": "<ruby>図書館<rt>としょかん</rt></ruby> [?] <ruby>勉強<rt>べんきょう</rt></ruby>します。",
+          "b_romaji": "Toshokan [?] benkyou shimasu.",
+          "b_es": "Estudio en la biblioteca.",
+          "options": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "La biblioteca es el lugar donde realizas la acción de estudiar → 図書館で."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando en qué transporte vas a la empresa",
+          "a_ja": "<ruby>何<rt>なん</rt></ruby>で<ruby>会社<rt>かいしゃ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Nan de kaisha e ikimasu ka.",
+          "a_es": "¿En qué (transporte) vas a la empresa?",
+          "b_ja": "<ruby>電車<rt>でんしゃ</rt></ruby> [?] <ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Densha [?] ikimasu.",
+          "b_es": "Voy en tren.",
+          "options": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "Los medios de transporte siempre llevan la partícula で (電車で = en tren)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Comiendo sushi en un restaurante japonés",
+          "a_ja": "はしで<ruby>食<rt>た</rt></ruby>べますか。",
+          "a_romaji": "Hashi de tabemasu ka.",
+          "a_es": "¿Comes con palillos?",
+          "b_ja": "いいえ、フォーク [?] <ruby>食<rt>た</rt></ruby>べます。",
+          "b_romaji": "Iie, fooku [?] tabemasu.",
+          "b_es": "No, como con tenedor.",
+          "options": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Las herramientas o utensilios con los que haces una acción se marcan con で."
+        },
+        {
+          "type": "transform",
+          "base_ja": "レストランでパンを<ruby>食<rt>た</rt></ruby>べます。",
+          "base_romaji": "Resutoran de pan o tabemasu.",
+          "base_es": "Como pan en el restaurante.",
+          "instruction": "Cambia el lugar de la acción a «aquí» (ここ)",
+          "options": [
+            { "ja": "ここでパンを<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Koko de pan o tabemasu.", "correct": true },
+            { "ja": "ここにパンを<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Koko ni pan o tabemasu.", "correct": false },
+            { "ja": "これ でパンを<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Kore de pan o tabemasu.", "correct": false },
+            { "ja": "ここをパンで<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Koko o pan de tabemasu.", "correct": false }
+          ],
+          "explanation": "ここ es un lugar; al realizar la acción de comer ahí, añadimos で (ここで)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。",
+          "base_romaji": "Tegami o kakimasu.",
+          "base_es": "Escribo una carta.",
+          "instruction": "Añade que la escribes «en japonés» (日本語)",
+          "options": [
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。", "romaji": "Nihongo de tegami o kakimasu.", "correct": true },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>手紙<rt>てがみ</rt></ruby>で<ruby>書<rt>か</rt></ruby>きます。", "romaji": "Nihongo o tegami de kakimasu.", "correct": false },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>に<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。", "romaji": "Nihongo ni tegami o kakimasu.", "correct": false },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>へ<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。", "romaji": "Nihongo e tegami o kakimasu.", "correct": false }
+          ],
+          "explanation": "El idioma utilizado como medio de comunicación lleva で (日本語で = en japonés)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Compro un libro en los grandes almacenes (デパート).",
+          "segments": [
+            { "ja": "デパート", "romaji": "depaato" },
+            { "ja": "に", "romaji": "ni" },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>", "romaji": "hon" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>買<rt>か</rt></ruby>います。", "romaji": "kaimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Comprar (買います) es una acción activa que ocurre dentro del lugar, por eso exige で."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Saco fotos con la cámara.",
+          "segments": [
+            { "ja": "カメラ", "romaji": "kamera" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>写真<rt>しゃしん</rt></ruby>", "romaji": "shashin" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>撮<rt>と</rt></ruby>ります。", "romaji": "torimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "La cámara es la herramienta (カメラで), mientras que 写真 es el objeto directo (写真を)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Tanaka va en coche.",
+          "segments": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>車<rt>くるま</rt></ruby>", "romaji": "kuruma" },
+            { "ja": "に", "romaji": "ni" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Para el medio de transporte («en coche») siempre usamos で: 車で行きます."
+        },
+        {
+          "type": "scramble",
+          "es": "Bebo café en ese restaurante.",
+          "expected": [
+            { "key": "sono", "ja": "その", "romaji": "sono" },
+            { "key": "resutoran", "ja": "レストラン", "romaji": "resutoran" },
+            { "key": "de", "ja": "で", "romaji": "de" },
+            { "key": "koohii", "ja": "コーヒー", "romaji": "koohii" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "nomimasu", "ja": "<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "nomimasu." }
+          ],
+          "distractors": [
+            { "key": "ni", "ja": "に", "romaji": "ni" },
+            { "key": "sore", "ja": "それ", "romaji": "sore" }
+          ],
+          "explanation": "そのレストランで (lugar de la acción) + コーヒーを (objeto) + 飲みます (verbo)."
+        },
+        {
+          "type": "scramble",
+          "es": "No escribo cartas en español (スペイン語).",
+          "expected": [
+            { "key": "supeingo", "ja": "スペイン<ruby>語<rt>ご</rt></ruby>", "romaji": "supeingo" },
+            { "key": "de", "ja": "で", "romaji": "de" },
+            { "key": "tegami", "ja": "<ruby>手紙<rt>てがみ</rt></ruby>", "romaji": "tegami" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "kakimasen", "ja": "<ruby>書<rt>か</rt></ruby>きません。", "romaji": "kakimasen." }
+          ],
+          "distractors": [
+            { "key": "ni", "ja": "に", "romaji": "ni" }
+          ],
+          "explanation": "スペイン語で (medio/idioma) + 手紙を (objeto) + 書きません (negativa)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b4_t3",
+      "theme_title": "3. Partículas へ / に (Destino y dirección)",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Destino]</span> <span class='color-particula'>へ / に</span> <span class='color-verbo'><ruby>行<rt>い</rt></ruby>きます・<ruby>来<rt>き</rt></ruby>ます・<ruby>帰<rt>かえ</rt></ruby>ります</span>",
+        "explanation": "<p>Con verbos de movimiento (<b><ruby>行<rt>い</rt></ruby>きます</b> ir, <b><ruby>来<rt>き</rt></ruby>ます</b> venir, <b><ruby>帰<rt>かえ</rt></ruby>ります</b> volver), el destino se marca con <b>へ</b> o con <b>に</b>:</p><p>• <b>へ (se escribe <i>he</i>, pero se pronuncia <i>e</i>):</b> Enfatiza la <b>dirección</b> («hacia»).<br>• <b>に (ni):</b> Enfatiza el <b>punto exacto de llegada</b> («a»).</p><p>En la práctica cotidiana del N5 son casi intercambiables con estos tres verbos: <b><ruby>東京<rt>とうきょう</rt></ruby>へ行きます</b> y <b><ruby>東京<rt>とうきょう</rt></ruby>に行きます</b> son ambas totalmente correctas.</p><p><b>Combinación muy común:</b> <i>[Transporte] <b>で</b> [Destino] <b>へ / に</b> 行きます</i>.<br>Ej. <ruby>電車<rt>でんしゃ</rt></ruby><b>で</b><ruby>学校<rt>がっこう</rt></ruby><b>へ</b><ruby>行<rt>い</rt></ruby>きます。(Voy a la escuela en tren.)</p>",
+        "common_trap": "1) No pronuncies la partícula <b>へ</b> como <i>he</i>; siempre suena <b>e</b>.<br>2) Nunca uses <b>で</b> ni <b>を</b> para marcar el destino (<s>日本で行きます</s> ❌ / <s>日本を行きます</s> ❌ → <b>日本へ行きます / 日本に行きます</b> ✅).",
+        "examples": [
+          {
+            "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Ashita, Toukyou e ikimasu.",
+            "es": "Mañana voy hacia/a Tokio."
+          },
+          {
+            "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Densha de kaisha ni ikimasu.",
+            "es": "Voy a la empresa en tren."
+          },
+          {
+            "ja": "うちへ<ruby>帰<rt>かえ</rt></ruby>ります。",
+            "romaji": "Uchi e kaerimasu.",
+            "es": "Vuelvo a casa."
+          },
+          {
+            "ja": "マリアさんは<ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>ます。",
+            "romaji": "Maria-san wa Nihon ni kimasu.",
+            "es": "María viene a Japón."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Te encuentras con un amigo por la mañana",
+          "a_ja": "どこへ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Doko e ikimasu ka.",
+          "a_es": "¿A dónde vas?",
+          "b_ja": "<ruby>学校<rt>がっこう</rt></ruby> [?] <ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Gakkou [?] ikimasu.",
+          "b_es": "Voy a la escuela.",
+          "options": [
+            { "ja": "へ", "romaji": "e (he)", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Con 行きます (ir), el destino lleva へ (o に), nunca で ni を."
+        },
+        {
+          "type": "dialogue",
+          "context": "Al final de la jornada laboral",
+          "a_ja": "これから、どこに<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Korekara, doko ni ikimasu ka.",
+          "a_es": "¿A dónde vas ahora?",
+          "b_ja": "うち [?] <ruby>帰<rt>かえ</rt></ruby>ります。",
+          "b_romaji": "Uchi [?] kaerimasu.",
+          "b_es": "Vuelvo a casa.",
+          "options": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "帰ります (volver) es verbo de movimiento y marca el destino con に (o へ)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Contraste clave: aquí el lugar NO es destino, sino donde OCURRE la acción",
+          "a_ja": "<ruby>スーパー<rt>すーぱー</rt></ruby>へ行きますか。",
+          "a_romaji": "Suupaa e ikimasu ka.",
+          "a_es": "¿Vas al supermercado?",
+          "b_ja": "はい、スーパー [?] パンを<ruby>買<rt>か</rt></ruby>います。",
+          "b_romaji": "Hai, suupaa [?] pan o kaimasu.",
+          "b_es": "Sí, compro pan en el supermercado.",
+          "options": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "¡Ojo al verbo! Con 行きます usamos へ/に, pero con 買います (comprar) el supermercado es el lugar de la acción → で."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+          "base_romaji": "Kyouto e ikimasu.",
+          "base_es": "Voy a Kioto.",
+          "instruction": "Añade que vas «en tren» (電車) manteniendo el destino",
+          "options": [
+            { "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Densha de Kyouto e ikimasu.", "correct": true },
+            { "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>へ<ruby>京都<rt>きょうと</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Densha e Kyouto de ikimasu.", "correct": false },
+            { "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>京都<rt>きょうと</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Densha ni Kyouto ni ikimasu.", "correct": false },
+            { "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>を<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Densha o Kyouto e ikimasu.", "correct": false }
+          ],
+          "explanation": "El transporte lleva で (電車で) y el destino lleva へ/に (京都へ)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+          "base_romaji": "Ashita, byouin ni ikimasu.",
+          "base_es": "Mañana voy al hospital.",
+          "instruction": "Pásala a negativa («Mañana no voy al hospital»)",
+          "options": [
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>きません。", "romaji": "Ashita, byouin ni ikimasen.", "correct": true },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>病院<rt>びょういん</rt></ruby>で<ruby>行<rt>い</rt></ruby>きません。", "romaji": "Ashita, byouin de ikimasen.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>病院<rt>びょういん</rt></ruby>を行きません。", "romaji": "Ashita, byouin o ikimasen.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>病院<rt>びょういん</rt></ruby>に<ruby>行<rt>い</rt></ruby>くません。", "romaji": "Ashita, byouin ni ikumasen.", "correct": false }
+          ],
+          "explanation": "La partícula de destino に se mantiene igual al negar el verbo (行きません)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Tanaka va a Japón.",
+          "segments": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>日本<rt>にほん</rt></ruby>", "romaji": "Nihon" },
+            { "ja": "で", "romaji": "de" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "へ (o に)", "romaji": "e (o ni)", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "は", "romaji": "wa", "correct": false }
+          ],
+          "explanation": "日本 es el destino de 行きます, así que necesita へ o に, nunca で."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "María viene a mi casa en autobús.",
+          "segments": [
+            { "ja": "マリアさんは", "romaji": "Maria-san wa" },
+            { "ja": "バスで", "romaji": "basu de" },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>のうち", "romaji": "watashi no uchi" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>来<rt>き</rt></ruby>ます。", "romaji": "kimasu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "に (o へ)", "romaji": "ni (o e)", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "も", "romaji": "mo", "correct": false }
+          ],
+          "explanation": "来ます (venir) marca el destino de llegada con に o へ, nunca con を."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando por el destino de las vacaciones",
+          "a_ja": "どこ [?] <ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Doko e ikimasu ka.",
+          "a_es": "¿A dónde vas?",
+          "b_ja": "スペイン [?] <ruby>帰<rt>かえ</rt></ruby>ります。",
+          "b_romaji": "Supein [?] kaerimasu.",
+          "b_es": "Vuelvo a España.",
+          "options": [
+            { "ja": "へ", "romaji": "e (he)", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "帰ります (volver a tu país o casa) usa へ o に para marcar el destino."
+        },
+        {
+          "type": "scramble",
+          "es": "Voy a la estación en bicicleta (自転車).",
+          "expected": [
+            { "key": "jitensha", "ja": "<ruby>自転車<rt>じてんしゃ</rt></ruby>", "romaji": "jitensha" },
+            { "key": "de", "ja": "で", "romaji": "de" },
+            { "key": "eki", "ja": "<ruby>駅<rt>えき</rt></ruby>", "romaji": "eki" },
+            { "key": "e", "ja": "へ", "romaji": "e" },
+            { "key": "ikimasu", "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "distractors": [
+            { "key": "o", "ja": "を", "romaji": "o" }
+          ],
+          "explanation": "自転車で (medio) + 駅へ (destino) + 行きます (verbo)."
+        },
+        {
+          "type": "scramble",
+          "es": "El Sr. Yamada también va allí en coche.",
+          "expected": [
+            { "key": "yamada", "ja": "<ruby>山田<rt>やまだ</rt></ruby>さん", "romaji": "Yamada-san" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "kuruma", "ja": "<ruby>車<rt>くるま</rt></ruby>", "romaji": "kuruma" },
+            { "key": "de", "ja": "で", "romaji": "de" },
+            { "key": "asoko", "ja": "あそこ", "romaji": "asoko" },
+            { "key": "ni", "ja": "に", "romaji": "ni" },
+            { "key": "ikimasu", "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "are", "ja": "あれ", "romaji": "are" }
+          ],
+          "explanation": "Combinamos Bloques 1, 2 y 4: も (también) + 車で (medio) + あそこに (destino lejano)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b4_t4",
+      "theme_title": "4. Partícula に (Frecuencia: veces por periodo)",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Periodo]</span> <span class='color-particula'>に</span> <span class='color-sujeto'>[Número + <ruby>回<rt>かい</rt></ruby>]</span> <span class='color-verbo'>[Verbo]</span>",
+        "explanation": "<p>Para expresar con qué frecuencia haces algo («dos veces a la semana», «tres veces al día»), se usa la partícula <b>に</b> justo después del periodo de tiempo:</p><p>• <b><ruby>一日<rt>いちにち</rt></ruby>に<ruby>三回<rt>さんかい</rt></ruby></b> → 3 veces al día.<br>• <b><ruby>一週間<rt>いっしゅうかん</rt></ruby>に<ruby>二回<rt>にかい</rt></ruby></b> → 2 veces a la semana.<br>• <b><ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>に<ruby>一回<rt>いっかい</rt></ruby></b> → 1 vez al mes.<br>• <b><ruby>一年<rt>いちねん</rt></ruby>に<ruby>何回<rt>なんかい</rt></ruby></b> → ¿Cuántas veces al año?</p><p>Fíjate en el orden inverso al español: primero va el <b>periodo + に</b>, y después el <b>número de veces (〜<ruby>回<rt>かい</rt></ruby>)</b>.</p>",
+        "common_trap": "1) No pongas <b>を</b> ni ninguna otra partícula detrás del contador de veces (<s>一週間に二回を行きます</s> ❌ → <b>一週間に二回行きます</b> ✅).<br>2) No uses <b>で</b> ni <b>の</b> después del periodo (<s>一週間で二回</s> ❌ → <b>一週間に二回</b> ✅).",
+        "examples": [
+          {
+            "ja": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に<ruby>二回<rt>にかい</rt></ruby>、<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Isshuukan ni nikai, toshokan e ikimasu.",
+            "es": "Voy a la biblioteca dos veces a la semana."
+          },
+          {
+            "ja": "<ruby>一日<rt>いちにち</rt></ruby>に<ruby>三回<rt>さんかい</rt></ruby>、コーヒーを<ruby>飲<rt>の</rt></ruby>みます。",
+            "romaji": "Ichinichi ni sankai, koohii o nomimasu.",
+            "es": "Bebo café tres veces al día."
+          },
+          {
+            "ja": "<ruby>一年<rt>いちねん</rt></ruby>に<ruby>何回<rt>なんかい</rt></ruby><ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。",
+            "romaji": "Ichinen ni nankai Nihon e ikimasu ka.",
+            "es": "¿Cuántas veces al año vas a Japón?"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Hablando sobre hábitos de estudio",
+          "a_ja": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に<ruby>何回<rt>なんかい</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
+          "a_romaji": "Isshuukan ni nankai, nihongo o benkyou shimasu ka.",
+          "a_es": "¿Cuántas veces a la semana estudias japonés?",
+          "b_ja": "<ruby>一週間<rt>いっしゅうかん</rt></ruby> [?] <ruby>三回<rt>さんかい</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>します。",
+          "b_romaji": "Isshuukan [?] sankai benkyou shimasu.",
+          "b_es": "Estudio tres veces a la semana.",
+          "options": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "La fórmula de frecuencia siempre usa に después del periodo: [Periodo] に [〜回]."
+        },
+        {
+          "type": "dialogue",
+          "context": "En la consulta del médico",
+          "a_ja": "<ruby>一日<rt>いちにち</rt></ruby>に<ruby>何回<rt>なんかい</rt></ruby>、ごはんを<ruby>食<rt>た</rt></ruby>べますか。",
+          "a_romaji": "Ichinichi ni nankai, gohan o tabemasu ka.",
+          "a_es": "¿Cuántas veces al día comes?",
+          "b_ja": "<ruby>一日<rt>いちにち</rt></ruby> [?] <ruby>三回<rt>さんかい</rt></ruby><ruby>食<rt>た</rt></ruby>べます。",
+          "b_romaji": "Ichinichi [?] sankai tabemasu.",
+          "b_es": "Como tres veces al día.",
+          "options": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "一日 (un día) + に + 三回 (tres veces) = tres veces al día."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+          "base_romaji": "Eiga o mimasu.",
+          "base_es": "Veo películas.",
+          "instruction": "Añade la frecuencia «una vez al mes» (一か月 / 一回)",
+          "options": [
+            { "ja": "<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>に<ruby>一回<rt>いっかい</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。", "romaji": "Ikkagetsu ni ikkai, eiga o mimasu.", "correct": true },
+            { "ja": "<ruby>一回<rt>いっかい</rt></ruby>に<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。", "romaji": "Ikkai ni ikkagetsu, eiga o mimasu.", "correct": false },
+            { "ja": "<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>で<ruby>一回<rt>いっかい</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。", "romaji": "Ikkagetsu de ikkai, eiga o mimasu.", "correct": false },
+            { "ja": "<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>に<ruby>一回<rt>いっかい</rt></ruby>を<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。", "romaji": "Ikkagetsu ni ikkai o eiga o mimasu.", "correct": false }
+          ],
+          "explanation": "Primero el periodo (一か月に) y después las veces (一回), sin partícula detrás de 一回."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>一年<rt>いちねん</rt></ruby>に<ruby>二回<rt>にかい</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+          "base_romaji": "Ichinen ni nikai, Toukyou e ikimasu.",
+          "base_es": "Voy a Tokio dos veces al año.",
+          "instruction": "Transfórmala en pregunta («¿Cuántas veces al año vas a Tokio?»)",
+          "options": [
+            { "ja": "<ruby>一年<rt>いちねん</rt></ruby>に<ruby>何回<rt>なんかい</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。", "romaji": "Ichinen ni nankai, Toukyou e ikimasu ka.", "correct": true },
+            { "ja": "<ruby>一年<rt>いちねん</rt></ruby>にどこ、<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。", "romaji": "Ichinen ni doko, Toukyou e ikimasu ka.", "correct": false },
+            { "ja": "<ruby>何回<rt>なんかい</rt></ruby>に<ruby>一年<rt>いちねん</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。", "romaji": "Nankai ni ichinen, Toukyou e ikimasu ka.", "correct": false },
+            { "ja": "<ruby>一年<rt>いちねん</rt></ruby>で<ruby>何回<rt>なんかい</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。", "romaji": "Ichinen de nankai, Toukyou e ikimasu ka.", "correct": false }
+          ],
+          "explanation": "Sustituimos 二回 por el interrogativo 何回 (nankai) y cerramos con か."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Juego al tenis dos veces a la semana.",
+          "segments": [
+            { "ja": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>", "romaji": "isshuukan" },
+            { "ja": "で", "romaji": "de" },
+            { "ja": "<ruby>二回<rt>にかい</rt></ruby>", "romaji": "nikai" },
+            { "ja": "テニスをします。", "romaji": "tenisu o shimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Para expresar frecuencia («por semana») siempre se usa に, nunca で."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Leo libros dos veces a la semana.",
+          "segments": [
+            { "ja": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に", "romaji": "isshuukan ni" },
+            { "ja": "<ruby>二回<rt>にかい</rt></ruby>", "romaji": "nikai" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。", "romaji": "hon o yomimasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": true },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Los contadores de frecuencia (二回) actúan como adverbios: no llevan を ni ninguna partícula detrás."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Vuelvo a mi país una vez al año.",
+          "segments": [
+            { "ja": "<ruby>一回<rt>いっかい</rt></ruby>に<ruby>一年<rt>いちねん</rt></ruby>", "romaji": "ikkai ni ichinen" },
+            { "ja": "<ruby>国<rt>くに</rt></ruby>へ", "romaji": "kuni e" },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>ります。", "romaji": "kaerimasu." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "<ruby>一年<rt>いちねん</rt></ruby>に<ruby>一回<rt>いっかい</rt></ruby>", "romaji": "ichinen ni ikkai", "correct": true },
+            { "ja": "<ruby>一年<rt>いちねん</rt></ruby>で<ruby>一回<rt>いっかい</rt></ruby>", "romaji": "ichinen de ikkai", "correct": false },
+            { "ja": "<ruby>一回<rt>いっかい</rt></ruby>の<ruby>一年<rt>いちねん</rt></ruby>", "romaji": "ikkai no ichinen", "correct": false },
+            { "ja": "<ruby>一年<rt>いちねん</rt></ruby>を<ruby>一回<rt>いっかい</rt></ruby>", "romaji": "ichinen o ikkai", "correct": false }
+          ],
+          "explanation": "El orden es inverso al español: primero el periodo (一年), luego に y al final las veces (一回)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablando de las compras semanales",
+          "a_ja": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に<ruby>何回<rt>なんかい</rt></ruby>、スーパーへ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Isshuukan ni nankai, suupaa e ikimasu ka.",
+          "a_es": "¿Cuántas veces a la semana vas al supermercado?",
+          "b_ja": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に [?] <ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Isshuukan ni [?] ikimasu.",
+          "b_es": "Voy dos veces a la semana.",
+          "options": [
+            { "ja": "<ruby>二回<rt>にかい</rt></ruby>", "romaji": "nikai", "correct": true },
+            { "ja": "<ruby>二回<rt>にかい</rt></ruby>を", "romaji": "nikai o", "correct": false },
+            { "ja": "<ruby>二回<rt>にかい</rt></ruby>に", "romaji": "nikai ni", "correct": false },
+            { "ja": "<ruby>二回<rt>にかい</rt></ruby>で", "romaji": "nikai de", "correct": false }
+          ],
+          "explanation": "二回 va directamente antes del verbo sin partícula añadida."
+        },
+        {
+          "type": "scramble",
+          "es": "Bebo té verde dos veces al día.",
+          "expected": [
+            { "key": "ichinichi", "ja": "<ruby>一日<rt>いちにち</rt></ruby>", "romaji": "ichinichi" },
+            { "key": "ni", "ja": "に", "romaji": "ni" },
+            { "key": "nikai", "ja": "<ruby>二回<rt>にかい</rt></ruby>", "romaji": "nikai" },
+            { "key": "ocha", "ja": "お<ruby>茶<rt>ちゃ</rt></ruby>", "romaji": "ocha" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "nomimasu", "ja": "<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "nomimasu." }
+          ],
+          "distractors": [
+            { "key": "de", "ja": "で", "romaji": "de" }
+          ],
+          "explanation": "一日に二回 (frecuencia) + お茶を飲みます (objeto + verbo)."
+        },
+        {
+          "type": "scramble",
+          "es": "¿Cuántas veces al mes vas al restaurante?",
+          "expected": [
+            { "key": "ikkagetsu", "ja": "<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>", "romaji": "ikkagetsu" },
+            { "key": "ni", "ja": "に", "romaji": "ni" },
+            { "key": "nankai", "ja": "<ruby>何回<rt>なんかい</rt></ruby>", "romaji": "nankai" },
+            { "key": "resutoran", "ja": "レストラン", "romaji": "resutoran" },
+            { "key": "e", "ja": "へ", "romaji": "e" },
+            { "key": "ikimasuka", "ja": "<ruby>行<rt>い</rt></ruby>きますか。", "romaji": "ikimasu ka." }
+          ],
+          "distractors": [
+            { "key": "o", "ja": "を", "romaji": "o" }
+          ],
+          "explanation": "一か月に何回 (cuántas veces al mes) + レストランへ (destino) + 行きますか."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b4_t5",
+      "theme_title": "5. Partícula に (Referencia temporal)",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Hora / Día / Fecha]</span> <span class='color-particula'>に</span> <span class='color-verbo'>[Verbo]</span> &nbsp;|&nbsp; <span class='color-objeto'>今日・明日・毎日</span> <s>に</s> <span class='color-verbo'>[Verbo]</span>",
+        "explanation": "<p>La partícula <b>に</b> marca el <b>momento concreto</b> en que sucede una acción:</p><p>• <b>SIEMPRE llevan に (tiempo concreto/numérico):</b><br>  - Horas: <b>7<ruby>時<rt>じ</rt></ruby>に</b><ruby>起<rt>お</rt></ruby>きます (Me levanto a las 7).<br>  - Días de la semana: <b><ruby>月曜日<rt>げつようび</rt></ruby>に</b><ruby>行<rt>い</rt></ruby>きます (Voy el lunes).<br>  - Meses y fechas: <b>4<ruby>月<rt>がつ</rt></ruby>に</b> / <b>10<ruby>日<rt>とおか</rt></ruby>に</b>.</p><p>• <b>NUNCA llevan に (tiempo relativo o habitual):</b><br>  - <b><ruby>今日<rt>きょう</rt></ruby></b> (hoy), <b><ruby>明日<rt>あした</rt></ruby></b> (mañana), <b><ruby>今<rt>いま</rt></ruby></b> (ahora), <b><ruby>毎日<rt>まいにち</rt></ruby></b> (todos los días), <b><ruby>毎朝<rt>まいあさ</rt></ruby></b> (todas las mañanas), <b><ruby>今週<rt>こんしゅう</rt></ruby></b> (esta semana), <b><ruby>来週<rt>らいしゅう</rt></ruby></b> (la semana que viene).</p>",
+        "common_trap": "El fallo más común en el JLPT N5 es poner <b>に</b> detrás de palabras relativas como <b>明日</b> o <b>毎日</b> (<s>明日に学校へ行きます</s> ❌ → <b>明日、学校へ行きます</b> ✅). Si juntas una palabra relativa con una hora, solo la hora lleva に: <b><ruby>毎朝<rt>まいあさ</rt></ruby>、7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます</b>.",
+        "examples": [
+          {
+            "ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。",
+            "romaji": "Maiasa, shichiji ni okimasu.",
+            "es": "Todas las mañanas me levanto a las 7."
+          },
+          {
+            "ja": "<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+            "romaji": "Nichiyoubi ni eiga o mimasu.",
+            "es": "El domingo veré una película."
+          },
+          {
+            "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Ashita, Toukyou e ikimasu.",
+            "es": "Mañana voy a Tokio. (Sin に después de 明日)"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Preguntando por la hora a la que te levantas",
+          "a_ja": "<ruby>何時<rt>なんじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きますか。",
+          "a_romaji": "Nanji ni okimasu ka.",
+          "a_es": "¿A qué hora te levantas?",
+          "b_ja": "6<ruby>時<rt>じ</rt></ruby> [?] <ruby>起<rt>お</rt></ruby>きます。",
+          "b_romaji": "Rokuji [?] okimasu.",
+          "b_es": "Me levanto a las 6.",
+          "options": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": false }
+          ],
+          "explanation": "Las horas exactas (6時) siempre llevan la partícula に."
+        },
+        {
+          "type": "dialogue",
+          "context": "¡Ojo! Fíjate si «mañana» (明日) lleva partícula de tiempo o no",
+          "a_ja": "いつ<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Itsu Kyouto e ikimasu ka.",
+          "a_es": "¿Cuándo vas a Kioto?",
+          "b_ja": "<ruby>明日<rt>あした</rt></ruby> [?] <ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Ashita [?] ikimasu.",
+          "b_es": "Voy mañana.",
+          "options": [
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": true },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "明日 (mañana) es una referencia temporal relativa: NUNCA lleva に."
+        },
+        {
+          "type": "dialogue",
+          "context": "Planes para el fin de semana (día concreto de la semana)",
+          "a_ja": "<ruby>土曜日<rt>どようび</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をしますか。",
+          "a_romaji": "Doyoubi ni nani o shimasu ka.",
+          "a_es": "¿Qué harás el sábado?",
+          "b_ja": "<ruby>土曜日<rt>どようび</rt></ruby> [?] デパートへ<ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Doyoubi [?] depaato e ikimasu.",
+          "b_es": "El sábado voy a los grandes almacenes.",
+          "options": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "Los días de la semana (土曜日) se marcan con に cuando son el momento de la acción."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>夜<rt>よる</rt></ruby>11<ruby>時<rt>じ</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>ます。",
+          "base_romaji": "Yoru juuichiji ni nemasu.",
+          "base_es": "Me acuesto a las 11 de la noche.",
+          "instruction": "Añade «todos los días» (毎日) al principio de la frase",
+          "options": [
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>、11<ruby>時<rt>じ</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>ます。", "romaji": "Mainichi, juuichiji ni nemasu.", "correct": true },
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>に、11<ruby>時<rt>じ</rt></ruby>に<ruby>寝<rt>ね</rt></ruby>ます。", "romaji": "Mainichi ni, juuichiji ni nemasu.", "correct": false },
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>、11<ruby>時<rt>じ</rt></ruby>で<ruby>寝<rt>ね</rt></ruby>ます。", "romaji": "Mainichi, juuichiji de nemasu.", "correct": false },
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>に、11<ruby>時<rt>じ</rt></ruby><ruby>寝<rt>ね</rt></ruby>ます。", "romaji": "Mainichi ni, juuichiji nemasu.", "correct": false }
+          ],
+          "explanation": "毎日 NO lleva に, pero la hora concreta (11時) SÍ la lleva."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+          "base_romaji": "Nihon e ikimasu.",
+          "base_es": "Voy a Japón.",
+          "instruction": "Añade «en abril» (4月 / しがつ)",
+          "options": [
+            { "ja": "4<ruby>月<rt>がつ</rt></ruby>に<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Shigatsu ni Nihon e ikimasu.", "correct": true },
+            { "ja": "4<ruby>月<rt>がつ</rt></ruby>で<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Shigatsu de Nihon e ikimasu.", "correct": false },
+            { "ja": "4<ruby>月<rt>がつ</rt></ruby>を<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Shigatsu o Nihon e ikimasu.", "correct": false },
+            { "ja": "4<ruby>月<rt>がつ</rt></ruby>へ<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Shigatsu e Nihon e ikimasu.", "correct": false }
+          ],
+          "explanation": "Los meses del año (4月) son fechas concretas y llevan に."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Hoy estudio japonés en la biblioteca.",
+          "segments": [
+            { "ja": "<ruby>今日<rt>きょう</rt></ruby>", "romaji": "kyou" },
+            { "ja": "に", "romaji": "ni" },
+            { "ja": "<ruby>図書館<rt>としょかん</rt></ruby>で", "romaji": "toshokan de" },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。", "romaji": "nihongo o benkyou shimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "(sin に / o は)", "romaji": "ninguna (o wa)", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "今日 (hoy) es una palabra de tiempo relativo: jamás lleva に."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Vuelvo a casa a las 5.",
+          "segments": [
+            { "ja": "5<ruby>時<rt>じ</rt></ruby>", "romaji": "goji" },
+            { "ja": "で", "romaji": "de" },
+            { "ja": "うちへ", "romaji": "uchi e" },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>ります。", "romaji": "kaerimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Las horas puntuales siempre se marcan con に (5時に), nunca con で."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "La semana que viene (来週) viene María.",
+          "segments": [
+            { "ja": "<ruby>来週<rt>らいしゅう</rt></ruby>", "romaji": "raishuu" },
+            { "ja": "に", "romaji": "ni" },
+            { "ja": "マリアさんが", "romaji": "Maria-san ga" },
+            { "ja": "<ruby>来<rt>き</rt></ruby>ます。", "romaji": "kimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "来週 (la semana que viene) es relativo al presente, igual que 今日 o 明日: no lleva に."
+        },
+        {
+          "type": "scramble",
+          "es": "El lunes voy a la escuela a las 8.",
+          "expected": [
+            { "key": "getsu", "ja": "<ruby>月曜日<rt>げつようび</rt></ruby>", "romaji": "getsuyoubi" },
+            { "key": "ni1", "ja": "に", "romaji": "ni" },
+            { "key": "hachiji", "ja": "8<ruby>時<rt>じ</rt></ruby>", "romaji": "hachiji" },
+            { "key": "ni2", "ja": "に", "romaji": "ni" },
+            { "key": "gakkou", "ja": "<ruby>学校<rt>がっこう</rt></ruby>", "romaji": "gakkou" },
+            { "key": "e", "ja": "へ", "romaji": "e" },
+            { "key": "ikimasu", "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "distractors": [
+            { "key": "de", "ja": "で", "romaji": "de" }
+          ],
+          "explanation": "Tanto el día de la semana (月曜日に) como la hora (8時に) llevan に, y el destino lleva へ."
+        },
+        {
+          "type": "scramble",
+          "es": "Todas las mañanas desayuno pan a las 7.",
+          "expected": [
+            { "key": "maiasa", "ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、", "romaji": "maiasa," },
+            { "key": "shichiji", "ja": "7<ruby>時<rt>じ</rt></ruby>", "romaji": "shichiji" },
+            { "key": "ni", "ja": "に", "romaji": "ni" },
+            { "key": "pan", "ja": "パン", "romaji": "pan" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "tabemasu", "ja": "<ruby>食<rt>た</rt></ruby>べます。", "romaji": "tabemasu." }
+          ],
+          "distractors": [
+            { "key": "de", "ja": "で", "romaji": "de" }
+          ],
+          "explanation": "毎朝 va sin に, 7時 lleva に y パン lleva を."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b4_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 4",
+      "items": [
+        {
+          "type": "dialogue",
+          "context": "Elige la partícula según el verbo (acción en un lugar vs destino)",
+          "a_ja": "どこで昼ごはんを食べますか。",
+          "a_romaji": "Doko de hirugohan o tabemasu ka.",
+          "a_es": "¿Dónde almuerzas?",
+          "b_ja": "<ruby>会社<rt>かいしゃ</rt></ruby>のレストラン [?] <ruby>食<rt>た</rt></ruby>べます。",
+          "b_romaji": "Kaisha no resutoran [?] tabemasu.",
+          "b_es": "Como en el restaurante de la empresa.",
+          "options": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "食べます es una acción activa que ocurre en ese lugar → で."
+        },
+        {
+          "type": "dialogue",
+          "context": "Frecuencia semanal",
+          "a_ja": "<ruby>一週間<rt>いっしゅうかん</rt></ruby>に<ruby>何回<rt>なんかい</rt></ruby>、テニスをしますか。",
+          "a_romaji": "Isshuukan ni nankai, tenisu o shimasu ka.",
+          "a_es": "¿Cuántas veces a la semana juegas al tenis?",
+          "b_ja": "<ruby>一週間<rt>いっしゅうかん</rt></ruby> [?] <ruby>一回<rt>いっかい</rt></ruby>します。",
+          "b_romaji": "Isshuukan [?] ikkai shimasu.",
+          "b_es": "Juego una vez a la semana.",
+          "options": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "La frecuencia siempre se construye con [Periodo] に [〜回]."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+          "base_romaji": "Toshokan e ikimasu.",
+          "base_es": "Voy a la biblioteca.",
+          "instruction": "Añade «mañana» (明日) y «en bicicleta» (自転車)",
+          "options": [
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Ashita, jitensha de toshokan e ikimasu.", "correct": true },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>に、<ruby>自転車<rt>じてんしゃ</rt></ruby>で<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Ashita ni, jitensha de toshokan e ikimasu.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>自転車<rt>じてんしゃ</rt></ruby>に<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Ashita, jitensha ni toshokan de ikimasu.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>自転車<rt>じてんしゃ</rt></ruby>を<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Ashita, jitensha o toshokan e ikimasu.", "correct": false }
+          ],
+          "explanation": "明日 (sin に) + 自転車で (medio) + 図書館へ (destino) + 行きます."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Voy al trabajo a las 8 todos los días.",
+          "segments": [
+            { "ja": "<ruby>毎日<rt>まいにち</rt></ruby>", "romaji": "mainichi" },
+            { "ja": "に", "romaji": "ni" },
+            { "ja": "8<ruby>時<rt>じ</rt></ruby>に", "romaji": "hachiji ni" },
+            { "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "kaisha e ikimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "毎日 es relativo y nunca lleva に; solo 8時 lleva に."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El domingo voy a Kioto en tren.",
+          "segments": [
+            { "ja": "<ruby>日曜日<rt>にちようび</rt></ruby>に", "romaji": "nichiyoubi ni" },
+            { "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>で", "romaji": "densha de" },
+            { "ja": "<ruby>京都<rt>きょうと</rt></ruby>", "romaji": "Kyouto" },
+            { "ja": "で", "romaji": "de" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "へ (o に)", "romaji": "e (o ni)", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "は", "romaji": "wa", "correct": false }
+          ],
+          "explanation": "電車で marca el transporte, pero 京都 es el destino de 行きます → へ o に."
+        },
+        {
+          "type": "scramble",
+          "es": "Escribo una carta en japonés con bolígrafo.",
+          "expected": [
+            { "key": "pen", "ja": "ペン", "romaji": "pen" },
+            { "key": "de1", "ja": "で", "romaji": "de" },
+            { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>", "romaji": "nihongo" },
+            { "key": "de2", "ja": "で", "romaji": "de" },
+            { "key": "tegami", "ja": "<ruby>手紙<rt>てがみ</rt></ruby>", "romaji": "tegami" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "kakimasu", "ja": "<ruby>書<rt>か</rt></ruby>きます。", "romaji": "kakimasu." }
+          ],
+          "distractors": [
+            { "key": "ni", "ja": "に", "romaji": "ni" }
+          ],
+          "explanation": "Tanto la herramienta (ペンで) como el idioma (日本語で) llevan で, y el objeto (手紙を) lleva を."
+        },
+        {
+          "type": "scramble",
+          "es": "El sábado veo una película en casa a las 9.",
+          "expected": [
+            { "key": "doyoubi", "ja": "<ruby>土曜日<rt>どようび</rt></ruby>", "romaji": "doyoubi" },
+            { "key": "ni1", "ja": "に", "romaji": "ni" },
+            { "key": "kuji", "ja": "9<ruby>時<rt>じ</rt></ruby>", "romaji": "kuji" },
+            { "key": "ni2", "ja": "に", "romaji": "ni" },
+            { "key": "uchi", "ja": "うち", "romaji": "uchi" },
+            { "key": "de", "ja": "で", "romaji": "de" },
+            { "key": "eiga", "ja": "<ruby>映画<rt>えいが</rt></ruby>", "romaji": "eiga" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "mimasu", "ja": "<ruby>見<rt>み</rt></ruby>ます。", "romaji": "mimasu." }
+          ],
+          "distractors": [
+            { "key": "e", "ja": "へ", "romaji": "e" }
+          ],
+          "explanation": "土曜日に 9時に (tiempo concreto) + うちで (lugar de acción) + 映画を見ます."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>私<rt>わたし</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby>、7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。8<ruby>時<rt>じ</rt></ruby>に<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>大学<rt>だいがく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>一週間<rt>いっしゅうかん</rt></ruby>に<ruby>三回<rt>さんかい</rt></ruby>、<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>大学<rt>だいがく</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きません。うちで<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+          "romaji_support": "Watashi wa maiasa, shichiji ni okimasu. Hachiji ni densha de daigaku e ikimasu. Isshuukan ni sankai, toshokan de nihongo o benkyou shimasu. Nichiyoubi ni daigaku e ikimasen. Uchi de hon o yomimasu.",
+          "es_support": "Todas las mañanas me levanto a las 7. A las 8 voy a la universidad en tren. Tres veces a la semana estudio japonés en la biblioteca. El domingo no voy a la universidad. Leo libros en casa.",
+          "questions": [
+            {
+              "question": "¿Cómo y a qué hora va a la universidad?",
+              "options": [
+                "A las 7 en autobús",
+                "A las 8 en tren",
+                "A las 8 en bicicleta"
+              ],
+              "expected": "A las 8 en tren"
+            },
+            {
+              "question": "¿Con qué frecuencia estudia japonés en la biblioteca?",
+              "options": [
+                "Todos los días",
+                "Dos veces a la semana",
+                "Tres veces a la semana"
+              ],
+              "expected": "Tres veces a la semana"
+            },
+            {
+              "question": "¿Qué hace el domingo?",
+              "options": [
+                "Va a la biblioteca",
+                "Lee libros en casa",
+                "Estudia en la universidad"
+              ],
+              "expected": "Lee libros en casa"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

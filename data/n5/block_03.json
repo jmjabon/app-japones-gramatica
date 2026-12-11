@@ -1,0 +1,692 @@
+{
+  "block_id": "n5_b3",
+  "block_title": "Bloque 3: Verbos en Presente (〜ます / 〜ません)",
+  "themes": [
+    {
+      "theme_id": "n5_b3_t1",
+      "theme_title": "1. Los 3 Grupos de Verbos",
+      "theory": {
+        "formula": "<span class='color-verbo'>G1 (Godan): -u</span> | <span class='color-verbo'>G2 (Ichidan): -iru / -eru</span> | <span class='color-verbo'>G3: する・くる</span>",
+        "explanation": "<p>En japonés todos los verbos en forma de diccionario terminan en sonido <b>-u</b> y se dividen en <b>3 grupos</b>. Saber el grupo es el paso obligatorio para conjugarlos bien:</p><p>• <b>Grupo 2 (Ichidan / Verbos -ru):</b> Terminan en <b>-iru</b> o <b>-eru</b> (ej. <ruby>食<rt>た</rt></ruby>べる <i>taberu</i>, <ruby>見<rt>み</rt></ruby>る <i>miru</i>, <ruby>起<rt>お</rt></ruby>きる <i>okiru</i>, <ruby>寝<rt>ね</rt></ruby>る <i>neru</i>).</p><p>• <b>Grupo 3 (Irregulares):</b> Solo son dos en todo el idioma: <b>する</b> (hacer, y sus compuestos como <ruby>勉強<rt>べんきょう</rt></ruby>する) y <b><ruby>来<rt>く</rt></ruby>る</b> (venir).</p><p>• <b>Grupo 1 (Godan / Verbos -u):</b> Todos los demás. Terminan en cualquier sílaba de la fila <i>u</i> (く, す, つ, ぬ, ぶ, む, う, ぐ) o en <b>-aru / -uru / -oru</b> (ej. <ruby>飲<rt>の</rt></ruby>む, <ruby>行<rt>い</rt></ruby>く, <ruby>買<rt>か</rt></ruby>う, <ruby>話<rt>はな</rt></ruby>す).</p>",
+        "common_trap": "¡Cuidado con los <b>falsos Ichidan</b>! Algunos verbos muy usados terminan en <i>-eru</i> o <i>-iru</i> pero pertenecen al <b>Grupo 1</b>. Los más importantes del N5 son <b><ruby>帰<rt>かえ</rt></ruby>る</b> (volver a casa), <b><ruby>入<rt>はい</rt></ruby>る</b> (entrar), <b><ruby>走<rt>はし</rt></ruby>る</b> (correr) y <b><ruby>切<rt>き</rt></ruby>る</b> (cortar).",
+        "examples": [
+          {
+            "ja": "<ruby>飲<rt>の</rt></ruby>む / <ruby>行<rt>い</rt></ruby>く / <ruby>話<rt>はな</rt></ruby>す",
+            "romaji": "nomu / iku / hanasu",
+            "es": "Grupo 1 (Godan): no terminan en -iru/-eru."
+          },
+          {
+            "ja": "<ruby>食<rt>た</rt></ruby>べる / <ruby>見<rt>み</rt></ruby>る / <ruby>寝<rt>ね</rt></ruby>る",
+            "romaji": "taberu / miru / neru",
+            "es": "Grupo 2 (Ichidan): terminan en -eru / -iru."
+          },
+          {
+            "ja": "する / <ruby>勉強<rt>べんきょう</rt></ruby>する / <ruby>来<rt>く</rt></ruby>る",
+            "romaji": "suru / benkyou suru / kuru",
+            "es": "Grupo 3 (Irregulares): solo estos dos y los compuestos con する."
+          },
+          {
+            "ja": "<ruby>帰<rt>かえ</rt></ruby>る / <ruby>入<rt>はい</rt></ruby>る",
+            "romaji": "kaeru / hairu",
+            "es": "Excepciones del Grupo 1 (aunque acaben en -eru / -iru)."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>飲<rt>の</rt></ruby>む",
+          "base_romaji": "nomu",
+          "base_es": "Beber",
+          "instruction": "¿A qué grupo pertenece este verbo?",
+          "options": [
+            { "ja": "Grupo 1 (Godan)", "romaji": "Termina en -mu", "correct": true },
+            { "ja": "Grupo 2 (Ichidan)", "romaji": "Verbo -iru / -eru", "correct": false },
+            { "ja": "Grupo 3 (Irregular)", "romaji": "suru / kuru", "correct": false }
+          ],
+          "explanation": "Al terminar en む (no en る), pertenece automáticamente al Grupo 1 (Godan)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>食<rt>た</rt></ruby>べる",
+          "base_romaji": "taberu",
+          "base_es": "Comer",
+          "instruction": "¿A qué grupo pertenece este verbo?",
+          "options": [
+            { "ja": "Grupo 2 (Ichidan)", "romaji": "Termina en -eru", "correct": true },
+            { "ja": "Grupo 1 (Godan)", "romaji": "Verbo -u", "correct": false },
+            { "ja": "Grupo 3 (Irregular)", "romaji": "suru / kuru", "correct": false }
+          ],
+          "explanation": "Termina en べる (-eru) y sigue la regla estándar del Grupo 2 (Ichidan)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>勉強<rt>べんきょう</rt></ruby>する",
+          "base_romaji": "benkyou suru",
+          "base_es": "Estudiar",
+          "instruction": "¿A qué grupo pertenece este verbo?",
+          "options": [
+            { "ja": "Grupo 3 (Irregular)", "romaji": "Compuesto con する", "correct": true },
+            { "ja": "Grupo 1 (Godan)", "romaji": "Termina en -ru", "correct": false },
+            { "ja": "Grupo 2 (Ichidan)", "romaji": "Verbo -iru / -eru", "correct": false }
+          ],
+          "explanation": "Todos los verbos formados por [Sustantivo + する] se conjugan igual que する: Grupo 3."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>見<rt>み</rt></ruby>る",
+          "base_romaji": "miru",
+          "base_es": "Ver / Mirar",
+          "instruction": "¿A qué grupo pertenece este verbo?",
+          "options": [
+            { "ja": "Grupo 2 (Ichidan)", "romaji": "Termina en -iru", "correct": true },
+            { "ja": "Grupo 1 (Godan)", "romaji": "Verbo -u", "correct": false },
+            { "ja": "Grupo 3 (Irregular)", "romaji": "suru / kuru", "correct": false }
+          ],
+          "explanation": "みる termina en sonido -i seguido de る (-iru) y es un verbo Ichidan (Grupo 2)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>帰<rt>かえ</rt></ruby>る",
+          "base_romaji": "kaeru",
+          "base_es": "Volver a casa",
+          "instruction": "¡Ojo con la trampa! ¿A qué grupo pertenece 帰る?",
+          "options": [
+            { "ja": "Grupo 1 (Godan)", "romaji": "Excepción de -eru", "correct": true },
+            { "ja": "Grupo 2 (Ichidan)", "romaji": "Termina en -eru", "correct": false },
+            { "ja": "Grupo 3 (Irregular)", "romaji": "suru / kuru", "correct": false }
+          ],
+          "explanation": "帰る (kaeru) es el falso Ichidan más famoso del N5: aunque acaba en -eru, es Grupo 1 (por eso se conjuga 帰ります)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>来<rt>く</rt></ruby>る",
+          "base_romaji": "kuru",
+          "base_es": "Venir",
+          "instruction": "¿A qué grupo pertenece este verbo?",
+          "options": [
+            { "ja": "Grupo 3 (Irregular)", "romaji": "Uno de los dos irregulares", "correct": true },
+            { "ja": "Grupo 1 (Godan)", "romaji": "Termina en -uru", "correct": false },
+            { "ja": "Grupo 2 (Ichidan)", "romaji": "Termina en -ru", "correct": false }
+          ],
+          "explanation": "来る (kuru) y する (suru) son los dos únicos verbos del Grupo 3 (irregulares)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>分<rt>わ</rt></ruby>かる",
+          "base_romaji": "wakaru",
+          "base_es": "Entender",
+          "instruction": "¿A qué grupo pertenece 分かる?",
+          "options": [
+            { "ja": "Grupo 1 (Godan)", "romaji": "Termina en -aru", "correct": true },
+            { "ja": "Grupo 2 (Ichidan)", "romaji": "Termina en -ru", "correct": false },
+            { "ja": "Grupo 3 (Irregular)", "romaji": "suru / kuru", "correct": false }
+          ],
+          "explanation": "Antes de る tiene una vocal 'a' (-aru), no 'i' ni 'e'. Por tanto es Grupo 1 sin excepción."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>入<rt>はい</rt></ruby>る",
+          "base_romaji": "hairu",
+          "base_es": "Entrar",
+          "instruction": "¡Otra trampa del N5! ¿A qué grupo pertenece 入る?",
+          "options": [
+            { "ja": "Grupo 1 (Godan)", "romaji": "Excepción de -iru", "correct": true },
+            { "ja": "Grupo 2 (Ichidan)", "romaji": "Termina en -iru", "correct": false },
+            { "ja": "Grupo 3 (Irregular)", "romaji": "suru / kuru", "correct": false }
+          ],
+          "explanation": "入る (hairu) también es excepción del Grupo 1 (su forma masu es 入ります, no 入ます)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "En esta lista de verbos del Grupo 2 (Ichidan), uno NO pertenece al grupo. Encuéntralo y sustitúyelo.",
+          "segments": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べる", "romaji": "taberu" },
+            { "ja": "<ruby>見<rt>み</rt></ruby>る", "romaji": "miru" },
+            { "ja": "<ruby>買<rt>か</rt></ruby>う", "romaji": "kau" },
+            { "ja": "<ruby>寝<rt>ね</rt></ruby>る", "romaji": "neru" }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>起<rt>お</rt></ruby>きる", "romaji": "okiru", "correct": true },
+            { "ja": "<ruby>行<rt>い</rt></ruby>く", "romaji": "iku", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>む", "romaji": "yomu", "correct": false },
+            { "ja": "する", "romaji": "suru", "correct": false }
+          ],
+          "explanation": "買う (kau) es Grupo 1. El verbo del Grupo 2 que encaja es 起きる (okiru, levantarse)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "En esta lista de verbos del Grupo 1 (Godan), uno es del Grupo 2. Encuéntralo y sustitúyelo.",
+          "segments": [
+            { "ja": "<ruby>行<rt>い</rt></ruby>く", "romaji": "iku" },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>る", "romaji": "kaeru" },
+            { "ja": "<ruby>起<rt>お</rt></ruby>きる", "romaji": "okiru" },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>す", "romaji": "hanasu" }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>書<rt>か</rt></ruby>く", "romaji": "kaku", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べる", "romaji": "taberu", "correct": false },
+            { "ja": "<ruby>見<rt>み</rt></ruby>る", "romaji": "miru", "correct": false },
+            { "ja": "<ruby>来<rt>く</rt></ruby>る", "romaji": "kuru", "correct": false }
+          ],
+          "explanation": "起きる (okiru) es Grupo 2 (Ichidan), mientras que 帰る sí es Grupo 1. 書く (kaku) es Grupo 1."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b3_t2",
+      "theme_title": "2. Presente y Futuro Formal (〜ます)",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> <span class='color-objeto'>[Objeto]</span> <span class='color-particula'>を</span> <span class='color-verbo'>[Raíz] + ます</span>",
+        "explanation": "<p>La forma <b>〜ます (masu)</b> es la conjugación educada de <b>presente habitual</b> («como todos los días») y también de <b>futuro</b> («mañana comeré»). El japonés no tiene un tiempo futuro separado: el contexto o palabras como <ruby>毎日<rt>まいにち</rt></ruby> (todos los días) o <ruby>明日<rt>あした</rt></ruby> (mañana) indican el momento.</p><p><b>Cómo conjugar desde diccionario a 〜ます:</b></p><p>• <b>Grupo 1 (Godan):</b> Cambia la última sílaba de la columna <b>u</b> a la columna <b>i</b> + <b>ます</b>.<br>  う→い (<ruby>買<rt>か</rt></ruby>う→<ruby>買<rt>か</rt></ruby>います) | く→き (<ruby>行<rt>い</rt></ruby>く→<ruby>行<rt>い</rt></ruby>きます) | す→し (<ruby>話<rt>はな</rt></ruby>す→<ruby>話<rt>はな</rt></ruby>します) | つ→ち (<ruby>待<rt>ま</rt></ruby>つ→<ruby>待<rt>ま</rt></ruby>ちます) | む→み (<ruby>飲<rt>の</rt></ruby>む→<ruby>飲<rt>の</rt></ruby>みます) | る→り (<ruby>帰<rt>かえ</rt></ruby>る→<ruby>帰<rt>かえ</rt></ruby>ります).</p><p>• <b>Grupo 2 (Ichidan):</b> Quita <b>る</b> y añade <b>ます</b> (<ruby>食<rt>た</rt></ruby>べる→<ruby>食<rt>た</rt></ruby>べます, <ruby>見<rt>み</rt></ruby>る→<ruby>見<rt>み</rt></ruby>ます).</p><p>• <b>Grupo 3 (Irregulares):</b> する → <b>します</b> | <ruby>来<rt>く</rt></ruby>る → <b><ruby>来<rt>き</rt></ruby>ます (kimasu)</b>.</p>",
+        "common_trap": "1) Nunca pongas <b>です</b> detrás de un verbo en <b>〜ます</b> (<s>食べますです</s> ❌).<br>2) Con <b><ruby>来<rt>く</rt></ruby>る</b>, recuerda que el kanji cambia de lectura: <i>kuru</i> → <i><b>ki</b>masu</i> (nunca <s>kumasu</s>).<br>3) Con <b><ruby>帰<rt>かえ</rt></ruby>る</b> (Grupo 1), no quites る: cambia a り → <b><ruby>帰<rt>かえ</rt></ruby>ります</b>.",
+        "examples": [
+          {
+            "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>コーヒーを<ruby>飲<rt>の</rt></ruby>みます。",
+            "romaji": "Watashi wa mainichi koohii o nomimasu.",
+            "es": "Bebo café todos los días. (Presente habitual)"
+          },
+          {
+            "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+            "romaji": "Ashita, eiga o mimasu.",
+            "es": "Mañana veré una película. (Futuro)"
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+            "romaji": "Tanaka-san wa nihongo o benkyou shimasu.",
+            "es": "El Sr. Tanaka estudia japonés."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>飲<rt>の</rt></ruby>む",
+          "base_romaji": "nomu (Grupo 1)",
+          "base_es": "Beber",
+          "instruction": "Conjuga en forma formal 〜ます",
+          "options": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みます", "romaji": "nomimasu", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>むます", "romaji": "nomumasu", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>ます", "romaji": "nomasu", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>めます", "romaji": "nomemasu", "correct": false }
+          ],
+          "explanation": "Grupo 1: む (mu) pasa a la fila 'i' → み (mi) + ます = 飲みます."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>食<rt>た</rt></ruby>べる",
+          "base_romaji": "taberu (Grupo 2)",
+          "base_es": "Comer",
+          "instruction": "Conjuga en forma formal 〜ます",
+          "options": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べます", "romaji": "tabemasu", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べります", "romaji": "taberimasu", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べるます", "romaji": "taberumasu", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>びます", "romaji": "tabimasu", "correct": false }
+          ],
+          "explanation": "Grupo 2 (Ichidan): simplemente quitas る y añades ます → 食べます."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>話<rt>はな</rt></ruby>す",
+          "base_romaji": "hanasu (Grupo 1)",
+          "base_es": "Hablar",
+          "instruction": "Conjuga en forma formal 〜ます",
+          "options": [
+            { "ja": "<ruby>話<rt>はな</rt></ruby>します", "romaji": "hanashimasu", "correct": true },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>すます", "romaji": "hanasumasu", "correct": false },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>さます", "romaji": "hanasamasu", "correct": false },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>ます", "romaji": "hanamasu", "correct": false }
+          ],
+          "explanation": "Grupo 1: す (su) cambia a し (shi) + ます → 話します."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>来<rt>く</rt></ruby>る",
+          "base_romaji": "kuru (Grupo 3)",
+          "base_es": "Venir",
+          "instruction": "Conjuga este verbo irregular en forma formal 〜ます",
+          "options": [
+            { "ja": "<ruby>来<rt>き</rt></ruby>ます", "romaji": "kimasu", "correct": true },
+            { "ja": "<ruby>来<rt>く</rt></ruby>ます", "romaji": "kumasu", "correct": false },
+            { "ja": "<ruby>来<rt>く</rt></ruby>ります", "romaji": "kurimasu", "correct": false },
+            { "ja": "<ruby>来<rt>こ</rt></ruby>ます", "romaji": "komasu", "correct": false }
+          ],
+          "explanation": "来る es irregular: su raíz cambia de く a き antes de ます (来ます / kimasu)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>帰<rt>かえ</rt></ruby>る",
+          "base_romaji": "kaeru (Excepción Grupo 1)",
+          "base_es": "Volver a casa",
+          "instruction": "Conjuga en forma formal 〜ます",
+          "options": [
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>ります", "romaji": "kaerimasu", "correct": true },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>ます", "romaji": "kaemasu", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>るます", "romaji": "kaerumasu", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>います", "romaji": "kaeimasu", "correct": false }
+          ],
+          "explanation": "Como 帰る es Grupo 1, る cambia a り + ます → 帰ります."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando a un compañero por su rutina diaria",
+          "a_ja": "<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
+          "a_romaji": "Mainichi, nihongo o benkyou shimasu ka.",
+          "a_es": "¿Estudias japonés todos los días?",
+          "b_ja": "はい、<ruby>毎日<rt>まいにち</rt></ruby>[?]。",
+          "b_romaji": "Hai, mainichi [?].",
+          "b_es": "Sí, estudio todos los días.",
+          "options": [
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>します", "romaji": "benkyou shimasu", "correct": true },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>すます", "romaji": "benkyou sumasu", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>するです", "romaji": "benkyou suru desu", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しです", "romaji": "benkyou shi desu", "correct": false }
+          ],
+          "explanation": "勉強する pertenece al Grupo 3 y en formal afirmativa se conjuga 勉強します."
+        },
+        {
+          "type": "dialogue",
+          "context": "Planes para mañana (futuro con 〜ます)",
+          "a_ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を<ruby>買<rt>か</rt></ruby>いますか。",
+          "a_romaji": "Ashita, nani o kaimasu ka.",
+          "a_es": "¿Qué comprarás mañana?",
+          "b_ja": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>本<rt>ほん</rt></ruby>を[?]。",
+          "b_romaji": "Atarashii hon o [?].",
+          "b_es": "Compraré un libro nuevo.",
+          "options": [
+            { "ja": "<ruby>買<rt>か</rt></ruby>います", "romaji": "kaimasu", "correct": true },
+            { "ja": "<ruby>買<rt>か</rt></ruby>うます", "romaji": "kaumasu", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>ります", "romaji": "karimasu", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>ます", "romaji": "kamasu", "correct": false }
+          ],
+          "explanation": "買う (kau) es Grupo 1: う cambia a い + ます → 買います."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Leo un libro de japonés.",
+          "segments": [
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>", "romaji": "nihongo no hon" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>みますです。", "romaji": "yomimasu desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>読<rt>よ</rt></ruby>みます。", "romaji": "yomimasu.", "correct": true },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>むです。", "romaji": "yomu desu.", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>ます。", "romaji": "yomasu.", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>みです。", "romaji": "yomi desu.", "correct": false }
+          ],
+          "explanation": "〜ます ya marca el registro formal del verbo; nunca se añade です detrás."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Tanaka come pan todas las mañanas.",
+          "segments": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "パン", "romaji": "pan" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べります。", "romaji": "taberimasu." }
+          ],
+          "error_index": 4,
+          "corrections": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べます。", "romaji": "tabemasu.", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べるます。", "romaji": "taberumasu.", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>びます。", "romaji": "tabimasu.", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べです。", "romaji": "tabe desu.", "correct": false }
+          ],
+          "explanation": "食べる es Grupo 2 (Ichidan): se elimina る por completo antes de añadir ます (食べます)."
+        },
+        {
+          "type": "scramble",
+          "es": "Mañana veo (veré) una película.",
+          "expected": [
+            { "key": "ashita", "ja": "<ruby>明日<rt>あした</rt></ruby>、", "romaji": "ashita," },
+            { "key": "eiga", "ja": "<ruby>映画<rt>えいが</rt></ruby>", "romaji": "eiga" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "mimasu", "ja": "<ruby>見<rt>み</rt></ruby>ます。", "romaji": "mimasu." }
+          ],
+          "distractors": [
+            { "key": "mirimasu", "ja": "<ruby>見<rt>み</rt></ruby>ります。", "romaji": "mirimasu." },
+            { "key": "desu", "ja": "です。", "romaji": "desu." }
+          ],
+          "explanation": "見る es Grupo 2 (見ます) y con 明日 expresa futuro sin cambiar de conjugación."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b3_t3",
+      "theme_title": "3. Forma Negativa Formal (〜ません)",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> <span class='color-objeto'>[Objeto]</span> <span class='color-particula'>を</span> <span class='color-verbo'>[Raíz] + ません</span>",
+        "explanation": "<p>Una vez que sabes construir la forma <b>〜ます</b>, la negativa formal es inmediata: solo cambia <b>ます</b> por <b>ません (masen)</b>. Funciona exactamente igual para los 3 grupos de verbos:</p><p>• <ruby>飲<rt>の</rt></ruby>みます → <b><ruby>飲<rt>の</rt></ruby>みません</b> (no bebo / no beberé)<br>• <ruby>食<rt>た</rt></ruby>べます → <b><ruby>食<rt>た</rt></ruby>べません</b> (no como / no comeré)<br>• します → <b>しません</b> (no hago) | <ruby>来<rt>き</rt></ruby>ます → <b><ruby>来<rt>き</rt></ruby>ません</b> (no vengo)</p><p><b>Respuestas cortas en conversación:</b><br>• A: お<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みますか。(¿Bebes alcohol?)<br>• B: はい、<ruby>飲<rt>の</rt></ruby>みます。(Sí, bebo.) / いいえ、<b><ruby>飲<rt>の</rt></ruby>みません</b>。(No, no bebo.)</p>",
+        "common_trap": "¡No mezcles el Bloque 1 con el Bloque 3! <b>じゃないです / ではありません</b> solo niegan <b>sustantivos</b> (学生じゃないです). Los <b>verbos</b> en presente formal SIEMPRE se niegan con <b>〜ません</b> (<s>食べじゃないです</s> ❌ → <b>食べません</b> ✅). Tampoco pongas です al final (<s>飲みませんです</s> ❌).",
+        "examples": [
+          {
+            "ja": "<ruby>私<rt>わたし</rt></ruby>はお<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みません。",
+            "romaji": "Watashi wa osake o nomimasen.",
+            "es": "No bebo alcohol."
+          },
+          {
+            "ja": "<ruby>今日<rt>きょう</rt></ruby>はテレビを<ruby>見<rt>み</rt></ruby>ません。",
+            "romaji": "Kyou wa terebi o mimasen.",
+            "es": "Hoy no veré la televisión."
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんも<ruby>来<rt>き</rt></ruby>ません。",
+            "romaji": "Tanaka-san mo kimasen.",
+            "es": "El Sr. Tanaka tampoco viene."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーを<ruby>飲<rt>の</rt></ruby>みます。",
+          "base_romaji": "Watashi wa koohii o nomimasu.",
+          "base_es": "Yo bebo café.",
+          "instruction": "Pásala a negativa formal (〜ません)",
+          "options": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーを<ruby>飲<rt>の</rt></ruby>みません。", "romaji": "Watashi wa koohii o nomimasen.", "correct": true },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーを<ruby>飲<rt>の</rt></ruby>みますじゃないです。", "romaji": "Watashi wa koohii o nomimasu janai desu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーを<ruby>飲<rt>の</rt></ruby>みませんです。", "romaji": "Watashi wa koohii o nomimasen desu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーを<ruby>飲<rt>の</rt></ruby>むません。", "romaji": "Watashi wa koohii o nomumasen.", "correct": false }
+          ],
+          "explanation": "Cambiamos directamente ます por ません (飲みません), sin añadir です ni じゃないです."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>明日<rt>あした</rt></ruby>、マリアさんは<ruby>来<rt>き</rt></ruby>ます。",
+          "base_romaji": "Ashita, Maria-san wa kimasu.",
+          "base_es": "Mañana viene María.",
+          "instruction": "Pásala a negativa formal («Mañana no viene María»)",
+          "options": [
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、マリアさんは<ruby>来<rt>き</rt></ruby>ません。", "romaji": "Ashita, Maria-san wa kimasen.", "correct": true },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、マリアさんは<ruby>来<rt>く</rt></ruby>ません。", "romaji": "Ashita, Maria-san wa kumasen.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、マリアさんは<ruby>来<rt>き</rt></ruby>ではありません。", "romaji": "Ashita, Maria-san wa ki dewa arimasen.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、マリアさんは<ruby>来<rt>こ</rt></ruby>ません。", "romaji": "Ashita, Maria-san wa komasen.", "correct": false }
+          ],
+          "explanation": "La raíz formal de 来る siempre es 来 (き): 来ます → 来ません (kimasen)."
+        },
+        {
+          "type": "dialogue",
+          "context": "En un restaurante, el camarero te ofrece una bebida",
+          "a_ja": "お<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みますか。",
+          "a_romaji": "Osake o nomimasu ka.",
+          "a_es": "¿Bebe usted alcohol?",
+          "b_ja": "いいえ、[?]。お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。",
+          "b_romaji": "Iie, [?]. Ocha o nomimasu.",
+          "b_es": "No, no bebo. Bebo té verde.",
+          "options": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みません", "romaji": "nomimasen", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みます", "romaji": "nomimasu", "correct": false },
+            { "ja": "ではありません", "romaji": "dewa arimasen", "correct": false },
+            { "ja": "じゃないです", "romaji": "janai desu", "correct": false }
+          ],
+          "explanation": "Para responder negativamente a una pregunta con verbo, se repite el verbo en forma 〜ません."
+        },
+        {
+          "type": "dialogue",
+          "context": "Contraste: aquí la pregunta es con SUSTANTIVO, no con verbo",
+          "a_ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ですか。",
+          "a_romaji": "Yamada-san wa sensei desu ka.",
+          "a_es": "¿El Sr. Yamada es profesor?",
+          "b_ja": "いいえ、<ruby>先生<rt>せんせい</rt></ruby>[?]。<ruby>会社員<rt>かいしゃいん</rt></ruby>です。",
+          "b_romaji": "Iie, sensei [?]. Kaishain desu.",
+          "b_es": "No, no es profesor. Es empleado de empresa.",
+          "options": [
+            { "ja": "ではありません", "romaji": "dewa arimasen", "correct": true },
+            { "ja": "ません", "romaji": "masen", "correct": false },
+            { "ja": "しません", "romaji": "shimasen", "correct": false },
+            { "ja": "いません", "romaji": "imasen", "correct": false }
+          ],
+          "explanation": "¡Bien visto! 先生 es un sustantivo, así que se niega con ではありません (o じゃないです), nunca con 〜ません."
+        },
+        {
+          "type": "dialogue",
+          "context": "Planes de la tarde con un compañero",
+          "a_ja": "<ruby>今日<rt>きょう</rt></ruby>、テニスをしますか。",
+          "a_romaji": "Kyou, tenisu o shimasu ka.",
+          "a_es": "¿Hoy juegas al tenis?",
+          "b_ja": "いいえ、<ruby>今日<rt>きょう</rt></ruby>は[?]。<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+          "b_romaji": "Iie, kyou wa [?]. Hon o yomimasu.",
+          "b_es": "No, hoy no juego. Leeré un libro.",
+          "options": [
+            { "ja": "しません", "romaji": "shimasen", "correct": true },
+            { "ja": "すません", "romaji": "sumasen", "correct": false },
+            { "ja": "じゃないです", "romaji": "janai desu", "correct": false },
+            { "ja": "しますません", "romaji": "shimasumasen", "correct": false }
+          ],
+          "explanation": "La forma negativa formal de する (します) es しません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Yo no como pescado.",
+          "segments": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>魚<rt>さかな</rt></ruby>", "romaji": "sakana" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べじゃないです。", "romaji": "tabe janai desu." }
+          ],
+          "error_index": 4,
+          "corrections": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べません。", "romaji": "tabemasen.", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べではありません。", "romaji": "tabe dewa arimasen.", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べるません。", "romaji": "taberumasen.", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べませんです。", "romaji": "tabemasen desu.", "correct": false }
+          ],
+          "explanation": "Los verbos nunca se niegan con じゃないです. La forma correcta es 食べません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Hoy no vuelvo a casa.",
+          "segments": [
+            { "ja": "<ruby>今日<rt>きょう</rt></ruby>", "romaji": "kyou" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>ません。", "romaji": "kaemasen." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>りません。", "romaji": "kaerimasen.", "correct": true },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>るません。", "romaji": "kaerumasen.", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>りませんです。", "romaji": "kaerimasen desu.", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>じゃないです。", "romaji": "kae janai desu.", "correct": false }
+          ],
+          "explanation": "帰る es excepción del Grupo 1: 帰ります → 帰りません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みません。",
+          "base_romaji": "Tanaka-san wa shinbun o yomimasen.",
+          "base_es": "El Sr. Tanaka no lee el periódico.",
+          "instruction": "Di que TÚ TAMPOCO lees el periódico (usa も + 〜ません)",
+          "options": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>も<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みません。", "romaji": "Watashi mo shinbun o yomimasen.", "correct": true },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はも<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みません。", "romaji": "Watashi wa mo shinbun o yomimasen.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>も<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。", "romaji": "Watashi mo shinbun o yomimasu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>も<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>むません。", "romaji": "Watashi mo shinbun o yomumasen.", "correct": false }
+          ],
+          "explanation": "も sustituye a は y con un verbo en 〜ません significa «tampoco»."
+        },
+        {
+          "type": "scramble",
+          "es": "No veo la televisión.",
+          "expected": [
+            { "key": "terebi", "ja": "テレビ", "romaji": "terebi" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "mimasen", "ja": "<ruby>見<rt>み</rt></ruby>ません。", "romaji": "mimasen." }
+          ],
+          "distractors": [
+            { "key": "mirimasen", "ja": "<ruby>見<rt>み</rt></ruby>りません。", "romaji": "mirimasen." },
+            { "key": "desu", "ja": "です。", "romaji": "desu." }
+          ],
+          "explanation": "見る es Grupo 2 (見ます → 見ません)."
+        },
+        {
+          "type": "scramble",
+          "es": "María tampoco compra ese libro.",
+          "expected": [
+            { "key": "maria", "ja": "マリアさん", "romaji": "Maria-san" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "sono", "ja": "その", "romaji": "sono" },
+            { "key": "hon", "ja": "<ruby>本<rt>ほん</rt></ruby>", "romaji": "hon" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "kaimasen", "ja": "<ruby>買<rt>か</rt></ruby>いません。", "romaji": "kaimasen." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "sore", "ja": "それ", "romaji": "sore" }
+          ],
+          "explanation": "Integramos Bloques 1, 2 y 3: も (tampoco) + その本 (ese libro) + 買いません (no compra)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b3_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 3",
+      "items": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>聞<rt>き</rt></ruby>く",
+          "base_romaji": "kiku (Escuchar)",
+          "base_es": "Escuchar / Preguntar",
+          "instruction": "Pasa este verbo a forma negativa formal (〜ません)",
+          "options": [
+            { "ja": "<ruby>聞<rt>き</rt></ruby>きません", "romaji": "kikimasen", "correct": true },
+            { "ja": "<ruby>聞<rt>き</rt></ruby>くません", "romaji": "kikumasen", "correct": false },
+            { "ja": "<ruby>聞<rt>き</rt></ruby>けません", "romaji": "kikemasen", "correct": false },
+            { "ja": "<ruby>聞<rt>き</rt></ruby>きじゃないです", "romaji": "kiki janai desu", "correct": false }
+          ],
+          "explanation": "聞く es Grupo 1: く cambia a き + ません → 聞きません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>帰<rt>かえ</rt></ruby>る",
+          "base_romaji": "kaeru (Volver a casa)",
+          "base_es": "Volver a casa",
+          "instruction": "Conjuga en presente formal afirmativo (〜ます)",
+          "options": [
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>ります", "romaji": "kaerimasu", "correct": true },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>ます", "romaji": "kaemasu", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>るます", "romaji": "kaerumasu", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>りです", "romaji": "kaeri desu", "correct": false }
+          ],
+          "explanation": "帰る es excepción del Grupo 1: se conjuga 帰ります."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando sobre la asistencia de mañana",
+          "a_ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>来<rt>き</rt></ruby>ますか。",
+          "a_romaji": "Ashita, Yamada-san wa kimasu ka.",
+          "a_es": "¿Mañana viene el Sr. Yamada?",
+          "b_ja": "いいえ、[?]。",
+          "b_romaji": "Iie, [?].",
+          "b_es": "No, no viene.",
+          "options": [
+            { "ja": "<ruby>来<rt>き</rt></ruby>ません", "romaji": "kimasen", "correct": true },
+            { "ja": "<ruby>来<rt>く</rt></ruby>ません", "romaji": "kumasen", "correct": false },
+            { "ja": "<ruby>来<rt>こ</rt></ruby>ません", "romaji": "komasen", "correct": false },
+            { "ja": "ではありません", "romaji": "dewa arimasen", "correct": false }
+          ],
+          "explanation": "来る (Grupo 3) se conjuga 来ます en afirmativa y 来ません (kimasen) en negativa."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "No estudio japonés hoy.",
+          "segments": [
+            { "ja": "<ruby>今日<rt>きょう</rt></ruby>は", "romaji": "kyou wa" },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>", "romaji": "nihongo" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>するじゃないです。", "romaji": "benkyou suru janai desu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しません。", "romaji": "benkyou shimasen.", "correct": true },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>すません。", "romaji": "benkyou sumasen.", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しませんです。", "romaji": "benkyou shimasen desu.", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>ではありません。", "romaji": "benkyou dewa arimasen.", "correct": false }
+          ],
+          "explanation": "Los verbos con する (Grupo 3) se niegan con しません, nunca con じゃないです."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Tanaka escribe una carta.",
+          "segments": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>手紙<rt>てがみ</rt></ruby>", "romaji": "tegami" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>書<rt>か</rt></ruby>くます。", "romaji": "kakumasu." }
+          ],
+          "error_index": 4,
+          "corrections": [
+            { "ja": "<ruby>書<rt>か</rt></ruby>きます。", "romaji": "kakimasu.", "correct": true },
+            { "ja": "<ruby>書<rt>か</rt></ruby>ます。", "romaji": "kamasu.", "correct": false },
+            { "ja": "<ruby>書<rt>か</rt></ruby>けます。", "romaji": "kakemasu.", "correct": false },
+            { "ja": "<ruby>書<rt>か</rt></ruby>きますです。", "romaji": "kakimasu desu.", "correct": false }
+          ],
+          "explanation": "書く es Grupo 1: く debe cambiar a き antes de ます (書きます)."
+        },
+        {
+          "type": "scramble",
+          "es": "Yo no bebo café, bebo té verde.",
+          "expected": [
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "koohii", "ja": "コーヒー", "romaji": "koohii" },
+            { "key": "o1", "ja": "を", "romaji": "o" },
+            { "key": "nomimasen", "ja": "<ruby>飲<rt>の</rt></ruby>みません。", "romaji": "nomimasen." },
+            { "key": "ocha", "ja": "お<ruby>茶<rt>ちゃ</rt></ruby>", "romaji": "ocha" },
+            { "key": "o2", "ja": "を", "romaji": "o" },
+            { "key": "nomimasu", "ja": "<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "nomimasu." }
+          ],
+          "distractors": [
+            { "key": "nomumasen", "ja": "<ruby>飲<rt>の</rt></ruby>むません。", "romaji": "nomumasen." }
+          ],
+          "explanation": "飲みません (no bebo) contrasta directamente con 飲みます (bebo)."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>私<rt>わたし</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby>パンを<ruby>食<rt>た</rt></ruby>べます。コーヒーを<ruby>飲<rt>の</rt></ruby>みません。お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。テレビは<ruby>見<rt>み</rt></ruby>ません。<ruby>明日<rt>あした</rt></ruby>、マリアさんと<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+          "romaji_support": "Watashi wa maiasa pan o tabemasu. Koohii o nomimasen. Ocha o nomimasu. Mainichi, nihongo no hon o yomimasu. Terebi wa mimasen. Ashita, Maria-san to nihongo o benkyou shimasu.",
+          "es_support": "Todas las mañanas como pan. No bebo café. Bebo té verde. Todos los días leo un libro de japonés. No veo la televisión. Mañana estudiaré japonés con María.",
+          "questions": [
+            {
+              "question": "¿Qué bebe el narrador todas las mañanas?",
+              "options": [
+                "Café",
+                "Té verde",
+                "Café y té verde"
+              ],
+              "expected": "Té verde"
+            },
+            {
+              "question": "¿Qué actividad NO hace el narrador?",
+              "options": [
+                "Leer libros de japonés",
+                "Comer pan",
+                "Ver la televisión"
+              ],
+              "expected": "Ver la televisión"
+            },
+            {
+              "question": "¿Qué hará mañana?",
+              "options": [
+                "Estudiar japonés con María",
+                "Ver la televisión con María",
+                "Comprar un libro de japonés"
+              ],
+              "expected": "Estudiar japonés con María"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

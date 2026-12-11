@@ -5,7 +5,16 @@
     "subtitle": "Fundamentos",
     "color": "indigo",
     "blocks": [
-      "./data/n5/block_01.json"
+      "./data/n5/block_01.json",
+      "./data/n5/block_02.json",
+      "./data/n5/block_03.json",
+      "./data/n5/block_04.json",
+      "./data/n5/block_05.json",
+      "./data/n5/block_06.json",
+      "./data/n5/block_07.json",
+      "./data/n5/block_08.json",
+      "./data/n5/block_09.json",
+      "./data/n5/block_10.json"
     ]
   },
   {

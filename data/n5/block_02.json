@@ -1,0 +1,752 @@
+{
+  "block_id": "n5_b2",
+  "block_title": "Bloque 2: El Sistema Ko-So-A-Do",
+  "themes": [
+    {
+      "theme_id": "n5_b2_t1",
+      "theme_title": "1. Pronombres: これ・それ・あれ・どれ",
+      "theory": {
+        "formula": "<span class='color-sujeto'>これ / それ / あれ / どれ</span> <span class='color-particula'>は</span> <span class='color-objeto'>[Sustantivo]</span> <span class='color-verbo'>です</span>",
+        "explanation": "<p>Estos cuatro pronombres señalan <b>cosas u objetos</b> según la distancia física respecto al hablante y al oyente:</p><p>• <b>これ (kore) — Esto:</b> Cerca de ti (el que habla).<br>• <b>それ (sore) — Eso:</b> Cerca de la otra persona (el que escucha).<br>• <b>あれ (are) — Aquello:</b> Lejos de ambos.<br>• <b>どれ (dore) — ¿Cuál?:</b> Para preguntar entre tres o más cosas.</p><p><b>Clave de conversación:</b> Si A pregunta señalando algo que tiene en la mano (<i>これ</i>), B responde usando <i>それ</i> (porque está en manos de A), y viceversa.</p>",
+        "common_trap": "<b>これ・それ・あれ・どれ</b> funcionan solos como sustantivos: <b>nunca</b> pueden llevar otro sustantivo pegado detrás (<s>これ本</s> es incorrecto). Además, detrás de <b>どれ</b> en pregunta suele ir <b>が</b> o <b>ですか</b> al final (ej. あなたの本はどれですか).",
+        "examples": [
+          {
+            "ja": "これは<ruby>私<rt>わたし</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>です。",
+            "romaji": "Kore wa watashi no hon desu.",
+            "es": "Esto es mi libro. (Cerca de mí)"
+          },
+          {
+            "ja": "それは<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>傘<rt>かさ</rt></ruby>ですか。",
+            "romaji": "Sore wa Tanaka-san no kasa desu ka.",
+            "es": "¿Eso es el paraguas del Sr. Tanaka? (Cerca de ti)"
+          },
+          {
+            "ja": "あれは<ruby>先生<rt>せんせい</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>です。",
+            "romaji": "Are wa sensei no kuruma desu.",
+            "es": "Aquello es el coche del profesor. (Lejos de ambos)"
+          },
+          {
+            "ja": "マリアさんのペンはどれですか。",
+            "romaji": "Maria-san no pen wa dore desu ka.",
+            "es": "¿Cuál es el bolígrafo de María?"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "spatial",
+          "scene_hint": "Tienes un libro en tus propias manos",
+          "position": "near_me",
+          "target_icon": "book-open",
+          "target_label": "Libro",
+          "ja_template": "[?] は<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>です。",
+          "romaji": "[?] wa nihongo no hon desu.",
+          "es": "Esto es un libro de japonés.",
+          "options": [
+            { "ja": "これ", "romaji": "kore", "correct": true },
+            { "ja": "それ", "romaji": "sore", "correct": false },
+            { "ja": "あれ", "romaji": "are", "correct": false },
+            { "ja": "どれ", "romaji": "dore", "correct": false }
+          ],
+          "explanation": "El objeto está cerca de ti (hablante), por lo tanto corresponde これ."
+        },
+        {
+          "type": "spatial",
+          "scene_hint": "La otra persona sostiene un café en la mano",
+          "position": "near_you",
+          "target_icon": "coffee",
+          "target_label": "Café",
+          "ja_template": "[?] はコーヒーですか。",
+          "romaji": "[?] wa koohii desu ka.",
+          "es": "¿Eso es café?",
+          "options": [
+            { "ja": "それ", "romaji": "sore", "correct": true },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "あれ", "romaji": "are", "correct": false },
+            { "ja": "どれ", "romaji": "dore", "correct": false }
+          ],
+          "explanation": "Cuando el objeto está cerca de tu interlocutor, usas それ."
+        },
+        {
+          "type": "spatial",
+          "scene_hint": "Un coche aparcado al otro lado de la calle, lejos de ambos",
+          "position": "far",
+          "target_icon": "car",
+          "target_label": "Coche",
+          "ja_template": "[?] は<ruby>山田<rt>やまだ</rt></ruby>さんの<ruby>車<rt>くるま</rt></ruby>です。",
+          "romaji": "[?] wa Yamada-san no kuruma desu.",
+          "es": "Aquello es el coche del Sr. Yamada.",
+          "options": [
+            { "ja": "あれ", "romaji": "are", "correct": true },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "それ", "romaji": "sore", "correct": false },
+            { "ja": "どれ", "romaji": "dore", "correct": false }
+          ],
+          "explanation": "Cuando el objeto está lejos tanto del hablante como del oyente, se usa あれ."
+        },
+        {
+          "type": "spatial",
+          "scene_hint": "Hay cuatro paraguas y no sabes cuál es el de María",
+          "position": "unknown",
+          "target_icon": "umbrella",
+          "target_label": "Paraguas",
+          "ja_template": "マリアさんの<ruby>傘<rt>かさ</rt></ruby>は [?] ですか。",
+          "romaji": "Maria-san no kasa wa [?] desu ka.",
+          "es": "¿Cuál es el paraguas de María?",
+          "options": [
+            { "ja": "どれ", "romaji": "dore", "correct": true },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "それ", "romaji": "sore", "correct": false },
+            { "ja": "あれ", "romaji": "are", "correct": false }
+          ],
+          "explanation": "どれ significa «¿cuál?» cuando preguntas por un objeto dentro de un grupo."
+        },
+        {
+          "type": "dialogue",
+          "context": "A señala un bolígrafo que tiene en su propia mano. B responde.",
+          "a_ja": "これは<ruby>私<rt>わたし</rt></ruby>のペンです。",
+          "a_romaji": "Kore wa watashi no pen desu.",
+          "a_es": "Este es mi bolígrafo.",
+          "b_ja": "いいえ、[?] は<ruby>私<rt>わたし</rt></ruby>のです。",
+          "b_romaji": "Iie, [?] wa watashi no desu.",
+          "b_es": "No, ese es mío.",
+          "options": [
+            { "ja": "それ", "romaji": "sore", "correct": true },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "あれ", "romaji": "are", "correct": false },
+            { "ja": "どれ", "romaji": "dore", "correct": false }
+          ],
+          "explanation": "Lo que para A es これ (en su mano), para B pasa a ser それ (en manos del interlocutor)."
+        },
+        {
+          "type": "dialogue",
+          "context": "A señala un bolso que tiene B en la mano. B responde.",
+          "a_ja": "それは<ruby>田中<rt>たなか</rt></ruby>さんのかばんですか。",
+          "a_romaji": "Sore wa Tanaka-san no kaban desu ka.",
+          "a_es": "¿Eso es el bolso del Sr. Tanaka?",
+          "b_ja": "いいえ、[?] は<ruby>私<rt>わたし</rt></ruby>のかばんです。",
+          "b_romaji": "Iie, [?] wa watashi no kaban desu.",
+          "b_es": "No, esto es mi bolso.",
+          "options": [
+            { "ja": "これ", "romaji": "kore", "correct": true },
+            { "ja": "それ", "romaji": "sore", "correct": false },
+            { "ja": "あれ", "romaji": "are", "correct": false },
+            { "ja": "どれ", "romaji": "dore", "correct": false }
+          ],
+          "explanation": "A pregunta con それ porque lo tiene B; por eso B responde con これ (está en sus propias manos)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "これは<ruby>私<rt>わたし</rt></ruby>のカメラです。",
+          "base_romaji": "Kore wa watashi no kamera desu.",
+          "base_es": "Esto es mi cámara.",
+          "instruction": "Cambia el demostrativo para señalar una cámara que está LEJOS de ambos",
+          "options": [
+            { "ja": "あれは<ruby>私<rt>わたし</rt></ruby>のカメラです。", "romaji": "Are wa watashi no kamera desu.", "correct": true },
+            { "ja": "それは<ruby>私<rt>わたし</rt></ruby>のカメラです。", "romaji": "Sore wa watashi no kamera desu.", "correct": false },
+            { "ja": "どれは<ruby>私<rt>わたし</rt></ruby>のカメラです。", "romaji": "Dore wa watashi no kamera desu.", "correct": false },
+            { "ja": "あれカメラは<ruby>私<rt>わたし</rt></ruby>のです。", "romaji": "Are kamera wa watashi no desu.", "correct": false }
+          ],
+          "explanation": "Para algo lejano a los dos hablantes usamos あれ seguido directamente de la partícula は."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "¿Cuál es el libro del profesor?",
+          "segments": [
+            { "ja": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>", "romaji": "sensei no hon" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "あれ", "romaji": "are" },
+            { "ja": "ですか。", "romaji": "desu ka." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "どれ", "romaji": "dore", "correct": true },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "それ", "romaji": "sore", "correct": false },
+            { "ja": "も", "romaji": "mo", "correct": false }
+          ],
+          "explanation": "Con あれ estarías preguntando «¿Es aquello?». Para preguntar «¿Cuál es?» necesitas どれ."
+        },
+        {
+          "type": "scramble",
+          "es": "Aquello tampoco es el coche del Sr. Tanaka.",
+          "expected": [
+            { "key": "are", "ja": "あれ", "romaji": "are" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "tanaka", "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+            { "key": "no", "ja": "の", "romaji": "no" },
+            { "key": "kuruma", "ja": "<ruby>車<rt>くるま</rt></ruby>", "romaji": "kuruma" },
+            { "key": "janai", "ja": "じゃないです。", "romaji": "janai desu." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "sore", "ja": "それ", "romaji": "sore" }
+          ],
+          "explanation": "Unimos あれ (lejos) + も (tampoco, sustituyendo a は) + 田中さんの車 + じゃないです。"
+        },
+        {
+          "type": "scramble",
+          "es": "¿Cuál es tu paraguas (el paraguas de María)?",
+          "expected": [
+            { "key": "maria", "ja": "マリアさん", "romaji": "Maria-san" },
+            { "key": "no", "ja": "の", "romaji": "no" },
+            { "key": "kasa", "ja": "<ruby>傘<rt>かさ</rt></ruby>", "romaji": "kasa" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "dore", "ja": "どれ", "romaji": "dore" },
+            { "key": "desuka", "ja": "ですか。", "romaji": "desu ka." }
+          ],
+          "distractors": [
+            { "key": "kore", "ja": "これ", "romaji": "kore" }
+          ],
+          "explanation": "Estructura natural para preguntar «¿Cuál es X?»: [X] は どれ ですか。"
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b2_t2",
+      "theme_title": "2. Determinantes: この・その・あの・どの",
+      "theory": {
+        "formula": "<span class='color-particula'>この / その / あの / どの</span> + <span class='color-sujeto'>[Sustantivo]</span> <span class='color-particula'>は</span> ...",
+        "explanation": "<p>Usan exactamente la misma lógica espacial (Ko-So-A-Do), pero con una diferencia estructural obligatoria: <b>siempre van pegados delante de un sustantivo</b> (y pueden señalar tanto objetos como personas).</p><p>• <b>この + [Sust]:</b> Este / Esta [X] (cerca de mí).<br>• <b>その + [Sust]:</b> Ese / Esa [X] (cerca de ti).<br>• <b>あの + [Sust]:</b> Aquel / Aquella [X] (lejos de ambos).<br>• <b>どの + [Sust]:</b> ¿Qué / Cuál [X]?</p><p>Compara la diferencia:<br>• <b>これ</b>は<ruby>本<rt>ほん</rt></ruby>です。(<b>Esto</b> es un libro.)<br>• <b>この<ruby>本<rt>ほん</rt></ruby></b>は<ruby>私<rt>わたし</rt></ruby>のです。(<b>Este libro</b> es mío.)</p>",
+        "common_trap": "Dos errores muy frecuentes:<br>1) Poner <b>これ・それ・あれ</b> delante de un sustantivo (<s>これ本</s> ❌ → <b>この本</b> ✅).<br>2) Usar <b>この・その・あの</b> solos antes de は (<s>このは本です</s> ❌ → <b>これは本です</b> ✅).",
+        "examples": [
+          {
+            "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>のです。",
+            "romaji": "Kono hon wa watashi no desu.",
+            "es": "Este libro es mío."
+          },
+          {
+            "ja": "そのかばんは<ruby>田中<rt>たなか</rt></ruby>さんのじゃないです。",
+            "romaji": "Sono kaban wa Tanaka-san no janai desu.",
+            "es": "Ese bolso no es del Sr. Tanaka."
+          },
+          {
+            "ja": "あの<ruby>人<rt>ひと</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です。",
+            "romaji": "Ano hito wa nihongo no sensei desu.",
+            "es": "Aquella persona es profesor de japonés."
+          },
+          {
+            "ja": "どの<ruby>車<rt>くるま</rt></ruby>が<ruby>先生<rt>せんせい</rt></ruby>のですか。",
+            "romaji": "Dono kuruma ga sensei no desu ka.",
+            "es": "¿Qué coche es el del profesor?"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "spatial",
+          "scene_hint": "Tienes un libro en tus manos (fíjate en que 本 va justo detrás del hueco)",
+          "position": "near_me",
+          "target_icon": "book-open",
+          "target_label": "Libro",
+          "ja_template": "[?] <ruby>本<rt>ほん</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>のです。",
+          "romaji": "[?] hon wa watashi no desu.",
+          "es": "Este libro es mío.",
+          "options": [
+            { "ja": "この", "romaji": "kono", "correct": true },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "その", "romaji": "sono", "correct": false },
+            { "ja": "あの", "romaji": "ano", "correct": false }
+          ],
+          "explanation": "Como va pegado al sustantivo 本 y está cerca de ti, debes usar この (nunca これ)."
+        },
+        {
+          "type": "spatial",
+          "scene_hint": "La otra persona tiene un paraguas. Fíjate en que NO hay sustantivo tras el hueco",
+          "position": "near_you",
+          "target_icon": "umbrella",
+          "target_label": "Paraguas",
+          "ja_template": "[?] は<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>傘<rt>かさ</rt></ruby>です。",
+          "romaji": "[?] wa Tanaka-san no kasa desu.",
+          "es": "Eso es el paraguas del Sr. Tanaka.",
+          "options": [
+            { "ja": "それ", "romaji": "sore", "correct": true },
+            { "ja": "その", "romaji": "sono", "correct": false },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "この", "romaji": "kono", "correct": false }
+          ],
+          "explanation": "¡Contraste clave! Como después viene は directamente (sin sustantivo), necesitas それ, no その."
+        },
+        {
+          "type": "spatial",
+          "scene_hint": "Una persona está al fondo del pasillo, lejos de los dos",
+          "position": "far",
+          "target_icon": "user",
+          "target_label": "Persona",
+          "ja_template": "[?] <ruby>人<rt>ひと</rt></ruby>は<ruby>山田<rt>やまだ</rt></ruby>さんです。",
+          "romaji": "[?] hito wa Yamada-san desu.",
+          "es": "Aquella persona es el Sr. Yamada.",
+          "options": [
+            { "ja": "あの", "romaji": "ano", "correct": true },
+            { "ja": "あれ", "romaji": "are", "correct": false },
+            { "ja": "その", "romaji": "sono", "correct": false },
+            { "ja": "この", "romaji": "kono", "correct": false }
+          ],
+          "explanation": "Delante del sustantivo 人 (persona) y a distancia lejana, siempre usamos あの (あの人)."
+        },
+        {
+          "type": "spatial",
+          "scene_hint": "Hay varios bolsos en la tienda y preguntas cuál es el de María",
+          "position": "unknown",
+          "target_icon": "shopping-bag",
+          "target_label": "Bolso",
+          "ja_template": "[?] かばんがマリアさんのですか。",
+          "romaji": "[?] kaban ga Maria-san no desu ka.",
+          "es": "¿Qué bolso es el de María?",
+          "options": [
+            { "ja": "どの", "romaji": "dono", "correct": true },
+            { "ja": "どれ", "romaji": "dore", "correct": false },
+            { "ja": "この", "romaji": "kono", "correct": false },
+            { "ja": "その", "romaji": "sono", "correct": false }
+          ],
+          "explanation": "Como va seguido del sustantivo かばん, el interrogativo debe ser どの (nunca どれ)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "これは<ruby>私<rt>わたし</rt></ruby>のペンです。",
+          "base_romaji": "Kore wa watashi no pen desu.",
+          "base_es": "Esto es mi bolígrafo.",
+          "instruction": "Reescríbela usando この + ペン («Este bolígrafo es mío»)",
+          "options": [
+            { "ja": "このペンは<ruby>私<rt>わたし</rt></ruby>のです。", "romaji": "Kono pen wa watashi no desu.", "correct": true },
+            { "ja": "これペンは<ruby>私<rt>わたし</rt></ruby>のです。", "romaji": "Kore pen wa watashi no desu.", "correct": false },
+            { "ja": "このは<ruby>私<rt>わたし</rt></ruby>のペンです。", "romaji": "Kono wa watashi no pen desu.", "correct": false },
+            { "ja": "このペンは<ruby>私<rt>わたし</rt></ruby>です。", "romaji": "Kono pen wa watashi desu.", "correct": false }
+          ],
+          "explanation": "Pasamos ペン junto a この (このペン) y cerramos con 私のです («es mío»)."
+        },
+        {
+          "type": "dialogue",
+          "context": "A señala una cámara que sostiene B",
+          "a_ja": "そのカメラは<ruby>日本<rt>にほん</rt></ruby>のですか。",
+          "a_romaji": "Sono kamera wa Nihon no desu ka.",
+          "a_es": "¿Esa cámara es de Japón?",
+          "b_ja": "はい、[?] カメラは<ruby>日本<rt>にほん</rt></ruby>のです。",
+          "b_romaji": "Hai, [?] kamera wa Nihon no desu.",
+          "b_es": "Sí, esta cámara es de Japón.",
+          "options": [
+            { "ja": "この", "romaji": "kono", "correct": true },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "その", "romaji": "sono", "correct": false },
+            { "ja": "あの", "romaji": "ano", "correct": false }
+          ],
+          "explanation": "B tiene la cámara en sus manos y el sustantivo カメラ está justo detrás: このカメラ."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Este libro no es mío.",
+          "segments": [
+            { "ja": "これ", "romaji": "kore" },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>", "romaji": "hon" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>の", "romaji": "watashi no" },
+            { "ja": "じゃないです。", "romaji": "janai desu." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "この", "romaji": "kono", "correct": true },
+            { "ja": "それ", "romaji": "sore", "correct": false },
+            { "ja": "あれ", "romaji": "are", "correct": false },
+            { "ja": "これの", "romaji": "kore no", "correct": false }
+          ],
+          "explanation": "Delante de un sustantivo (本) siempre se usa この, jamás これ (ni これの)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Eso es un libro de japonés.",
+          "segments": [
+            { "ja": "その", "romaji": "sono" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>", "romaji": "nihongo no hon" },
+            { "ja": "です。", "romaji": "desu." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "それ", "romaji": "sore", "correct": true },
+            { "ja": "この", "romaji": "kono", "correct": false },
+            { "ja": "あの", "romaji": "ano", "correct": false },
+            { "ja": "どの", "romaji": "dono", "correct": false }
+          ],
+          "explanation": "その no puede ir solo delante de は sin un sustantivo; en su lugar va それ."
+        },
+        {
+          "type": "scramble",
+          "es": "Aquella persona tampoco es estudiante.",
+          "expected": [
+            { "key": "ano", "ja": "あの", "romaji": "ano" },
+            { "key": "hito", "ja": "<ruby>人<rt>ひと</rt></ruby>", "romaji": "hito" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "gakusei", "ja": "<ruby>学生<rt>がくせい</rt></ruby>", "romaji": "gakusei" },
+            { "key": "dewa", "ja": "ではありません。", "romaji": "dewa arimasen." }
+          ],
+          "distractors": [
+            { "key": "are", "ja": "あれ", "romaji": "are" },
+            { "key": "wa", "ja": "は", "romaji": "wa" }
+          ],
+          "explanation": "あの + 人 («aquella persona») + も («tampoco») + 学生ではありません."
+        },
+        {
+          "type": "scramble",
+          "es": "Ese coche es el coche del profesor.",
+          "expected": [
+            { "key": "sono", "ja": "その", "romaji": "sono" },
+            { "key": "kuruma", "ja": "<ruby>車<rt>くるま</rt></ruby>", "romaji": "kuruma" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "sensei", "ja": "<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "sensei" },
+            { "key": "no", "ja": "の", "romaji": "no" },
+            { "key": "kuruma2", "ja": "<ruby>車<rt>くるま</rt></ruby>", "romaji": "kuruma" },
+            { "key": "desu", "ja": "です。", "romaji": "desu." }
+          ],
+          "distractors": [
+            { "key": "sore", "ja": "それ", "romaji": "sore" }
+          ],
+          "explanation": "その車 actúa como sujeto y 先生の車 como predicado."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b2_t3",
+      "theme_title": "3. Lugares: ここ・そこ・あそこ・どこ",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Lugar / Cosa]</span> <span class='color-particula'>は</span> <span class='color-objeto'>ここ / そこ / あそこ / どこ</span> <span class='color-verbo'>です</span>",
+        "explanation": "<p>La tercera familia del sistema Ko-So-A-Do sirve exclusivamente para <b>lugares y ubicaciones</b>:</p><p>• <b>ここ (koko) — Aquí:</b> Donde estoy yo.<br>• <b>そこ (soko) — Ahí:</b> Donde estás tú (cerca del oyente).<br>• <b>あそこ (asoko) — Allí:</b> Lejos de ambos.<br>• <b>どこ (doko) — ¿Dónde?:</b> Para preguntar la ubicación.</p><p>Se usan de dos formas muy útiles:<br>1) <b>Presentando el lugar:</b> ここは<ruby>学校<rt>がっこう</rt></ruby>です。(Aquí es la escuela.)<br>2) <b>Preguntando ubicación:</b> トイレは<b>どこ</b>ですか。(¿Dónde está el baño?) → <b>あそこ</b>です。(Está allí.)</p>",
+        "common_trap": "1) Fíjate en la irregularidad: no se dice <s>あこ</s>, sino <b>あそこ (asoko)</b>.<br>2) No uses <b>これ・それ・あれ</b> para lugares (<s>トイレはあれですか</s> ❌ → <b>トイレはあそこですか</b> ✅). Tampoco pongas un sustantivo pegado detrás de ここ (<s>ここ学校</s> ❌).",
+        "examples": [
+          {
+            "ja": "ここは<ruby>私<rt>わたし</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>です。",
+            "romaji": "Koko wa watashi no heya desu.",
+            "es": "Aquí es mi habitación."
+          },
+          {
+            "ja": "トイレはどこですか。",
+            "romaji": "Toire wa doko desu ka.",
+            "es": "¿Dónde está el baño?"
+          },
+          {
+            "ja": "<ruby>駅<rt>えき</rt></ruby>はあそこです。",
+            "romaji": "Eki wa asoko desu.",
+            "es": "La estación está allí."
+          },
+          {
+            "ja": "そこは<ruby>先生<rt>せんせい</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>ではありません。",
+            "romaji": "Soko wa sensei no heya dewa arimasen.",
+            "es": "Ahí no es la sala del profesor."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "spatial",
+          "scene_hint": "Estás dentro de tu propia habitación enseñándosela a un amigo",
+          "position": "near_me",
+          "target_icon": "home",
+          "target_label": "Habitación",
+          "ja_template": "[?] は<ruby>私<rt>わたし</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>です。",
+          "romaji": "[?] wa watashi no heya desu.",
+          "es": "Aquí es mi habitación.",
+          "options": [
+            { "ja": "ここ", "romaji": "koko", "correct": true },
+            { "ja": "そこ", "romaji": "soko", "correct": false },
+            { "ja": "あそこ", "romaji": "asoko", "correct": false },
+            { "ja": "これ", "romaji": "kore", "correct": false }
+          ],
+          "explanation": "Para el lugar donde estás tú mismo se usa ここ (aquí)."
+        },
+        {
+          "type": "spatial",
+          "scene_hint": "La otra persona está justo al lado de una sala de clases",
+          "position": "near_you",
+          "target_icon": "building",
+          "target_label": "Clase",
+          "ja_template": "[?] は<ruby>日本語<rt>にほんご</rt></ruby>のクラスですか。",
+          "romaji": "[?] wa nihongo no kurasu desu ka.",
+          "es": "¿Ahí es la clase de japonés?",
+          "options": [
+            { "ja": "そこ", "romaji": "soko", "correct": true },
+            { "ja": "ここ", "romaji": "koko", "correct": false },
+            { "ja": "あそこ", "romaji": "asoko", "correct": false },
+            { "ja": "それ", "romaji": "sore", "correct": false }
+          ],
+          "explanation": "El lugar donde está tu interlocutor se señala con そこ (ahí)."
+        },
+        {
+          "type": "spatial",
+          "scene_hint": "Señalas la estación de tren al final de la avenida, lejos de ambos",
+          "position": "far",
+          "target_icon": "map-pin",
+          "target_label": "Estación",
+          "ja_template": "<ruby>駅<rt>えき</rt></ruby>は [?] です。",
+          "romaji": "Eki wa [?] desu.",
+          "es": "La estación está allí.",
+          "options": [
+            { "ja": "あそこ", "romaji": "asoko", "correct": true },
+            { "ja": "ここ", "romaji": "koko", "correct": false },
+            { "ja": "そこ", "romaji": "soko", "correct": false },
+            { "ja": "あれ", "romaji": "are", "correct": false }
+          ],
+          "explanation": "Para un lugar lejano a los dos hablantes siempre usamos あそこ (allí)."
+        },
+        {
+          "type": "spatial",
+          "scene_hint": "No encuentras el baño y preguntas a un empleado",
+          "position": "unknown",
+          "target_icon": "map-pin",
+          "target_label": "Baño",
+          "ja_template": "トイレは [?] ですか。",
+          "romaji": "Toire wa [?] desu ka.",
+          "es": "¿Dónde está el baño?",
+          "options": [
+            { "ja": "どこ", "romaji": "doko", "correct": true },
+            { "ja": "どれ", "romaji": "dore", "correct": false },
+            { "ja": "どの", "romaji": "dono", "correct": false },
+            { "ja": "あそこ", "romaji": "asoko", "correct": false }
+          ],
+          "explanation": "どこ es el interrogativo de lugar («¿dónde?»). No lo confundas con どれ («¿cuál?»)."
+        },
+        {
+          "type": "dialogue",
+          "context": "En un centro comercial, preguntas dónde está el baño y te lo señalan lejos",
+          "a_ja": "すみません、トイレはどこですか。",
+          "a_romaji": "Sumimasen, toire wa doko desu ka.",
+          "a_es": "Disculpe, ¿dónde está el baño?",
+          "b_ja": "トイレは [?] です。",
+          "b_romaji": "Toire wa [?] desu.",
+          "b_es": "El baño está allí (lejos de ambos).",
+          "options": [
+            { "ja": "あそこ", "romaji": "asoko", "correct": true },
+            { "ja": "あれ", "romaji": "are", "correct": false },
+            { "ja": "あの", "romaji": "ano", "correct": false },
+            { "ja": "どこ", "romaji": "doko", "correct": false }
+          ],
+          "explanation": "A una pregunta con どこ se responde con un demostrativo de lugar (ここ・そこ・あそこ)."
+        },
+        {
+          "type": "dialogue",
+          "context": "B está hablando por teléfono desde la biblioteca y A le pregunta qué sitio es ese",
+          "a_ja": "そこは<ruby>学校<rt>がっこう</rt></ruby>ですか。",
+          "a_romaji": "Soko wa gakkou desu ka.",
+          "a_es": "¿Ahí es la escuela?",
+          "b_ja": "いいえ、[?] は<ruby>図書館<rt>としょかん</rt></ruby>です。",
+          "b_romaji": "Iie, [?] wa toshokan desu.",
+          "b_es": "No, aquí es la biblioteca.",
+          "options": [
+            { "ja": "ここ", "romaji": "koko", "correct": true },
+            { "ja": "そこ", "romaji": "soko", "correct": false },
+            { "ja": "あそこ", "romaji": "asoko", "correct": false },
+            { "ja": "これ", "romaji": "kore", "correct": false }
+          ],
+          "explanation": "B está en ese lugar, por eso cambia そこ (de A) por ここ («aquí»)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "ここは<ruby>私<rt>わたし</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>です。",
+          "base_romaji": "Koko wa watashi no kaisha desu.",
+          "base_es": "Aquí es mi empresa.",
+          "instruction": "Transfórmala en pregunta sobre ubicación («¿Dónde está tu/la empresa?»)",
+          "options": [
+            { "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>はどこですか。", "romaji": "Kaisha wa doko desu ka.", "correct": true },
+            { "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>はどれですか。", "romaji": "Kaisha wa dore desu ka.", "correct": false },
+            { "ja": "ここはどこですか。", "romaji": "Koko wa doko desu ka.", "correct": false },
+            { "ja": "どこは<ruby>会社<rt>かいしゃ</rt></ruby>ですか。", "romaji": "Doko wa kaisha desu ka.", "correct": false }
+          ],
+          "explanation": "Para preguntar dónde está un lugar usamos [Lugar] は どこ ですか."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "¿Dónde está la estación de tren?",
+          "segments": [
+            { "ja": "<ruby>駅<rt>えき</rt></ruby>", "romaji": "eki" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "どれ", "romaji": "dore" },
+            { "ja": "ですか。", "romaji": "desu ka." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "どこ", "romaji": "doko", "correct": true },
+            { "ja": "どの", "romaji": "dono", "correct": false },
+            { "ja": "あそこ", "romaji": "asoko", "correct": false },
+            { "ja": "これ", "romaji": "kore", "correct": false }
+          ],
+          "explanation": "どれ es para elegir un objeto («¿cuál?»); para ubicaciones siempre es どこ («¿dónde?»)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Allí es el hospital.",
+          "segments": [
+            { "ja": "あこ", "romaji": "ako" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>病院<rt>びょういん</rt></ruby>", "romaji": "byouin" },
+            { "ja": "です。", "romaji": "desu." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "あそこ", "romaji": "asoko", "correct": true },
+            { "ja": "あれ", "romaji": "are", "correct": false },
+            { "ja": "あの", "romaji": "ano", "correct": false },
+            { "ja": "どこ", "romaji": "doko", "correct": false }
+          ],
+          "explanation": "Recuerda la irregularidad de la serie de lugares: ここ → そこ → あそこ (nunca あこ)."
+        },
+        {
+          "type": "scramble",
+          "es": "Aquí tampoco es la habitación del profesor. (Formal)",
+          "expected": [
+            { "key": "koko", "ja": "ここ", "romaji": "koko" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "sensei", "ja": "<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "sensei" },
+            { "key": "no", "ja": "の", "romaji": "no" },
+            { "key": "heya", "ja": "<ruby>部屋<rt>へや</rt></ruby>", "romaji": "heya" },
+            { "key": "dewa", "ja": "ではありません。", "romaji": "dewa arimasen." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "kore", "ja": "これ", "romaji": "kore" }
+          ],
+          "explanation": "ここ (aquí) + も (tampoco) + 先生の部屋 (habitación del profesor) + ではありません."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b2_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 2",
+      "items": [
+        {
+          "type": "spatial",
+          "scene_hint": "La otra persona sostiene un bolso. Fíjate en la palabra que sigue al hueco",
+          "position": "near_you",
+          "target_icon": "shopping-bag",
+          "target_label": "Bolso",
+          "ja_template": "[?] かばんは<ruby>私<rt>わたし</rt></ruby>のじゃないです。",
+          "romaji": "[?] kaban wa watashi no janai desu.",
+          "es": "Ese bolso no es mío.",
+          "options": [
+            { "ja": "その", "romaji": "sono", "correct": true },
+            { "ja": "それ", "romaji": "sore", "correct": false },
+            { "ja": "この", "romaji": "kono", "correct": false },
+            { "ja": "そこ", "romaji": "soko", "correct": false }
+          ],
+          "explanation": "Está cerca de la otra persona y lleva sustantivo (かばん) justo detrás: その."
+        },
+        {
+          "type": "dialogue",
+          "context": "A señala un libro que tiene en sus manos y le pregunta a B",
+          "a_ja": "これは<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>本<rt>ほん</rt></ruby>ですか。",
+          "a_romaji": "Kore wa Tanaka-san no hon desu ka.",
+          "a_es": "¿Este es el libro del Sr. Tanaka?",
+          "b_ja": "いいえ、[?] は<ruby>山田<rt>やまだ</rt></ruby>さんの<ruby>本<rt>ほん</rt></ruby>です。",
+          "b_romaji": "Iie, [?] wa Yamada-san no hon desu.",
+          "b_es": "No, ese es el libro del Sr. Yamada.",
+          "options": [
+            { "ja": "それ", "romaji": "sore", "correct": true },
+            { "ja": "これ", "romaji": "kore", "correct": false },
+            { "ja": "その", "romaji": "sono", "correct": false },
+            { "ja": "そこ", "romaji": "soko", "correct": false }
+          ],
+          "explanation": "A lo tiene en la mano (これ), así que B se refiere a él con それ (y sin sustantivo detrás)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Aquella persona es el profesor de japonés.",
+          "segments": [
+            { "ja": "あれ", "romaji": "are" },
+            { "ja": "<ruby>人<rt>ひと</rt></ruby>", "romaji": "hito" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "nihongo no sensei" },
+            { "ja": "です。", "romaji": "desu." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "あの", "romaji": "ano", "correct": true },
+            { "ja": "あそこ", "romaji": "asoko", "correct": false },
+            { "ja": "その", "romaji": "sono", "correct": false },
+            { "ja": "これ", "romaji": "kore", "correct": false }
+          ],
+          "explanation": "Delante del sustantivo 人 debe ir あの (あの人), nunca あれ."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "¿Dónde está el baño?",
+          "segments": [
+            { "ja": "トイレ", "romaji": "toire" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "どの", "romaji": "dono" },
+            { "ja": "ですか。", "romaji": "desu ka." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "どこ", "romaji": "doko", "correct": true },
+            { "ja": "どれ", "romaji": "dore", "correct": false },
+            { "ja": "あそこ", "romaji": "asoko", "correct": false },
+            { "ja": "ここ", "romaji": "koko", "correct": false }
+          ],
+          "explanation": "Para preguntar la ubicación de un sitio siempre se usa どこ."
+        },
+        {
+          "type": "transform",
+          "base_ja": "あれは<ruby>私<rt>わたし</rt></ruby>の<ruby>傘<rt>かさ</rt></ruby>です。",
+          "base_romaji": "Are wa watashi no kasa desu.",
+          "base_es": "Aquello es mi paraguas.",
+          "instruction": "Reescríbela con あの + 傘 («Aquel paraguas es mío»)",
+          "options": [
+            { "ja": "あの<ruby>傘<rt>かさ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>のです。", "romaji": "Ano kasa wa watashi no desu.", "correct": true },
+            { "ja": "あれ<ruby>傘<rt>かさ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>のです。", "romaji": "Are kasa wa watashi no desu.", "correct": false },
+            { "ja": "あそこ<ruby>傘<rt>かさ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>のです。", "romaji": "Asoko kasa wa watashi no desu.", "correct": false },
+            { "ja": "あのは<ruby>私<rt>わたし</rt></ruby>の<ruby>傘<rt>かさ</rt></ruby>です。", "romaji": "Ano wa watashi no kasa desu.", "correct": false }
+          ],
+          "explanation": "Al pegar el sustantivo 傘 delante de は, あれ cambia obligatoriamente a あの."
+        },
+        {
+          "type": "scramble",
+          "es": "El baño está allí (lejos de ambos).",
+          "expected": [
+            { "key": "toire", "ja": "トイレ", "romaji": "toire" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "asoko", "ja": "あそこ", "romaji": "asoko" },
+            { "key": "desu", "ja": "です。", "romaji": "desu." }
+          ],
+          "distractors": [
+            { "key": "are", "ja": "あれ", "romaji": "are" },
+            { "key": "ano", "ja": "あの", "romaji": "ano" }
+          ],
+          "explanation": "Para ubicar un lugar lejos de ambos usamos あそこ."
+        },
+        {
+          "type": "reading",
+          "ja_text": "ここは<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>です。あそこは<ruby>図書館<rt>としょかん</rt></ruby>です。<ruby>日本語<rt>にほんご</rt></ruby>のクラスはそこです。あの<ruby>人<rt>ひと</rt></ruby>は<ruby>田中<rt>たなか</rt></ruby><ruby>先生<rt>せんせい</rt></ruby>です。この<ruby>本<rt>ほん</rt></ruby>は<ruby>先生<rt>せんせい</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>です。そのペンも<ruby>先生<rt>せんせい</rt></ruby>のです。",
+          "romaji_support": "Koko wa Toukyou daigaku desu. Asoko wa toshokan desu. Nihongo no kurasu wa soko desu. Ano hito wa Tanaka-sensei desu. Kono hon wa sensei no hon desu. Sono pen mo sensei no desu.",
+          "es_support": "Aquí es la Universidad de Tokio. Allí es la biblioteca. La clase de japonés es ahí. Aquella persona es el profesor Tanaka. Este libro es el libro del profesor. Ese bolígrafo también es del profesor.",
+          "questions": [
+            {
+              "question": "¿Dónde está la biblioteca según el hablante?",
+              "options": [
+                "Aquí (donde está el hablante)",
+                "Ahí (cerca del oyente)",
+                "Allí (lejos de ambos)"
+              ],
+              "expected": "Allí (lejos de ambos)"
+            },
+            {
+              "question": "¿Qué se encuentra cerca del oyente (そこ / その)?",
+              "options": [
+                "La clase de japonés y un bolígrafo",
+                "La biblioteca y un libro",
+                "El profesor Tanaka y la universidad"
+              ],
+              "expected": "La clase de japonés y un bolígrafo"
+            },
+            {
+              "question": "¿De quién es el bolígrafo?",
+              "options": [
+                "Del hablante",
+                "Del profesor Tanaka",
+                "No se menciona"
+              ],
+              "expected": "Del profesor Tanaka"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

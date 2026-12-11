@@ -1,0 +1,717 @@
+{
+  "block_id": "n5_b7",
+  "block_title": "Bloque 7: El Pasado y la Cópula Informal",
+  "themes": [
+    {
+      "theme_id": "n5_b7_t1",
+      "theme_title": "1. Pasado formal de です (でした / じゃなかったです / ではありませんでした)",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> <span class='color-objeto'>[Sustantivo]</span> <span class='color-verbo'>でした / じゃなかったです / ではありませんでした</span>",
+        "explanation": "<p>Para hablar en pasado con sustantivos («era / fue» y «no era / no fue») en registro educado, transformamos la cópula del Bloque 1 así:</p><p>• <b>Afirmativa pasada:</b> です → <b>でした (deshita)</b>.<br>  Ej. <ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby><b>でした</b>。(Ayer fue día de lluvia / Ayer llovió.)</p><p>• <b>Negativa pasada (conversación educada):</b> じゃないです → <b>じゃなかったです (janakatta desu)</b>.<br>  Ej. <ruby>昨日<rt>きのう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>み<b>じゃなかったです</b>。(Ayer no fue día libre.)</p><p>• <b>Negativa pasada (formal / escrito):</b> ではありません → <b>ではありませんでした (dewa arimasen deshita)</b>.<br>  Ej. <ruby>田中<rt>たなか</rt></ruby>さんは<ruby>学生<rt>がくせい</rt></ruby><b>ではありませんでした</b>。(El Sr. Tanaka no era estudiante.)</p>",
+        "common_trap": "1) Nunca digas <s>じゃないでした</s> ni añadas です detrás de でした (<s>でしたです</s> ❌).<br>2) Recuerda que las palabras temporales relativas de pasado como <b><ruby>昨日<rt>きのう</rt></ruby></b> (ayer), <b><ruby>先週<rt>せんしゅう</rt></ruby></b> (la semana pasada) o <b><ruby>去年<rt>きょねん</rt></ruby></b> (el año pasado) <b>NO llevan に</b>.",
+        "examples": [
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>日曜日<rt>にちようび</rt></ruby>でした。",
+            "romaji": "Kinou wa nichiyoubi deshita.",
+            "es": "Ayer fue domingo."
+          },
+          {
+            "ja": "<ruby>去年<rt>きょねん</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>じゃなかったです。",
+            "romaji": "Kyonen, watashi wa gakusei janakatta desu.",
+            "es": "El año pasado yo no era estudiante. (Conversación educada)"
+          },
+          {
+            "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ではありませんでした。",
+            "romaji": "Yamada-san wa sensei dewa arimasen deshita.",
+            "es": "El Sr. Yamada no era profesor. (Formal)"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みです。",
+          "base_romaji": "Kyou wa yasumi desu.",
+          "base_es": "Hoy es día libre.",
+          "instruction": "Pásala a pasado («Ayer fue día libre», usando 昨日)",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みでした。", "romaji": "Kinou wa yasumi deshita.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みですでした。", "romaji": "Kinou wa yasumi desu deshita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みました。", "romaji": "Kinou wa yasumimashita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>に<ruby>休<rt>やす</rt></ruby>みでした。", "romaji": "Kinou ni yasumi deshita.", "correct": false }
+          ],
+          "explanation": "Con sustantivos (休み, día libre), です cambia directamente a でした."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>じゃないです。",
+          "base_romaji": "Watashi wa kaishain janai desu.",
+          "base_es": "No soy empleado de empresa.",
+          "instruction": "Pásala a pasado negativo conversacional educado («No era empleado de empresa»)",
+          "options": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>じゃなかったです。", "romaji": "Watashi wa kaishain janakatta desu.", "correct": true },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>じゃないでした。", "romaji": "Watashi wa kaishain janai deshita.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>じゃなかったでした。", "romaji": "Watashi wa kaishain janakatta deshita.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>会社員<rt>かいしゃいん</rt></ruby>ではありません。", "romaji": "Watashi wa kaishain dewa arimasen.", "correct": false }
+          ],
+          "explanation": "La forma pasada de じゃないです es じゃなかったです (el pasado va en なかった, y です se queda igual)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ではありません。",
+          "base_romaji": "Tanaka-san wa sensei dewa arimasen.",
+          "base_es": "El Sr. Tanaka no es profesor.",
+          "instruction": "Pásala a pasado negativo formal (ではありませんでした)",
+          "options": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ではありませんでした。", "romaji": "Tanaka-san wa sensei dewa arimasen deshita.", "correct": true },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ではありませんです。", "romaji": "Tanaka-san wa sensei dewa arimasen desu.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>でしたありません。", "romaji": "Tanaka-san wa sensei deshita arimasen.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>ありませんでした。", "romaji": "Tanaka-san wa sensei arimasen deshita.", "correct": false }
+          ],
+          "explanation": "En registro formal, basta añadir でした al final de ではありません → ではありませんでした."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando por el tiempo que hizo ayer",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>でしたか。",
+          "a_romaji": "Kinou wa ame deshita ka.",
+          "a_es": "¿Ayer fue día de lluvia?",
+          "b_ja": "いいえ、<ruby>雨<rt>あめ</rt></ruby>[?]。いい<ruby>天気<rt>てんき</rt></ruby>でした。",
+          "b_romaji": "Iie, ame [?]. Ii tenki deshita.",
+          "b_es": "No, no fue día de lluvia. Hizo buen tiempo.",
+          "options": [
+            { "ja": "じゃなかったです", "romaji": "janakatta desu", "correct": true },
+            { "ja": "じゃないです", "romaji": "janai desu", "correct": false },
+            { "ja": "でした", "romaji": "deshita", "correct": false },
+            { "ja": "じゃありません", "romaji": "ja arimasen", "correct": false }
+          ],
+          "explanation": "Como habla de ayer (昨日), la respuesta negativa debe ir en pasado: じゃなかったです."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablando del examen de la semana pasada (registro formal)",
+          "a_ja": "<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>金曜日<rt>きんようび</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>でしたか。",
+          "a_romaji": "Senshuu no kinyoubi wa shiken deshita ka.",
+          "a_es": "¿El viernes pasado hubo examen?",
+          "b_ja": "いいえ、<ruby>試験<rt>しけん</rt></ruby>[?]。",
+          "b_romaji": "Iie, shiken [?].",
+          "b_es": "No, no fue examen.",
+          "options": [
+            { "ja": "ではありませんでした", "romaji": "dewa arimasen deshita", "correct": true },
+            { "ja": "ではありません", "romaji": "dewa arimasen", "correct": false },
+            { "ja": "でした", "romaji": "deshita", "correct": false },
+            { "ja": "じゃないです", "romaji": "janai desu", "correct": false }
+          ],
+          "explanation": "A una pregunta en pasado (でしたか) respondemos en pasado negativo formal: ではありませんでした."
+        },
+        {
+          "type": "dialogue",
+          "context": "Confirmando un dato sobre el año pasado",
+          "a_ja": "<ruby>去年<rt>きょねん</rt></ruby>、マリアさんは<ruby>東京大学<rt>とうきょうだいがく</rt></ruby>の<ruby>学生<rt>がくせい</rt></ruby>[?]か。",
+          "a_romaji": "Kyonen, Maria-san wa Toukyou daigaku no gakusei [?] ka.",
+          "a_es": "¿El año pasado María era estudiante de la Universidad de Tokio?",
+          "b_ja": "はい、そうです。",
+          "b_romaji": "Hai, sou desu.",
+          "b_es": "Sí, así es.",
+          "options": [
+            { "ja": "でした", "romaji": "deshita", "correct": true },
+            { "ja": "です", "romaji": "desu", "correct": false },
+            { "ja": "ました", "romaji": "mashita", "correct": false },
+            { "ja": "だったです", "romaji": "datta desu", "correct": false }
+          ],
+          "explanation": "去年 (el año pasado) indica pasado → 学生でしたか."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Ayer no era fiesta (conversación educada).",
+          "segments": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>", "romaji": "kinou" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>休<rt>やす</rt></ruby>み", "romaji": "yasumi" },
+            { "ja": "じゃなかったでした。", "romaji": "janakatta deshita." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "じゃなかったです。", "romaji": "janakatta desu.", "correct": true },
+            { "ja": "じゃないでした。", "romaji": "janai deshita.", "correct": false },
+            { "ja": "ではありませんです。", "romaji": "dewa arimasen desu.", "correct": false },
+            { "ja": "でしたじゃない。", "romaji": "deshita janai.", "correct": false }
+          ],
+          "explanation": "じゃなかった ya está en pasado, así que solo lleva です detrás (nunca でした dos veces)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Yamada era profesor de inglés.",
+          "segments": [
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さん", "romaji": "Yamada-san" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>英語<rt>えいご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "eigo no sensei" },
+            { "ja": "でしたです。", "romaji": "deshita desu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "でした。", "romaji": "deshita.", "correct": true },
+            { "ja": "だったです。", "romaji": "datta desu.", "correct": false },
+            { "ja": "ました。", "romaji": "mashita.", "correct": false },
+            { "ja": "ですした。", "romaji": "desushita.", "correct": false }
+          ],
+          "explanation": "でした ya sustituye a です; nunca se combinan los dos."
+        },
+        {
+          "type": "scramble",
+          "es": "Ayer fue mi cumpleaños (誕生日 / たんじょうび).",
+          "expected": [
+            { "key": "kinou", "ja": "<ruby>昨日<rt>きのう</rt></ruby>", "romaji": "kinou" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>の", "romaji": "watashi no" },
+            { "key": "tanjoubi", "ja": "<ruby>誕生日<rt>たんじょうび</rt></ruby>", "romaji": "tanjoubi" },
+            { "key": "deshita", "ja": "でした。", "romaji": "deshita." }
+          ],
+          "distractors": [
+            { "key": "desu", "ja": "です。", "romaji": "desu." },
+            { "key": "ni", "ja": "に", "romaji": "ni" }
+          ],
+          "explanation": "昨日は (ayer) + 私の誕生日 (mi cumpleaños) + でした."
+        },
+        {
+          "type": "scramble",
+          "es": "El año pasado yo tampoco era empleado de empresa. (Formal)",
+          "expected": [
+            { "key": "kyonen", "ja": "<ruby>去年<rt>きょねん</rt></ruby>、", "romaji": "kyonen," },
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "kaishain", "ja": "<ruby>会社員<rt>かいしゃいん</rt></ruby>", "romaji": "kaishain" },
+            { "key": "dewa", "ja": "ではありませんでした。", "romaji": "dewa arimasen deshita." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "dewa_pres", "ja": "ではありません。", "romaji": "dewa arimasen." }
+          ],
+          "explanation": "去年 (sin に) + 私も (tampoco) + 会社員ではありませんでした."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b7_t2",
+      "theme_title": "2. Forma informal de です (だ・じゃない・だった・じゃなかった)",
+      "theory": {
+        "formula": "<span class='color-verbo'>だ</span> (es) | <span class='color-verbo'>じゃない</span> (no es) | <span class='color-verbo'>だった</span> (era) | <span class='color-verbo'>じゃなかった</span> (no era)",
+        "explanation": "<p>Con amigos cercanos, familia o en estructuras gramaticales internas (como «creo que...»), usamos la <b>forma informal (llana / corta)</b> de です:</p><p>• <b>Presente afirmativo:</b> です → <b>だ (da)</b><br>• <b>Presente negativo:</b> じゃないです → <b>じゃない (janai)</b><br>• <b>Pasado afirmativo:</b> でした → <b>だった (datta)</b><br>• <b>Pasado negativo:</b> じゃなかったです → <b>じゃなかった (janakatta)</b></p><p><b>Preguntas en registro informal:</b> En conversación informal, la partícula <b>か</b> desaparece y también se omite <b>だ</b>; basta con subir la entonación al final:<br>• Formal: <ruby>学生<rt>がくせい</rt></ruby>ですか。 → Informal: <b><ruby>学生<rt>がくせい</rt></ruby>？</b> (¿Eres estudiante?)<br>• En pasado sí se conserva だった: <ruby>昨日<rt>きのう</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby><b>だった？</b> (¿Ayer llovió?)</p>",
+        "common_trap": "1) <b>Nunca pongas です detrás de だ ni de だった</b> (<s>学生だです</s> ❌ / <s>学生だったです</s> ❌).<br>2) <b>Nunca preguntes con だか</b> (<s>学生だか？</s> ❌ → en informal es simplemente <b>学生？</b> ✅).<br>3) Con <b>ね / よ</b> sí puedes usar だ al final (雨だね / 私の本だよ).",
+        "examples": [
+          {
+            "ja": "これは<ruby>私<rt>わたし</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>だ。",
+            "romaji": "Kore wa watashi no hon da.",
+            "es": "Este es mi libro. (Presente afirmativo informal)"
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>先生<rt>せんせい</rt></ruby>じゃない。",
+            "romaji": "Tanaka-san wa sensei janai.",
+            "es": "Tanaka no es profesor. (Presente negativo informal)"
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みだった。",
+            "romaji": "Kinou wa yasumi datta.",
+            "es": "Ayer fue día libre. (Pasado afirmativo informal)"
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>じゃなかった。",
+            "romaji": "Kinou wa ame janakatta.",
+            "es": "Ayer no llovió / no fue día de lluvia. (Pasado negativo informal)"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>私<rt>わたし</rt></ruby>はスペイン<ruby>人<rt>じん</rt></ruby>です。",
+          "base_romaji": "Watashi wa supeinjin desu.",
+          "base_es": "Yo soy español.",
+          "instruction": "Pásala a registro informal (だ)",
+          "options": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はスペイン<ruby>人<rt>じん</rt></ruby>だ。", "romaji": "Watashi wa supeinjin da.", "correct": true },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はスペイン<ruby>人<rt>じん</rt></ruby>だです。", "romaji": "Watashi wa supeinjin da desu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はスペイン<ruby>人<rt>じん</rt></ruby>だった。", "romaji": "Watashi wa supeinjin datta.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はスペイン<ruby>人<rt>じん</rt></ruby>じゃない。", "romaji": "Watashi wa supeinjin janai.", "correct": false }
+          ],
+          "explanation": "La forma informal de presente afirmativo de です es だ."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>でした。",
+          "base_romaji": "Kinou wa doyoubi deshita.",
+          "base_es": "Ayer fue sábado.",
+          "instruction": "Pásala a registro informal (だった)",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>だった。", "romaji": "Kinou wa doyoubi datta.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>だ。", "romaji": "Kinou wa doyoubi da.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>だったです。", "romaji": "Kinou wa doyoubi datta desu.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>じゃなかった。", "romaji": "Kinou wa doyoubi janakatta.", "correct": false }
+          ],
+          "explanation": "El equivalente informal de でした es だった (sin です al final)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "これは<ruby>私<rt>わたし</rt></ruby>のかばんではありません。",
+          "base_romaji": "Kore wa watashi no kaban dewa arimasen.",
+          "base_es": "Este no es mi bolso.",
+          "instruction": "Pásala a registro informal (presente negativo)",
+          "options": [
+            { "ja": "これは<ruby>私<rt>わたし</rt></ruby>のかばんじゃない。", "romaji": "Kore wa watashi no kaban janai.", "correct": true },
+            { "ja": "これは<ruby>私<rt>わたし</rt></ruby>のかばんじゃなかった。", "romaji": "Kore wa watashi no kaban janakatta.", "correct": false },
+            { "ja": "これは<ruby>私<rt>わたし</rt></ruby>のかばんじゃないだ。", "romaji": "Kore wa watashi no kaban janai da.", "correct": false },
+            { "ja": "これは<ruby>私<rt>わたし</rt></ruby>のかばんない。", "romaji": "Kore wa watashi no kaban nai.", "correct": false }
+          ],
+          "explanation": "En presente negativo informal simplemente quitamos です a じゃないです → じゃない."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>ではありませんでした。",
+          "base_romaji": "Kinou wa shiken dewa arimasen deshita.",
+          "base_es": "Ayer no fue examen.",
+          "instruction": "Pásala a registro informal (pasado negativo)",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>じゃなかった。", "romaji": "Kinou wa shiken janakatta.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>じゃない。", "romaji": "Kinou wa shiken janai.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>だった。", "romaji": "Kinou wa shiken datta.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>試験<rt>しけん</rt></ruby>じゃなかっただ。", "romaji": "Kinou wa shiken janakatta da.", "correct": false }
+          ],
+          "explanation": "La forma pasada negativa informal es じゃなかった (sin です ni だ detrás)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Charla informal entre amigos cercanos",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>休<rt>やす</rt></ruby>みだった？",
+          "a_romaji": "Kinou, yasumi datta?",
+          "a_es": "¿Ayer tuviste día libre?",
+          "b_ja": "ううん、<ruby>休<rt>やす</rt></ruby>み[?]。<ruby>仕事<rt>しごと</rt></ruby>だったよ。",
+          "b_romaji": "Uun, yasumi [?]. Shigoto datta yo.",
+          "b_es": "No, no era día libre. Tuve trabajo.",
+          "options": [
+            { "ja": "じゃなかった", "romaji": "janakatta", "correct": true },
+            { "ja": "じゃない", "romaji": "janai", "correct": false },
+            { "ja": "だった", "romaji": "datta", "correct": false },
+            { "ja": "だ", "romaji": "da", "correct": false }
+          ],
+          "explanation": "Al responder «no» en pasado informal usamos じゃなかった."
+        },
+        {
+          "type": "dialogue",
+          "context": "A le avisa en tono informal a su amigo de que ese bolígrafo es suyo",
+          "a_ja": "あれ、これ<ruby>誰<rt>だれ</rt></ruby>のペン？",
+          "a_romaji": "Are, kore dare no pen?",
+          "a_es": "Anda, ¿de quién es este bolígrafo?",
+          "b_ja": "それ、<ruby>私<rt>わたし</rt></ruby>の[?]よ。",
+          "b_romaji": "Sore, watashi no [?] yo.",
+          "b_es": "¡Ese es mío!",
+          "options": [
+            { "ja": "だ", "romaji": "da", "correct": true },
+            { "ja": "だった", "romaji": "datta", "correct": false },
+            { "ja": "じゃない", "romaji": "janai", "correct": false },
+            { "ja": "じゃなかった", "romaji": "janakatta", "correct": false }
+          ],
+          "explanation": "En presente afirmativo informal delante de よ se usa だよ (私のペンだよ / 私のだよ)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "¿Mañana es fiesta? (Pregunta informal a un amigo)",
+          "segments": [
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、", "romaji": "ashita," },
+            { "ja": "<ruby>休<rt>やす</rt></ruby>み", "romaji": "yasumi" },
+            { "ja": "だか？", "romaji": "da ka?" }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "？ (sin だ ni か)", "romaji": "yasumi?", "correct": true },
+            { "ja": "だ？", "romaji": "da?", "correct": false },
+            { "ja": "だったか？", "romaji": "datta ka?", "correct": false },
+            { "ja": "だですか？", "romaji": "da desu ka?", "correct": false }
+          ],
+          "explanation": "En preguntas informales con sustantivos en presente se quitan tanto だ como か: solo sube la entonación (明日、休み？)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Ayer fue el cumpleaños de María. (Registro informal)",
+          "segments": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は", "romaji": "kinou wa" },
+            { "ja": "マリアさんの", "romaji": "Maria-san no" },
+            { "ja": "<ruby>誕生日<rt>たんじょうび</rt></ruby>", "romaji": "tanjoubi" },
+            { "ja": "だったです。", "romaji": "datta desu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "だった。", "romaji": "datta.", "correct": true },
+            { "ja": "だです。", "romaji": "da desu.", "correct": false },
+            { "ja": "だした。", "romaji": "dashita.", "correct": false },
+            { "ja": "じゃなかったです。", "romaji": "janakatta desu.", "correct": false }
+          ],
+          "explanation": "だった es informal y jamás lleva です detrás (o dices だった en informal, o でした en formal)."
+        },
+        {
+          "type": "scramble",
+          "es": "Aquel coche no es el coche del profesor. (Informal)",
+          "expected": [
+            { "key": "ano", "ja": "あの<ruby>車<rt>くるま</rt></ruby>", "romaji": "ano kuruma" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "sensei", "ja": "<ruby>先生<rt>せんせい</rt></ruby>の<ruby>車<rt>くるま</rt></ruby>", "romaji": "sensei no kuruma" },
+            { "key": "janai", "ja": "じゃない。", "romaji": "janai." }
+          ],
+          "distractors": [
+            { "key": "da", "ja": "だ。", "romaji": "da." },
+            { "key": "desu", "ja": "です。", "romaji": "desu." }
+          ],
+          "explanation": "Presente negativo informal: じゃない sin añadir だ ni です."
+        },
+        {
+          "type": "scramble",
+          "es": "El año pasado yo era estudiante de japonés. (Informal)",
+          "expected": [
+            { "key": "kyonen", "ja": "<ruby>去年<rt>きょねん</rt></ruby>、", "romaji": "kyonen," },
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>は", "romaji": "watashi wa" },
+            { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>の", "romaji": "nihongo no" },
+            { "key": "gakusei", "ja": "<ruby>学生<rt>がくせい</rt></ruby>", "romaji": "gakusei" },
+            { "key": "datta", "ja": "だった。", "romaji": "datta." }
+          ],
+          "distractors": [
+            { "key": "deshita", "ja": "でした。", "romaji": "deshita." },
+            { "key": "da", "ja": "だ。", "romaji": "da." }
+          ],
+          "explanation": "Pasado afirmativo informal de la cópula: だった."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b7_t3",
+      "theme_title": "3. Pasado formal de los verbos (〜ました / 〜ませんでした)",
+      "theory": {
+        "formula": "<span class='color-verbo'>〜ます → 〜ました</span> (afirm. pasado) &nbsp;|&nbsp; <span class='color-verbo'>〜ません → 〜ませんでした</span> (neg. pasado)",
+        "explanation": "<p>Una vez que conoces la forma <b>〜ます</b> del Bloque 3, conjugar <b>cualquier verbo</b> de los 3 grupos en pasado formal es completamente regular:</p><p>• <b>Pasado afirmativo:</b> Cambia <b>ます</b> por <b>ました (mashita)</b>.<br>  - G1: <ruby>飲<rt>の</rt></ruby>みます → <b><ruby>飲<rt>の</rt></ruby>みました</b> (bebí)<br>  - G2: <ruby>食<rt>た</rt></ruby>べます → <b><ruby>食<rt>た</rt></ruby>べました</b> (comí)<br>  - G3: します → <b>しました</b> (hice) | <ruby>来<rt>き</rt></ruby>ます → <b><ruby>来<rt>き</rt></ruby>ました</b> (vine)</p><p>• <b>Pasado negativo:</b> Añade <b>でした</b> detrás de <b>ません</b> → <b>ませんでした (masen deshita)</b>.<br>  - <ruby>飲<rt>の</rt></ruby>みません → <b><ruby>飲<rt>の</rt></ruby>みませんでした</b> (no bebí)<br>  - <ruby>行<rt>い</rt></ruby>きません → <b><ruby>行<rt>い</rt></ruby>きませんでした</b> (no fui)</p><p>También se combina igual con los adverbios del Bloque 6: <b>あまり<ruby>食<rt>た</rt></ruby>べませんでした</b> (casi no comí), <b>ぜんぜん<ruby>寝<rt>ね</rt></ruby>ませんでした</b> (no dormí nada).</p>",
+        "common_trap": "1) Nunca pongas <b>でした</b> detrás de un verbo afirmativo en 〜ます (<s>食べますでした</s> ❌ → <b>食べました</b> ✅).<br>2) No olvides el <b>でした</b> al negar en pasado: <s>昨日、行きません</s> ❌ → <b>昨日、行きませんでした</b> ✅.<br>3) Recuerda las excepciones del Grupo 1: <ruby>帰<rt>かえ</rt></ruby>る → <b><ruby>帰<rt>かえ</rt></ruby>りました</b> (no <s>帰ました</s>).",
+        "examples": [
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ました。",
+            "romaji": "Kinou, tomodachi to eiga o mimashita.",
+            "es": "Ayer vi una película con un amigo."
+          },
+          {
+            "ja": "<ruby>今朝<rt>けさ</rt></ruby>、コーヒーを<ruby>飲<rt>の</rt></ruby>みませんでした。",
+            "romaji": "Kesa, koohii o nomimasen deshita.",
+            "es": "Esta mañana no bebí café."
+          },
+          {
+            "ja": "<ruby>先週<rt>せんしゅう</rt></ruby>、<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。",
+            "romaji": "Senshuu, Kyouto e ikimashita.",
+            "es": "La semana pasada fui a Kioto."
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>はあまり<ruby>勉強<rt>べんきょう</rt></ruby>しませんでした。",
+            "romaji": "Kinou wa amari benkyou shimasen deshita.",
+            "es": "Ayer casi no estudié."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "パンを<ruby>食<rt>た</rt></ruby>べます。",
+          "base_romaji": "Pan o tabemasu.",
+          "base_es": "Como pan.",
+          "instruction": "Pásala a pasado afirmativo («Comí pan»)",
+          "options": [
+            { "ja": "パンを<ruby>食<rt>た</rt></ruby>べました。", "romaji": "Pan o tabemashita.", "correct": true },
+            { "ja": "パンを<ruby>食<rt>た</rt></ruby>べますでした。", "romaji": "Pan o tabemasu deshita.", "correct": false },
+            { "ja": "パンを<ruby>食<rt>た</rt></ruby>べりました。", "romaji": "Pan o taberimashita.", "correct": false },
+            { "ja": "パンを<ruby>食<rt>た</rt></ruby>べでした。", "romaji": "Pan o tabe deshita.", "correct": false }
+          ],
+          "explanation": "Sustituimos ます directamente por ました → 食べました."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みません。",
+          "base_romaji": "Shinbun o yomimasen.",
+          "base_es": "No leo el periódico.",
+          "instruction": "Pásala a pasado negativo («No leí el periódico»)",
+          "options": [
+            { "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みませんでした。", "romaji": "Shinbun o yomimasen deshita.", "correct": true },
+            { "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みません。", "romaji": "Shinbun o yomimasen.", "correct": false },
+            { "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みましたません。", "romaji": "Shinbun o yomimashita masen.", "correct": false },
+            { "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みじゃなかったです。", "romaji": "Shinbun o yomi janakatta desu.", "correct": false }
+          ],
+          "explanation": "Para el pasado negativo de cualquier verbo, añadimos でした a 〜ません → 読みませんでした."
+        },
+        {
+          "type": "transform",
+          "base_ja": "6<ruby>時<rt>じ</rt></ruby>にうちへ<ruby>帰<rt>かえ</rt></ruby>ります。",
+          "base_romaji": "Rokuji ni uchi e kaerimasu.",
+          "base_es": "Vuelvo a casa a las 6.",
+          "instruction": "Pásala a pasado afirmativo («Volví a casa a las 6»)",
+          "options": [
+            { "ja": "6<ruby>時<rt>じ</rt></ruby>にうちへ<ruby>帰<rt>かえ</rt></ruby>りました。", "romaji": "Rokuji ni uchi e kaerimashita.", "correct": true },
+            { "ja": "6<ruby>時<rt>じ</rt></ruby>にうちへ<ruby>帰<rt>かえ</rt></ruby>ました。", "romaji": "Rokuji ni uchi e kaemashita.", "correct": false },
+            { "ja": "6<ruby>時<rt>じ</rt></ruby>にうちへ<ruby>帰<rt>かえ</rt></ruby>るました。", "romaji": "Rokuji ni uchi e kaerumashita.", "correct": false },
+            { "ja": "6<ruby>時<rt>じ</rt></ruby>にうちへ<ruby>帰<rt>かえ</rt></ruby>りますでした。", "romaji": "Rokuji ni uchi e kaerimasu deshita.", "correct": false }
+          ],
+          "explanation": "帰る (Grupo 1) mantiene su raíz 帰り y cambia ます por ました: 帰りました."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando qué hiciste ayer por la tarde",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きましたか。",
+          "a_romaji": "Kinou, toshokan e ikimashita ka.",
+          "a_es": "¿Ayer fuiste a la biblioteca?",
+          "b_ja": "いいえ、[?]。うちで<ruby>勉強<rt>べんきょう</rt></ruby>しました。",
+          "b_romaji": "Iie, [?]. Uchi de benkyou shimashita.",
+          "b_es": "No, no fui. Estudié en casa.",
+          "options": [
+            { "ja": "<ruby>行<rt>い</rt></ruby>きませんでした", "romaji": "ikimasen deshita", "correct": true },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きません", "romaji": "ikimasen", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きました", "romaji": "ikimashita", "correct": false },
+            { "ja": "ではありませんでした", "romaji": "dewa arimasen deshita", "correct": false }
+          ],
+          "explanation": "Respondemos en pasado negativo repitiendo el verbo: 行きませんでした."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablando del desayuno de esta mañana (今朝)",
+          "a_ja": "<ruby>今朝<rt>けさ</rt></ruby>、<ruby>何<rt>なに</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みましたか。",
+          "a_romaji": "Kesa, nani o nomimashita ka.",
+          "a_es": "¿Qué bebiste esta mañana?",
+          "b_ja": "お<ruby>茶<rt>ちゃ</rt></ruby>を[?]。",
+          "b_romaji": "Ocha o [?].",
+          "b_es": "Bebí té verde.",
+          "options": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みました", "romaji": "nomimashita", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みます", "romaji": "nomimasu", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>むました", "romaji": "nomumashita", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みましたです", "romaji": "nomimashita desu", "correct": false }
+          ],
+          "explanation": "今朝 (esta mañana, ya pasada) pide el verbo en pasado: 飲みました."
+        },
+        {
+          "type": "dialogue",
+          "context": "Integración con el Bloque 6: ぜんぜん en pasado",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、よく<ruby>寝<rt>ね</rt></ruby>ましたか。",
+          "a_romaji": "Kinou no yoru, yoku nemashita ka.",
+          "a_es": "¿Dormiste bien anoche?",
+          "b_ja": "いいえ、ぜんぜん[?]。",
+          "b_romaji": "Iie, zenzen [?].",
+          "b_es": "No, no dormí nada en absoluto.",
+          "options": [
+            { "ja": "<ruby>寝<rt>ね</rt></ruby>ませんでした", "romaji": "nemasen deshita", "correct": true },
+            { "ja": "<ruby>寝<rt>ね</rt></ruby>ました", "romaji": "nemashita", "correct": false },
+            { "ja": "<ruby>寝<rt>ね</rt></ruby>ません", "romaji": "nemasen", "correct": false },
+            { "ja": "<ruby>寝<rt>ね</rt></ruby>りませんでした", "romaji": "nerimasen deshita", "correct": false }
+          ],
+          "explanation": "寝る es Grupo 2 (寝ます) y con 昨日 + ぜんぜん debe ir en pasado negativo: 寝ませんでした."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Ayer compré un libro nuevo en los grandes almacenes.",
+          "segments": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、", "romaji": "kinou," },
+            { "ja": "デパートで", "romaji": "depaato de" },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>を", "romaji": "hon o" },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いますでした。", "romaji": "kaimasu deshita." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "<ruby>買<rt>か</rt></ruby>いました。", "romaji": "kaimashita.", "correct": true },
+            { "ja": "<ruby>買<rt>か</rt></ruby>うました。", "romaji": "kaumashita.", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いでした。", "romaji": "kai deshita.", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いましたです。", "romaji": "kaimashita desu.", "correct": false }
+          ],
+          "explanation": "Los verbos afirmativos en pasado siempre cambian ます por ました, nunca llevan でした detrás."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Tanaka no vino ayer.",
+          "segments": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは", "romaji": "Tanaka-san wa" },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、", "romaji": "kinou," },
+            { "ja": "<ruby>来<rt>き</rt></ruby>ません。", "romaji": "kimasen." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>来<rt>き</rt></ruby>ませんでした。", "romaji": "kimasen deshita.", "correct": true },
+            { "ja": "<ruby>来<rt>く</rt></ruby>ませんでした。", "romaji": "kumasen deshita.", "correct": false },
+            { "ja": "<ruby>来<rt>こ</rt></ruby>ませんでした。", "romaji": "komasen deshita.", "correct": false },
+            { "ja": "<ruby>来<rt>き</rt></ruby>じゃなかったです。", "romaji": "ki janakatta desu.", "correct": false }
+          ],
+          "explanation": "Al referirse a 昨日 (ayer), 来ません queda en presente/futuro; en pasado negativo es 来ませんでした."
+        },
+        {
+          "type": "scramble",
+          "es": "La semana pasada fui a Tokio en tren con María.",
+          "expected": [
+            { "key": "senshuu", "ja": "<ruby>先週<rt>せんしゅう</rt></ruby>、", "romaji": "senshuu," },
+            { "key": "maria", "ja": "マリアさんと", "romaji": "Maria-san to" },
+            { "key": "densha", "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>で", "romaji": "densha de" },
+            { "key": "toukyou", "ja": "<ruby>東京<rt>とうきょう</rt></ruby>へ", "romaji": "Toukyou e" },
+            { "key": "ikimashita", "ja": "<ruby>行<rt>い</rt></ruby>きました。", "romaji": "ikimashita." }
+          ],
+          "distractors": [
+            { "key": "ni", "ja": "に", "romaji": "ni" },
+            { "key": "ikimasu", "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "explanation": "先週 (sin に) + マリアさんと (compañía) + 電車で (transporte) + 東京へ (destino) + 行きました (pasado)."
+        },
+        {
+          "type": "scramble",
+          "es": "Ayer casi no vi la televisión.",
+          "expected": [
+            { "key": "kinou", "ja": "<ruby>昨日<rt>きのう</rt></ruby>は", "romaji": "kinou wa" },
+            { "key": "terebi", "ja": "テレビを", "romaji": "terebi o" },
+            { "key": "amari", "ja": "あまり", "romaji": "amari" },
+            { "key": "mimasendeshita", "ja": "<ruby>見<rt>み</rt></ruby>ませんでした。", "romaji": "mimasen deshita." }
+          ],
+          "distractors": [
+            { "key": "mimashita", "ja": "<ruby>見<rt>み</rt></ruby>ました。", "romaji": "mimashita." },
+            { "key": "mimasen", "ja": "<ruby>見<rt>み</rt></ruby>ません。", "romaji": "mimasen." }
+          ],
+          "explanation": "あまり + 見ませんでした combina el adverbio de frecuencia negativa con el pasado formal."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b7_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 7",
+      "items": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>ではありませんでした。",
+          "base_romaji": "Kinou wa ame dewa arimasen deshita.",
+          "base_es": "Ayer no llovió / no fue día de lluvia.",
+          "instruction": "Pásala a registro informal (entre amigos)",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>じゃなかった。", "romaji": "Kinou wa ame janakatta.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>じゃない。", "romaji": "Kinou wa ame janai.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>だった。", "romaji": "Kinou wa ame datta.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>じゃなかったです。", "romaji": "Kinou wa ame janakatta desu.", "correct": false }
+          ],
+          "explanation": "El pasado negativo informal de la cópula es じゃなかった (sin です)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Conversación formal sobre el fin de semana pasado",
+          "a_ja": "<ruby>日曜日<rt>にちようび</rt></ruby>にテニスをしましたか。",
+          "a_romaji": "Nichiyoubi ni tenisu o shimashita ka.",
+          "a_es": "¿El domingo jugaste al tenis?",
+          "b_ja": "いいえ、<ruby>雨<rt>あめ</rt></ruby>でしたから、[?]。",
+          "b_romaji": "Iie, ame deshita kara, [?].",
+          "b_es": "No, como llovió, no jugué.",
+          "options": [
+            { "ja": "しませんでした", "romaji": "shimasen deshita", "correct": true },
+            { "ja": "しません", "romaji": "shimasen", "correct": false },
+            { "ja": "しました", "romaji": "shimashita", "correct": false },
+            { "ja": "じゃなかったです", "romaji": "janakatta desu", "correct": false }
+          ],
+          "explanation": "Respondemos en pasado negativo del verbo する: しませんでした."
+        },
+        {
+          "type": "dialogue",
+          "context": "Conversación informal entre amigos cercanos",
+          "a_ja": "<ruby>先週<rt>せんしゅう</rt></ruby>の<ruby>試験<rt>しけん</rt></ruby>、<ruby>月曜日<rt>げつようび</rt></ruby>だった？",
+          "a_romaji": "Senshuu no shiken, getsuyoubi datta?",
+          "a_es": "El examen de la semana pasada, ¿fue el lunes?",
+          "b_ja": "ううん、<ruby>火曜日<rt>かようび</rt></ruby>[?]よ。",
+          "b_romaji": "Uun, kayoubi [?] yo.",
+          "b_es": "No, fue el martes.",
+          "options": [
+            { "ja": "だった", "romaji": "datta", "correct": true },
+            { "ja": "だ", "romaji": "da", "correct": false },
+            { "ja": "でした", "romaji": "deshita", "correct": false },
+            { "ja": "じゃなかった", "romaji": "janakatta", "correct": false }
+          ],
+          "explanation": "En tono informal (con ううん), el pasado afirmativo de sustantivo es だった + よ."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El año pasado el Sr. Yamada no era profesor. (Conversación educada)",
+          "segments": [
+            { "ja": "<ruby>去年<rt>きょねん</rt></ruby>、", "romaji": "kyonen," },
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは", "romaji": "Yamada-san wa" },
+            { "ja": "<ruby>先生<rt>せんせい</rt></ruby>", "romaji": "sensei" },
+            { "ja": "じゃないでした。", "romaji": "janai deshita." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "じゃなかったです。", "romaji": "janakatta desu.", "correct": true },
+            { "ja": "じゃなかったでした。", "romaji": "janakatta deshita.", "correct": false },
+            { "ja": "ではありませんです。", "romaji": "dewa arimasen desu.", "correct": false },
+            { "ja": "だったじゃない。", "romaji": "datta janai.", "correct": false }
+          ],
+          "explanation": "En N5 estándar, el pasado negativo educado de じゃないです es じゃなかったです (o ではありませんでした)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Esta mañana me levanté a las 6.",
+          "segments": [
+            { "ja": "<ruby>今朝<rt>けさ</rt></ruby>、", "romaji": "kesa," },
+            { "ja": "6<ruby>時<rt>じ</rt></ruby>に", "romaji": "rokuji ni" },
+            { "ja": "<ruby>起<rt>お</rt></ruby>きますでした。", "romaji": "okimasu deshita." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>起<rt>お</rt></ruby>きました。", "romaji": "okimashita.", "correct": true },
+            { "ja": "<ruby>起<rt>お</rt></ruby>きりました。", "romaji": "okirimashita.", "correct": false },
+            { "ja": "<ruby>起<rt>お</rt></ruby>きでした。", "romaji": "oki deshita.", "correct": false },
+            { "ja": "<ruby>起<rt>お</rt></ruby>きますました。", "romaji": "okimasumashita.", "correct": false }
+          ],
+          "explanation": "起きる es Grupo 2 y su pasado afirmativo formal es 起きました."
+        },
+        {
+          "type": "scramble",
+          "es": "Ayer escribí una carta en japonés, pero no leí el periódico.",
+          "expected": [
+            { "key": "kinou", "ja": "<ruby>昨日<rt>きのう</rt></ruby>、", "romaji": "kinou," },
+            { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>で", "romaji": "nihongo de" },
+            { "key": "tegami", "ja": "<ruby>手紙<rt>てがみ</rt></ruby>を", "romaji": "tegami o" },
+            { "key": "kakimashita", "ja": "<ruby>書<rt>か</rt></ruby>きました。", "romaji": "kakimashita." },
+            { "key": "shinbun", "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>は", "romaji": "shinbun wa" },
+            { "key": "yomimasendeshita", "ja": "<ruby>読<rt>よ</rt></ruby>みませんでした。", "romaji": "yomimasen deshita." }
+          ],
+          "distractors": [
+            { "key": "yomimasen", "ja": "<ruby>読<rt>よ</rt></ruby>みません。", "romaji": "yomimasen." }
+          ],
+          "explanation": "Contraste directo en pasado: 書きました (escribí) frente a 読みませんでした (no leí)."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>でした。<ruby>仕事<rt>しごと</rt></ruby>じゃなかったです。<ruby>朝<rt>あさ</rt></ruby>、9<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きました。<ruby>友達<rt>ともだち</rt></ruby>と<ruby>電車<rt>でんしゃ</rt></ruby>でデパートへ<ruby>行<rt>い</rt></ruby>きました。そこで<ruby>新<rt>あたら</rt></ruby>しい<ruby>傘<rt>かさ</rt></ruby>やペンなどを<ruby>買<rt>か</rt></ruby>いました。<ruby>夜<rt>よる</rt></ruby>はレストランへ<ruby>行<rt>い</rt></ruby>きませんでした。うちで<ruby>魚<rt>さかな</rt></ruby>を<ruby>食<rt>た</rt></ruby>べました。",
+          "romaji_support": "Kinou wa doyoubi deshita. Shigoto janakatta desu. Asa, kuji ni okimashita. Tomodachi to densha de depaato e ikimashita. Soko de atarashii kasa ya pen nado o kaimashita. Yoru wa resutoran e ikimasen deshita. Uchi de sakana o tabemashita.",
+          "es_support": "Ayer fue sábado. No fue día de trabajo. Por la mañana me levanté a las 9. Fui en tren a los grandes almacenes con un amigo. Allí compré un paraguas nuevo, bolígrafos y otras cosas. Por la noche no fui al restaurante. Comí pescado en casa.",
+          "questions": [
+            {
+              "question": "¿Trabajó el narrador ayer?",
+              "options": [
+                "Sí, trabajó por la mañana",
+                "No, no era día de trabajo",
+                "Solo trabajó por la noche"
+              ],
+              "expected": "No, no era día de trabajo"
+            },
+            {
+              "question": "¿Cómo fue a los grandes almacenes?",
+              "options": [
+                "Solo en autobús",
+                "Con un amigo en tren",
+                "Con un amigo en coche"
+              ],
+              "expected": "Con un amigo en tren"
+            },
+            {
+              "question": "¿Dónde cenó por la noche?",
+              "options": [
+                "En un restaurante",
+                "En los grandes almacenes",
+                "En casa"
+              ],
+              "expected": "En casa"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

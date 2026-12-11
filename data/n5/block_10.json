@@ -1,0 +1,1167 @@
+{
+  "block_id": "n5_b10",
+  "block_title": "Bloque 10: Forma Informal, Existencia y Modificación",
+  "themes": [
+    {
+      "theme_id": "n5_b10_t1",
+      "theme_title": "1. Habla informal de verbos (Diccionario, ない, た, なかった)",
+      "theory": {
+        "formula": "<span class='color-verbo'>Presente: Diccionario / 〜ない</span> &nbsp;|&nbsp; <span class='color-verbo'>Pasado: 〜た / 〜なかった</span>",
+        "explanation": "<p>La <b>forma informal (llana)</b> de los verbos se usa con amigos cercanos y es además la base obligatoria para modificar sustantivos y construir gramática avanzada:</p><p>• <b>Presente afirmativo:</b> Es la <b>forma de diccionario</b> (<ruby>食<rt>た</rt></ruby>べる, <ruby>飲<rt>の</rt></ruby>む, する, <ruby>来<rt>く</rt></ruby>る).<br>• <b>Presente negativo (〜ない):</b><br>  - <b>G2:</b> quita る + ない (<ruby>食<rt>た</rt></ruby>べる → <b><ruby>食<rt>た</rt></ruby>べない</b>).<br>  - <b>G1:</b> cambia la última sílaba a la <b>fila a</b> + ない (<ruby>飲<rt>の</rt></ruby>む → <b><ruby>飲<rt>の</rt></ruby>まない</b>, <ruby>行<rt>い</rt></ruby>く → <b><ruby>行<rt>い</rt></ruby>かない</b>; si acaba en <b>う</b> cambia a <b>わ</b>: <ruby>買<rt>か</rt></ruby>う → <b><ruby>買<rt>か</rt></ruby>わない</b>).<br>  - <b>G3:</b> する → <b>しない</b> | <ruby>来<rt>く</rt></ruby>る → <b><ruby>来<rt>こ</rt></ruby>ない (konai)</b>.<br>• <b>Pasado afirmativo (〜た / 〜だ):</b> Sigue <b>exactamente la misma regla que la Forma TE</b> cambiando て→た y で→だ (<ruby>食<rt>た</rt></ruby>べて→<b><ruby>食<rt>た</rt></ruby>べた</b>, <ruby>飲<rt>の</rt></ruby>んで→<b><ruby>飲<rt>の</rt></ruby>んだ</b>, <ruby>行<rt>い</rt></ruby>って→<b><ruby>行<rt>い</rt></ruby>った</b>).<br>• <b>Pasado negativo (〜なかった):</b> Cambia la い de ない por かった (<ruby>食<rt>た</rt></ruby>べない → <b><ruby>食<rt>た</rt></ruby>べなかった</b>).</p>",
+        "common_trap": "1) En G1 terminados en <b>う</b> (買う, 会う, 使う), la fila <i>a</i> es <b>わ</b>, nunca あ (<s>買あない</s> ❌ → <b>買わない</b> ✅).<br>2) <b><ruby>来<rt>く</rt></ruby>る</b> cambia de lectura en negativa: <b><ruby>来<rt>こ</rt></ruby>ない (konai)</b>, y en pasado vuelve a <i>ki</i>: <b><ruby>来<rt>き</rt></ruby>た (kita)</b>.<br>3) El verbo <b>ある</b> (haber/tener) en negativa informal es simplemente <b>ない</b> (nunca <s>あらない</s>).",
+        "examples": [
+          {
+            "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>る？ — ううん、<ruby>見<rt>み</rt></ruby>ない。",
+            "romaji": "Ashita, eiga o miru? — Uun, minai.",
+            "es": "¿Mañana ves una película? — No, no la veo."
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>、コーヒーを<ruby>飲<rt>の</rt></ruby>んだ。",
+            "romaji": "Kinou, koohii o nonda.",
+            "es": "Ayer bebí café."
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>来<rt>こ</rt></ruby>なかったよ。",
+            "romaji": "Tanaka-san wa konakatta yo.",
+            "es": "Tanaka no vino, ¿eh?"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>買<rt>か</rt></ruby>います",
+          "base_romaji": "kaimasu (Grupo 1: 買う)",
+          "base_es": "Comprar",
+          "instruction": "Pásalo a presente negativo informal (〜ない)",
+          "options": [
+            { "ja": "<ruby>買<rt>か</rt></ruby>わない", "romaji": "kawanai", "correct": true },
+            { "ja": "<ruby>買<rt>か</rt></ruby>あない", "romaji": "kaanai", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いない", "romaji": "kainai", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>ない", "romaji": "kanai", "correct": false }
+          ],
+          "explanation": "Los verbos del Grupo 1 terminados en う cambian a わ delante de ない: 買う → 買わない."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>読<rt>よ</rt></ruby>みました",
+          "base_romaji": "yomimashita (Grupo 1: 読む)",
+          "base_es": "Leí",
+          "instruction": "Pásalo a pasado afirmativo informal (〜た / 〜だ)",
+          "options": [
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んだ", "romaji": "yonda", "correct": true },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んた", "romaji": "yonta", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>った", "romaji": "yotta", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>みた", "romaji": "yomita", "correct": false }
+          ],
+          "explanation": "Como la Forma TE es 読んで (con dakuten), el pasado informal es 読んだ."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>来<rt>き</rt></ruby>ませんでした",
+          "base_romaji": "kimasen deshita (Grupo 3: 来る)",
+          "base_es": "No vino",
+          "instruction": "Pásalo a pasado negativo informal (〜なかった)",
+          "options": [
+            { "ja": "<ruby>来<rt>こ</rt></ruby>なかった", "romaji": "konakatta", "correct": true },
+            { "ja": "<ruby>来<rt>き</rt></ruby>なかった", "romaji": "kinakatta", "correct": false },
+            { "ja": "<ruby>来<rt>く</rt></ruby>なかった", "romaji": "kunakatta", "correct": false },
+            { "ja": "<ruby>来<rt>こ</rt></ruby>ないだった", "romaji": "konai datta", "correct": false }
+          ],
+          "explanation": "来る en negativa informal es 来ない (konai) y en pasado negativo es 来なかった (konakatta)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Charla informal entre dos amigos sobre ayer",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>った？",
+          "a_romaji": "Kinou, toshokan e itta?",
+          "a_es": "¿Fuiste ayer a la biblioteca?",
+          "b_ja": "ううん、[?]。うちで<ruby>勉強<rt>べんきょう</rt></ruby>したよ。",
+          "b_romaji": "Uun, [?]. Uchi de benkyou shita yo.",
+          "b_es": "No, no fui. Estudié en casa.",
+          "options": [
+            { "ja": "<ruby>行<rt>い</rt></ruby>かなかった", "romaji": "ikanakatta", "correct": true },
+            { "ja": "<ruby>行<rt>い</rt></ruby>かない", "romaji": "ikanai", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>ったない", "romaji": "ittanai", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きなかった", "romaji": "ikinakatta", "correct": false }
+          ],
+          "explanation": "行く → 行かない → 行かなかった (pasado negativo informal)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Ayer fui a Kioto con María. (Informal)",
+          "segments": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、", "romaji": "kinou," },
+            { "ja": "マリアさんと", "romaji": "Maria-san to" },
+            { "ja": "<ruby>京都<rt>きょうと</rt></ruby>へ", "romaji": "Kyouto e" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>いた。", "romaji": "iita." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "<ruby>行<rt>い</rt></ruby>った。", "romaji": "itta.", "correct": true },
+            { "ja": "<ruby>行<rt>い</rt></ruby>んだ。", "romaji": "inda.", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きた。", "romaji": "ikita.", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>くた。", "romaji": "ikuta.", "correct": false }
+          ],
+          "explanation": "Igual que 行って en Forma TE, el pasado informal de 行く es la excepción 行った."
+        },
+        {
+          "type": "scramble",
+          "es": "Hoy no como pescado. (Informal)",
+          "expected": [
+            { "key": "kyou", "ja": "<ruby>今日<rt>きょう</rt></ruby>は", "romaji": "kyou wa" },
+            { "key": "sakana", "ja": "<ruby>魚<rt>さかな</rt></ruby>を", "romaji": "sakana o" },
+            { "key": "tabenai", "ja": "<ruby>食<rt>た</rt></ruby>べない。", "romaji": "tabenai." }
+          ],
+          "distractors": [
+            { "key": "taberanai", "ja": "<ruby>食<rt>た</rt></ruby>べらない。", "romaji": "taberanai." },
+            { "key": "desu", "ja": "です。", "romaji": "desu." }
+          ],
+          "explanation": "食べる (Grupo 2) quita る y añade ない: 食べない."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b10_t2",
+      "theme_title": "2. Existencia: 〜があります / ありません y 〜がいます / いません",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Lugar]</span> <span class='color-particula'>に</span> <span class='color-sujeto'>[Cosa / Ser vivo]</span> <span class='color-particula'>が</span> <span class='color-verbo'>あります / います</span>",
+        "explanation": "<p>En japonés existen dos verbos para decir <b>«haber / estar»</b>, según si el sujeto tiene vida o no:</p><p>• <b>あります / ありません (dicc. ある / ない):</b> Para <b>objetos inanimados, plantas, edificios y eventos</b> (libros, mesas, árboles, clases, tiempo, dinero).<br>• <b>います / いません (dicc. いる / いない):</b> Para <b>personas y animales</b> (seres que se mueven por voluntad propia).</p><p><b>Partículas obligatorias:</b><br>• El <b>lugar</b> donde existe algo siempre lleva <b>に</b> (nunca で).<br>• El <b>elemento que existe</b> lleva <b>が</b> (ej. <ruby>部屋<rt>へや</rt></ruby><b>に</b><ruby>猫<rt>ねこ</rt></ruby><b>が</b>います = En la habitación hay un gato).</p><p><b>Preguntas:</b> ¿Qué hay? → <ruby>何<rt>なに</rt></ruby>がありますか | ¿Quién está? → <ruby>誰<rt>だれ</rt></ruby>がいますか.</p>",
+        "common_trap": "1) Nunca uses <b>で</b> para el lugar con あります / います (<s>公園で犬がいます</s> ❌ → <b>公園に犬がいます</b> ✅).<br>2) No uses <b>あります</b> con personas o animales (<s>友達があります</s> ❌ → <b>友達がいます</b> ✅).<br>3) Las plantas y flores NO se mueven solas, así que usan <b>あります</b> (<ruby>花<rt>はな</rt></ruby>があります).",
+        "examples": [
+          {
+            "ja": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>があります。",
+            "romaji": "Tsukue no ue ni hon ga arimasu.",
+            "es": "Encima del escritorio hay un libro."
+          },
+          {
+            "ja": "<ruby>公園<rt>こうえん</rt></ruby>に<ruby>犬<rt>いぬ</rt></ruby>がいます。",
+            "romaji": "Kouen ni inu ga imasu.",
+            "es": "En el parque hay un perro."
+          },
+          {
+            "ja": "<ruby>部屋<rt>へや</rt></ruby>に<ruby>誰<rt>だれ</rt></ruby>もいません。",
+            "romaji": "Heya ni dare mo imasen.",
+            "es": "No hay nadie en la habitación."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Preguntas si hay un perro en el jardín",
+          "a_ja": "<ruby>庭<rt>にわ</rt></ruby>に<ruby>犬<rt>いぬ</rt></ruby>がいますか。",
+          "a_romaji": "Niwa ni inu ga imasu ka.",
+          "a_es": "¿Hay un perro en el jardín?",
+          "b_ja": "いいえ、<ruby>犬<rt>いぬ</rt></ruby>は [?]。<ruby>猫<rt>ねこ</rt></ruby>がいます。",
+          "b_romaji": "Iie, inu wa [?]. Neko ga imasu.",
+          "b_es": "No, no hay perro. Hay un gato.",
+          "options": [
+            { "ja": "いません", "romaji": "imasen", "correct": true },
+            { "ja": "ありません", "romaji": "arimasen", "correct": false },
+            { "ja": "じゃないです", "romaji": "janai desu", "correct": false },
+            { "ja": "います", "romaji": "imasu", "correct": false }
+          ],
+          "explanation": "犬 (perro) es un ser vivo, por lo que su negación de existencia es いません."
+        },
+        {
+          "type": "dialogue",
+          "context": "Buscas un paraguas en la entrada",
+          "a_ja": "あそこに<ruby>傘<rt>かさ</rt></ruby>がありますか。",
+          "a_romaji": "Asoko ni kasa ga arimasu ka.",
+          "a_es": "¿Hay un paraguas allí?",
+          "b_ja": "いいえ、[?]。",
+          "b_romaji": "Iie, [?].",
+          "b_es": "No, no hay.",
+          "options": [
+            { "ja": "ありません", "romaji": "arimasen", "correct": true },
+            { "ja": "いません", "romaji": "imasen", "correct": false },
+            { "ja": "ではありません", "romaji": "dewa arimasen", "correct": false },
+            { "ja": "あります", "romaji": "arimasu", "correct": false }
+          ],
+          "explanation": "傘 (paraguas) es un objeto inanimado → ありません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>学生<rt>がくせい</rt></ruby>がいます。",
+          "base_romaji": "Kyoushitsu ni gakusei ga imasu.",
+          "base_es": "En el aula hay estudiantes.",
+          "instruction": "Cambia el sujeto por un objeto inanimado: «un libro de japonés» (日本語の本)",
+          "options": [
+            { "ja": "<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>があります。", "romaji": "Kyoushitsu ni nihongo no hon ga arimasu.", "correct": true },
+            { "ja": "<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>がいます。", "romaji": "Kyoushitsu ni nihongo no hon ga imasu.", "correct": false },
+            { "ja": "<ruby>教室<rt>きょうしつ</rt></ruby>で<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>があります。", "romaji": "Kyoushitsu de nihongo no hon ga arimasu.", "correct": false },
+            { "ja": "<ruby>教室<rt>きょうしつ</rt></ruby>に<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>をあります。", "romaji": "Kyoushitsu ni nihongo no hon o arimasu.", "correct": false }
+          ],
+          "explanation": "Al pasar de ser vivo (学生) a objeto (本), います cambia a あります y el lugar mantiene に."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "En la biblioteca está el Sr. Tanaka.",
+          "segments": [
+            { "ja": "<ruby>図書館<rt>としょかん</rt></ruby>", "romaji": "toshokan" },
+            { "ja": "で", "romaji": "de" },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんが", "romaji": "Tanaka-san ga" },
+            { "ja": "います。", "romaji": "imasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Con los verbos de existencia います y あります, el lugar siempre lleva に, nunca で."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "En el parque hay muchas flores (花 / はな).",
+          "segments": [
+            { "ja": "<ruby>公園<rt>こうえん</rt></ruby>に", "romaji": "kouen ni" },
+            { "ja": "きれいな<ruby>花<rt>はな</rt></ruby>が", "romaji": "kirei na hana ga" },
+            { "ja": "います。", "romaji": "imasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "あります。", "romaji": "arimasu.", "correct": true },
+            { "ja": "です。", "romaji": "desu.", "correct": false },
+            { "ja": "いません。", "romaji": "imasen.", "correct": false },
+            { "ja": "します。", "romaji": "shimasu.", "correct": false }
+          ],
+          "explanation": "Las flores y plantas no se desplazan por sí mismas, así que en japonés siempre usan あります."
+        },
+        {
+          "type": "scramble",
+          "es": "No tengo tiempo (時間がありません).",
+          "expected": [
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>は", "romaji": "watashi wa" },
+            { "key": "jikan", "ja": "<ruby>時間<rt>じかん</rt></ruby>", "romaji": "jikan" },
+            { "key": "ga", "ja": "が", "romaji": "ga" },
+            { "key": "arimasen", "ja": "ありません。", "romaji": "arimasen." }
+          ],
+          "distractors": [
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "imasen", "ja": "いません。", "romaji": "imasen." }
+          ],
+          "explanation": "あります también sirve para «tener» cosas abstractas o inanimadas (時間がありません)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b10_t3",
+      "theme_title": "3. Posiciones: 前 (delante), 後ろ (detrás), 中 (dentro), 上, 下, 隣",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Referencia]</span> <span class='color-particula'>の</span> <span class='color-sujeto'><ruby>前<rt>まえ</rt></ruby> / <ruby>後<rt>うし</rt></ruby>ろ / <ruby>中<rt>なか</rt></ruby> / <ruby>上<rt>うえ</rt></ruby> / <ruby>下<rt>した</rt></ruby></span> <span class='color-particula'>に</span> ...",
+        "explanation": "<p>En japonés las palabras de posición son <b>sustantivos</b>, por lo que se conectan al objeto de referencia con la partícula <b>の</b> (en orden inverso al español):</p><p>• <b><ruby>前<rt>まえ</rt></ruby> (mae):</b> delante de<br>• <b><ruby>後<rt>うし</rt></ruby>ろ (ushiro):</b> detrás de<br>• <b><ruby>中<rt>なか</rt></ruby> (naka):</b> dentro de<br>• <b><ruby>上<rt>うえ</rt></ruby> (ue):</b> encima de / sobre<br>• <b><ruby>下<rt>した</rt></ruby> (shita):</b> debajo de<br>• <b><ruby>隣<rt>となり</rt></ruby> (tonari):</b> al lado de (pegado) | <b><ruby>近<rt>ちか</rt></ruby>く (chikaku):</b> cerca de</p><p><b>Ejemplo completo:</b> かばん<b>の<ruby>中<rt>なか</rt></ruby>に</b>ペンがあります。(Dentro del bolso hay un bolígrafo.)</p>",
+        "common_trap": "1) Nunca inviertas el orden como en español (<s>中の箱</s> ❌ → <b>箱の中</b> ✅).<br>2) No olvides la partícula <b>の</b> entre el objeto y la posición (<s>駅前に</s> solo existe en compuestos fijos; en gramática estándar es <b>駅の前に</b> ✅).",
+        "examples": [
+          {
+            "ja": "<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>病院<rt>びょういん</rt></ruby>があります。",
+            "romaji": "Eki no mae ni byouin ga arimasu.",
+            "es": "Delante de la estación hay un hospital."
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんの<ruby>後<rt>うし</rt></ruby>ろにマリアさんがいます。",
+            "romaji": "Tanaka-san no ushiro ni Maria-san ga imasu.",
+            "es": "Detrás del Sr. Tanaka está María."
+          },
+          {
+            "ja": "かばんの<ruby>中<rt>なか</rt></ruby>に<ruby>傘<rt>かさ</rt></ruby>があります。",
+            "romaji": "Kaban no naka ni kasa ga arimasu.",
+            "es": "Dentro del bolso hay un paraguas."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Buscas tu bolígrafo y tu amigo te dice que está dentro del bolso",
+          "a_ja": "<ruby>私<rt>わたし</rt></ruby>のペンはどこにありますか。",
+          "a_romaji": "Watashi no pen wa doko ni arimasu ka.",
+          "a_es": "¿Dónde está mi bolígrafo?",
+          "b_ja": "かばんの [?] にありますよ。",
+          "b_romaji": "Kaban no [?] ni arimasu yo.",
+          "b_es": "¡Está dentro del bolso!",
+          "options": [
+            { "ja": "<ruby>中<rt>なか</rt></ruby>", "romaji": "naka", "correct": true },
+            { "ja": "<ruby>前<rt>まえ</rt></ruby>", "romaji": "mae", "correct": false },
+            { "ja": "<ruby>後<rt>うし</rt></ruby>ろ", "romaji": "ushiro", "correct": false },
+            { "ja": "<ruby>下<rt>した</rt></ruby>", "romaji": "shita", "correct": false }
+          ],
+          "explanation": "かばんの中 significa «dentro del bolso»."
+        },
+        {
+          "type": "dialogue",
+          "context": "Indicando que la cafetería está justo delante de la estación",
+          "a_ja": "そのレストランはどこですか。",
+          "a_romaji": "Sono resutoran wa doko desu ka.",
+          "a_es": "¿Dónde está ese restaurante?",
+          "b_ja": "<ruby>駅<rt>えき</rt></ruby>の [?] にあります。",
+          "b_romaji": "Eki no [?] ni arimasu.",
+          "b_es": "Está delante de la estación.",
+          "options": [
+            { "ja": "<ruby>前<rt>まえ</rt></ruby>", "romaji": "mae", "correct": true },
+            { "ja": "<ruby>後<rt>うし</rt></ruby>ろ", "romaji": "ushiro", "correct": false },
+            { "ja": "<ruby>中<rt>なか</rt></ruby>", "romaji": "naka", "correct": false },
+            { "ja": "<ruby>上<rt>うえ</rt></ruby>", "romaji": "ue", "correct": false }
+          ],
+          "explanation": "駅の前 significa «delante de la estación»."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>机<rt>つくえ</rt></ruby> (escritorio) + <ruby>下<rt>した</rt></ruby> (debajo) + <ruby>猫<rt>ねこ</rt></ruby> (gato)",
+          "base_romaji": "tsukue + shita + neko",
+          "base_es": "Construye la frase de existencia",
+          "instruction": "Di «Debajo del escritorio hay un gato»",
+          "options": [
+            { "ja": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>下<rt>した</rt></ruby>に<ruby>猫<rt>ねこ</rt></ruby>がいます。", "romaji": "Tsukue no shita ni neko ga imasu.", "correct": true },
+            { "ja": "<ruby>下<rt>した</rt></ruby>の<ruby>机<rt>つくえ</rt></ruby>に<ruby>猫<rt>ねこ</rt></ruby>がいます。", "romaji": "Shita no tsukue ni neko ga imasu.", "correct": false },
+            { "ja": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>下<rt>した</rt></ruby>に<ruby>猫<rt>ねこ</rt></ruby>があります。", "romaji": "Tsukue no shita ni neko ga arimasu.", "correct": false },
+            { "ja": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>下<rt>した</rt></ruby>で<ruby>猫<rt>ねこ</rt></ruby>がいます。", "romaji": "Tsukue no shita de neko ga imasu.", "correct": false }
+          ],
+          "explanation": "机の下 (debajo del escritorio) + に (ubicación) + 猫がいます (ser vivo)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Detrás de la escuela hay un parque.",
+          "segments": [
+            { "ja": "<ruby>後<rt>うし</rt></ruby>ろの<ruby>学校<rt>がっこう</rt></ruby>", "romaji": "ushiro no gakkou" },
+            { "ja": "に", "romaji": "ni" },
+            { "ja": "<ruby>公園<rt>こうえん</rt></ruby>が", "romaji": "kouen ga" },
+            { "ja": "あります。", "romaji": "arimasu." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby>の<ruby>後<rt>うし</rt></ruby>ろ", "romaji": "gakkou no ushiro", "correct": true },
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby>は<ruby>後<rt>うし</rt></ruby>ろ", "romaji": "gakkou wa ushiro", "correct": false },
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby>に<ruby>後<rt>うし</rt></ruby>ろ", "romaji": "gakkou ni ushiro", "correct": false },
+            { "ja": "<ruby>後<rt>うし</rt></ruby>ろで<ruby>学校<rt>がっこう</rt></ruby>", "romaji": "ushiro de gakkou", "correct": false }
+          ],
+          "explanation": "Primero va el lugar de referencia (学校), luego の y al final la posición (後ろ)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Al lado del supermercado hay una biblioteca.",
+          "segments": [
+            { "ja": "スーパー", "romaji": "suupaa" },
+            { "ja": "に", "romaji": "ni" },
+            { "ja": "<ruby>隣<rt>となり</rt></ruby>に", "romaji": "tonari ni" },
+            { "ja": "<ruby>図書館<rt>としょかん</rt></ruby>があります。", "romaji": "toshokan ga arimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "の", "romaji": "no", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "は", "romaji": "wa", "correct": false }
+          ],
+          "explanation": "スーパー y 隣 son dos sustantivos y se conectan con の: スーパーの隣に."
+        },
+        {
+          "type": "scramble",
+          "es": "Detrás de aquel coche hay un perro.",
+          "expected": [
+            { "key": "ano", "ja": "あの<ruby>車<rt>くるま</rt></ruby>", "romaji": "ano kuruma" },
+            { "key": "no", "ja": "の", "romaji": "no" },
+            { "key": "ushiro", "ja": "<ruby>後<rt>うし</rt></ruby>ろに", "romaji": "ushiro ni" },
+            { "key": "inu", "ja": "<ruby>犬<rt>いぬ</rt></ruby>が", "romaji": "inu ga" },
+            { "key": "imasu", "ja": "います。", "romaji": "imasu." }
+          ],
+          "distractors": [
+            { "key": "arimasu", "ja": "あります。", "romaji": "arimasu." }
+          ],
+          "explanation": "あの車の後ろに (detrás de aquel coche) + 犬がいます."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b10_t4",
+      "theme_title": "4. Partícula が (Enfoque en el sujeto y contraste con は)",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Sujeto nuevo / Interrogativo]</span> <span class='color-particula'>が</span> <span class='color-verbo'>[Predicado]</span>",
+        "explanation": "<p>La gran diferencia entre <b>は</b> (tema) y <b>が</b> (sujeto) se domina con 4 reglas prácticas de N5:</p><p>1. <b>Interrogativos como sujeto → SIEMPRE が:</b> <b><ruby>誰<rt>だれ</rt></ruby>が</b><ruby>来<rt>き</rt></ruby>ましたか (¿Quién vino?) / <b>どれが</b><ruby>私<rt>わたし</rt></ruby>のですか. Y la <b>respuesta</b> a esa pregunta también lleva <b>が</b>: <b><ruby>田中<rt>たなか</rt></ruby>さんが</b><ruby>来<rt>き</rt></ruby>ました.<br>2. <b>Información nueva / lo que ves ahora:</b> <ruby>雨<rt>あめ</rt></ruby><b>が</b><ruby>降<rt>ふ</rt></ruby>っています (Está lloviendo).<br>3. <b>Existencia y cualidades/gustos:</b> 〜<b>が</b>あります / います / <ruby>好<rt>す</rt></ruby>きです / <ruby>分<rt>わ</rt></ruby>かります / <ruby>上手<rt>じょうず</rt></ruby>です.<br>4. <b>Foco de la frase:</b><br>   • <b>は</b> enfatiza lo que viene <b>después</b> (田中さんは<b>学生です</b>).<br>   • <b>が</b> enfatiza lo que viene <b>antes</b> (<b>田中さんが</b>学生です = Es <i>Tanaka</i> quien es estudiante).</p>",
+        "common_trap": "<b>Jamás pongas は después de un interrogativo</b> como 誰, 何 o どれ cuando hacen de sujeto (<s>誰は来ましたか</s> ❌ → <b>誰が来ましたか</b> ✅).",
+        "examples": [
+          {
+            "ja": "<ruby>誰<rt>だれ</rt></ruby>が<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>ですか。 — <ruby>山田<rt>やまだ</rt></ruby>さんが<ruby>先生<rt>せんせい</rt></ruby>です。",
+            "romaji": "Dare ga nihongo no sensei desu ka. — Yamada-san ga sensei desu.",
+            "es": "¿Quién es el profesor de japonés? — El Sr. Yamada es el profesor."
+          },
+          {
+            "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>日本語<rt>にほんご</rt></ruby>が少し<ruby>分<rt>わ</rt></ruby>かります。",
+            "romaji": "Watashi wa nihongo ga sukoshi wakarimasu.",
+            "es": "Yo entiendo un poco de japonés."
+          },
+          {
+            "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っています。",
+            "romaji": "Ima, ame ga futte imasu.",
+            "es": "Ahora está lloviendo."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Preguntas quién vino ayer a la fiesta (interrogativo como sujeto)",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>誰<rt>だれ</rt></ruby> [?] <ruby>来<rt>き</rt></ruby>ましたか。",
+          "a_romaji": "Kinou, dare [?] kimashita ka.",
+          "a_es": "¿Quién vino ayer?",
+          "b_ja": "マリアさん [?] <ruby>来<rt>き</rt></ruby>ました。",
+          "b_romaji": "Maria-san [?] kimashita.",
+          "b_es": "Vino María.",
+          "options": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "は", "romaji": "wa", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "Tanto el interrogativo sujeto (誰が) como su respuesta directa (マリアさんが) llevan が."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablando sobre si entiendes japonés (分かります)",
+          "a_ja": "<ruby>日本語<rt>にほんご</rt></ruby> [?] <ruby>分<rt>わ</rt></ruby>かりますか。",
+          "a_romaji": "Nihongo [?] wakarimasu ka.",
+          "a_es": "¿Entiendes japonés?",
+          "b_ja": "はい、<ruby>少<rt>すこ</rt></ruby>し<ruby>分<rt>わ</rt></ruby>かります。",
+          "b_romaji": "Hai, sukoshi wakarimasu.",
+          "b_es": "Sí, entiendo un poco.",
+          "options": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "分かります (entender) marca lo que se entiende con が, nunca con を."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hay tres bolsos en la mesa y preguntas cuál es el de Tanaka",
+          "a_ja": "どれ [?] <ruby>田中<rt>たなか</rt></ruby>さんのかばんですか。",
+          "a_romaji": "Dore [?] Tanaka-san no kaban desu ka.",
+          "a_es": "¿Cuál es el bolso del Sr. Tanaka?",
+          "b_ja": "あれが<ruby>田中<rt>たなか</rt></ruby>さんのです。",
+          "b_romaji": "Are ga Tanaka-san no desu.",
+          "b_es": "Aquél es el del Sr. Tanaka.",
+          "options": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "は", "romaji": "wa", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Cuando el interrogativo (どれ) va al principio haciendo de sujeto, siempre lleva が."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "¿Quién escribió esta carta?",
+          "segments": [
+            { "ja": "<ruby>誰<rt>だれ</rt></ruby>", "romaji": "dare" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "この<ruby>手紙<rt>てがみ</rt></ruby>を", "romaji": "kono tegami o" },
+            { "ja": "<ruby>書<rt>か</rt></ruby>きましたか。", "romaji": "kakimashita ka." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "Los interrogativos (誰, 何, どれ) jamás pueden llevar は como sujeto: siempre llevan が."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "A María se le da muy bien la cocina (料理 / りょうり).",
+          "segments": [
+            { "ja": "マリアさんは", "romaji": "Maria-san wa" },
+            { "ja": "<ruby>料理<rt>りょうり</rt></ruby>", "romaji": "ryouri" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>上手<rt>じょうず</rt></ruby>です。", "romaji": "jouzu desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "上手 (hábil) es adjetivo-na y, como 好き, siempre usa が delante."
+        },
+        {
+          "type": "scramble",
+          "es": "¿Qué libro es interesante? (どの本が)",
+          "expected": [
+            { "key": "dono", "ja": "どの", "romaji": "dono" },
+            { "key": "hon", "ja": "<ruby>本<rt>ほん</rt></ruby>", "romaji": "hon" },
+            { "key": "ga", "ja": "が", "romaji": "ga" },
+            { "key": "omoshiroi", "ja": "<ruby>面白<rt>おもしろ</rt></ruby>いですか。", "romaji": "omoshiroi desu ka." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "dore", "ja": "どれ", "romaji": "dore" }
+          ],
+          "explanation": "どの + 本 (interrogativo con sustantivo) + が + 面白いですか."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b10_t5",
+      "theme_title": "5. Indefinidos: 何か (algo) y 何も〜ない (nada)",
+      "theory": {
+        "formula": "<span class='color-objeto'><ruby>何<rt>なに</rt></ruby>か</span> + <span class='color-verbo'>[Afirm. / Preg.]</span> &nbsp;|&nbsp; <span class='color-objeto'><ruby>何<rt>なに</rt></ruby>も</span> + <span class='color-verbo'>[Verbo NEGATIVO]</span>",
+        "explanation": "<p>Añadiendo <b>か</b> o <b>も</b> a <b><ruby>何<rt>なに</rt></ruby> (qué)</b> formamos «algo» y «nada»:</p><p>• <b><ruby>何<rt>なに</rt></ruby>か (nanika) — Algo:</b> Se usa en afirmaciones y preguntas.<br>  Ej. <ruby>何<rt>なに</rt></ruby>か<ruby>飲<rt>の</rt></ruby>みますか。(¿Bebes algo?)<br>• <b><ruby>何<rt>なに</rt></ruby>も + [Negativa] (nanimo ... masen / nai) — Nada:</b> Exige <b>siempre el verbo en negativa</b>.<br>  Ej. <ruby>何<rt>なに</rt></ruby>も<ruby>食<rt>た</rt></ruby>べませんでした。(No comí nada.)</p><p><b>Regla clave de partículas:</b> Con <b>何か</b> y <b>何も</b>, las partículas <b>を</b> y <b>が</b> <b>desaparecen</b> (en 何も es obligatorio quitarlas; en 何か es lo más natural).</p>",
+        "common_trap": "1) <b>Jamás pongas を ni が</b> después de <b>何も</b> (<s>何もを食べません</s> ❌ → <b>何も食べません</b> ✅).<br>2) <b>何も</b> nunca va con verbo afirmativo (<s>何も買いました</s> ❌ → <b>何も買いませんでした</b> ✅).",
+        "examples": [
+          {
+            "ja": "かばんの<ruby>中<rt>なか</rt></ruby>に<ruby>何<rt>なに</rt></ruby>かありますか。",
+            "romaji": "Kaban no naka ni nanika arimasu ka.",
+            "es": "¿Hay algo dentro del bolso?"
+          },
+          {
+            "ja": "いいえ、<ruby>何<rt>なに</rt></ruby>もありません。",
+            "romaji": "Iie, nanimo arimasen.",
+            "es": "No, no hay nada."
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>何<rt>なに</rt></ruby>も<ruby>買<rt>か</rt></ruby>いませんでした。",
+            "romaji": "Kinou, nanimo kaimasen deshita.",
+            "es": "Ayer no compré nada."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Ofreciendo una bebida a un invitado",
+          "a_ja": "[?] <ruby>飲<rt>の</rt></ruby>みますか。",
+          "a_romaji": "[?] nomimasu ka.",
+          "a_es": "¿Bebes algo?",
+          "b_ja": "はい、お<ruby>茶<rt>ちゃ</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いします。",
+          "b_romaji": "Hai, ocha o onegai shimasu.",
+          "b_es": "Sí, té verde por favor.",
+          "options": [
+            { "ja": "<ruby>何<rt>なに</rt></ruby>か", "romaji": "nanika", "correct": true },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>も", "romaji": "nanimo", "correct": false },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>をも", "romaji": "nani o mo", "correct": false },
+            { "ja": "<ruby>誰<rt>だれ</rt></ruby>か", "romaji": "dareka", "correct": false }
+          ],
+          "explanation": "En pregunta afirmativa («¿algo?») usamos 何か (sin を detrás)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Esta mañana saliste con prisa y no desayunaste nada",
+          "a_ja": "<ruby>今朝<rt>けさ</rt></ruby>、<ruby>何<rt>なに</rt></ruby>か<ruby>食<rt>た</rt></ruby>べましたか。",
+          "a_romaji": "Kesa, nanika tabemashita ka.",
+          "a_es": "¿Comiste algo esta mañana?",
+          "b_ja": "いいえ、[?] <ruby>食<rt>た</rt></ruby>べませんでした。",
+          "b_romaji": "Iie, [?] tabemasen deshita.",
+          "b_es": "No, no comí nada.",
+          "options": [
+            { "ja": "<ruby>何<rt>なに</rt></ruby>も", "romaji": "nanimo", "correct": true },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>かを", "romaji": "nanika o", "correct": false },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>もを", "romaji": "nanimo o", "correct": false },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>か", "romaji": "nanika", "correct": false }
+          ],
+          "explanation": "«Nada» con verbo negativo es 何も, eliminando por completo la partícula を."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートで<ruby>何<rt>なに</rt></ruby>か<ruby>買<rt>か</rt></ruby>いました。",
+          "base_romaji": "Kinou, depaato de nanika kaimashita.",
+          "base_es": "Ayer compré algo en los grandes almacenes.",
+          "instruction": "Pásala a negativa («Ayer no compré nada en los grandes almacenes»)",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートで<ruby>何<rt>なに</rt></ruby>も<ruby>買<rt>か</rt></ruby>いませんでした。", "romaji": "Kinou, depaato de nanimo kaimasen deshita.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートで<ruby>何<rt>なに</rt></ruby>か<ruby>買<rt>か</rt></ruby>いませんでした。", "romaji": "Kinou, depaato de nanika kaimasen deshita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートで<ruby>何<rt>なに</rt></ruby>もを<ruby>買<rt>か</rt></ruby>いませんでした。", "romaji": "Kinou, depaato de nanimo o kaimasen deshita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートで<ruby>何<rt>なに</rt></ruby>も<ruby>買<rt>か</rt></ruby>いました。", "romaji": "Kinou, depaato de nanimo kaimashita.", "correct": false }
+          ],
+          "explanation": "何か cambia a 何も y 買いました pasa a 買いませんでした (sin を)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Dentro de la caja no hay nada.",
+          "segments": [
+            { "ja": "<ruby>箱<rt>はこ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>に", "romaji": "hako no naka ni" },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>もが", "romaji": "nanimo ga" },
+            { "ja": "ありません。", "romaji": "arimasen." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>何<rt>なに</rt></ruby>も", "romaji": "nanimo", "correct": true },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>かが", "romaji": "nanika ga", "correct": false },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>もを", "romaji": "nanimo o", "correct": false },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>が", "romaji": "nani ga", "correct": false }
+          ],
+          "explanation": "も absorbe y elimina la partícula が: se dice simplemente 何もありません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El domingo no hice nada.",
+          "segments": [
+            { "ja": "<ruby>日曜日<rt>にちようび</rt></ruby>は", "romaji": "nichiyoubi wa" },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>も", "romaji": "nanimo" },
+            { "ja": "しました。", "romaji": "shimashita." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "しませんでした。", "romaji": "shimasen deshita.", "correct": true },
+            { "ja": "します。", "romaji": "shimasu.", "correct": false },
+            { "ja": "じゃないです。", "romaji": "janai desu.", "correct": false },
+            { "ja": "ありませんでした。", "romaji": "arimasen deshita.", "correct": false }
+          ],
+          "explanation": "何も obliga a que el verbo esté en negativa: 何もしませんでした."
+        },
+        {
+          "type": "scramble",
+          "es": "¿Hay algo sobre el escritorio?",
+          "expected": [
+            { "key": "tsukue", "ja": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に", "romaji": "tsukue no ue ni" },
+            { "key": "nanika", "ja": "<ruby>何<rt>なに</rt></ruby>か", "romaji": "nanika" },
+            { "key": "arimasuka", "ja": "ありますか。", "romaji": "arimasu ka." }
+          ],
+          "distractors": [
+            { "key": "nanimo", "ja": "<ruby>何<rt>なに</rt></ruby>も", "romaji": "nanimo" },
+            { "key": "ga", "ja": "が", "romaji": "ga" }
+          ],
+          "explanation": "机の上に + 何かありますか."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b10_t6",
+      "theme_title": "6. Modificar sustantivos con verbos, adjetivos y oraciones",
+      "theory": {
+        "formula": "<span class='color-verbo'>[Oración en forma INFORMAL / Adj]</span> + <span class='color-sujeto'>[Sustantivo]</span>",
+        "explanation": "<p>En japonés <b>NO existe la palabra «que»</b> (como en «el libro <i>que</i> compré»). En su lugar, colocamos la <b>oración entera en forma informal (llana)</b> justo <b>delante del sustantivo</b> que queremos describir:</p><p>• <b>Con adjetivos:</b> <ruby>新<rt>あたら</rt></ruby>しい<ruby>本<rt>ほん</rt></ruby> (libro nuevo) / <ruby>静<rt>しず</rt></ruby>か<b>な</b><ruby>部屋<rt>へや</rt></ruby> (habitación tranquila).<br>• <b>Con verbo simple:</b> <b><ruby>買<rt>か</rt></ruby>った</b><ruby>本<rt>ほん</rt></ruby> (el libro que compré) / <b><ruby>飲<rt>の</rt></ruby>む</b><ruby>水<rt>みず</rt></ruby> (el agua que bebo).<br>• <b>Con oración completa:</b> <b><ruby>昨日<rt>きのう</rt></ruby><ruby>私<rt>わたし</rt></ruby>が<ruby>買<rt>か</rt></ruby>った</b><ruby>本<rt>ほん</rt></ruby> (el libro que compré ayer).</p><p><b>Regla de oro dentro de la oración calificativa:</b><br>1) El verbo que modifica al sustantivo <b>SIEMPRE va en forma informal</b> (diccionario, 〜ない, 〜た, 〜なかった), nunca en 〜ます.<br>2) El sujeto dentro de esa cláusula lleva <b>が</b> (o の), <b>nunca は</b>: <ruby>田中<rt>たなか</rt></ruby>さん<b>が</b><ruby>撮<rt>と</rt></ruby>った<ruby>写真<rt>しゃしん</rt></ruby> (la foto que sacó Tanaka).</p>",
+        "common_trap": "1) <b>Jamás uses 〜ます / 〜ました delante de un sustantivo</b> (<s>買いました本</s> ❌ → <b>買った本</b> ✅).<br>2) <b>Nunca pongas の</b> entre un verbo y un sustantivo (<s>買ったの本</s> ❌ → <b>買った本</b> ✅).<br>3) Cambia <b>は por が</b> en el sujeto interior de la cláusula (<s>母は作った料理</s> ❌ → <b>母が作った料理</b> ✅).",
+        "examples": [
+          {
+            "ja": "これは<ruby>昨日<rt>きのう</rt></ruby><ruby>買<rt>か</rt></ruby>った<ruby>本<rt>ほん</rt></ruby>です。",
+            "romaji": "Kore wa kinou katta hon desu.",
+            "es": "Este es el libro que compré ayer."
+          },
+          {
+            "ja": "あそこでコーヒーを<ruby>飲<rt>の</rt></ruby>んでいる<ruby>人<rt>ひと</rt></ruby>は<ruby>田中<rt>たなか</rt></ruby>さんです。",
+            "romaji": "Asoko de koohii o nonde iru hito wa Tanaka-san desu.",
+            "es": "La persona que está bebiendo café allí es el Sr. Tanaka."
+          },
+          {
+            "ja": "マリアさんが<ruby>書<rt>か</rt></ruby>いた<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みました。",
+            "romaji": "Maria-san ga kaita tegami o yomimashita.",
+            "es": "Leí la carta que escribió María."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>傘<rt>かさ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
+          "base_romaji": "Kinou, kasa o kaimashita.",
+          "base_es": "Ayer compré un paraguas.",
+          "instruction": "Transfórmalo en bloque nominal: «El paraguas que compré ayer»",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby><ruby>買<rt>か</rt></ruby>った<ruby>傘<rt>かさ</rt></ruby>", "romaji": "kinou katta kasa", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby><ruby>買<rt>か</rt></ruby>いました<ruby>傘<rt>かさ</rt></ruby>", "romaji": "kinou kaimashita kasa", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby><ruby>買<rt>か</rt></ruby>ったの<ruby>傘<rt>かさ</rt></ruby>", "romaji": "kinou katta no kasa", "correct": false },
+            { "ja": "<ruby>傘<rt>かさ</rt></ruby><ruby>昨日<rt>きのう</rt></ruby><ruby>買<rt>か</rt></ruby>った", "romaji": "kasa kinou katta", "correct": false }
+          ],
+          "explanation": "El verbo va en forma informal (買った) pegado directamente delante del sustantivo (傘), sin の."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>りました。",
+          "base_romaji": "Tanaka-san wa shashin o torimashita.",
+          "base_es": "El Sr. Tanaka sacó una foto.",
+          "instruction": "Di «Esta es la foto que sacó el Sr. Tanaka» (¡ojo con は→が!)",
+          "options": [
+            { "ja": "これは<ruby>田中<rt>たなか</rt></ruby>さんが<ruby>撮<rt>と</rt></ruby>った<ruby>写真<rt>しゃしん</rt></ruby>です。", "romaji": "Kore wa Tanaka-san ga totta shashin desu.", "correct": true },
+            { "ja": "これは<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>撮<rt>と</rt></ruby>った<ruby>写真<rt>しゃしん</rt></ruby>です。", "romaji": "Kore wa Tanaka-san wa totta shashin desu.", "correct": false },
+            { "ja": "これは<ruby>田中<rt>たなか</rt></ruby>さんが<ruby>撮<rt>と</rt></ruby>りました<ruby>写真<rt>しゃしん</rt></ruby>です。", "romaji": "Kore wa Tanaka-san ga torimashita shashin desu.", "correct": false },
+            { "ja": "これは<ruby>田中<rt>たなか</rt></ruby>さんが<ruby>撮<rt>と</rt></ruby>ったの<ruby>写真<rt>しゃしん</rt></ruby>です。", "romaji": "Kore wa Tanaka-san ga totta no shashin desu.", "correct": false }
+          ],
+          "explanation": "Dentro de la oración que modifica a 写真, Tanaka lleva が y el verbo va en informal (撮った)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Señalando a alguien que está leyendo un libro en el parque",
+          "a_ja": "あそこで<ruby>本<rt>ほん</rt></ruby>を [?] <ruby>人<rt>ひと</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>ですか。",
+          "a_romaji": "Asoko de hon o [?] hito wa dare desu ka.",
+          "a_es": "¿Quién es la persona que está leyendo un libro allí?",
+          "b_ja": "<ruby>山田<rt>やまだ</rt></ruby>さんですよ。",
+          "b_romaji": "Yamada-san desu yo.",
+          "b_es": "Es el Sr. Yamada.",
+          "options": [
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んでいる", "romaji": "yonde iru", "correct": true },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んでいます", "romaji": "yonde imasu", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んでいるの", "romaji": "yonde iru no", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んで", "romaji": "yonde", "correct": false }
+          ],
+          "explanation": "Delante del sustantivo 人, 読んでいます pasa a su forma informal: 読んでいる人."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "La película que vi ayer fue muy interesante.",
+          "segments": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>", "romaji": "kinou" },
+            { "ja": "<ruby>見<rt>み</rt></ruby>ました", "romaji": "mimashita" },
+            { "ja": "<ruby>映画<rt>えいが</rt></ruby>は", "romaji": "eiga wa" },
+            { "ja": "とても<ruby>面白<rt>おもしろ</rt></ruby>かったです。", "romaji": "totemo omoshirokatta desu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>見<rt>み</rt></ruby>た", "romaji": "mita", "correct": true },
+            { "ja": "<ruby>見<rt>み</rt></ruby>たの", "romaji": "mita no", "correct": false },
+            { "ja": "<ruby>見<rt>み</rt></ruby>ます", "romaji": "mimasu", "correct": false },
+            { "ja": "<ruby>見<rt>み</rt></ruby>て", "romaji": "mite", "correct": false }
+          ],
+          "explanation": "Para modificar a 映画, el verbo 見ました debe ir en pasado informal: 見た映画."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "No tengo tiempo para leer el periódico (新聞を読む時間).",
+          "segments": [
+            { "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を", "romaji": "shinbun o" },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>むの", "romaji": "yomu no" },
+            { "ja": "<ruby>時間<rt>じかん</rt></ruby>が", "romaji": "jikan ga" },
+            { "ja": "ありません。", "romaji": "arimasen." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>読<rt>よ</rt></ruby>む", "romaji": "yomu", "correct": true },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>みます", "romaji": "yomimasu", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んで", "romaji": "yonde", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>むな", "romaji": "yomu na", "correct": false }
+          ],
+          "explanation": "Los verbos se pegan directamente al sustantivo sin の ni な: 新聞を読む時間."
+        },
+        {
+          "type": "scramble",
+          "es": "Esta es la carta que escribió María.",
+          "expected": [
+            { "key": "kore", "ja": "これは", "romaji": "kore wa" },
+            { "key": "maria", "ja": "マリアさんが", "romaji": "Maria-san ga" },
+            { "key": "kaita", "ja": "<ruby>書<rt>か</rt></ruby>いた", "romaji": "kaita" },
+            { "key": "tegami", "ja": "<ruby>手紙<rt>てがみ</rt></ruby>です。", "romaji": "tegami desu." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "マリアさんは", "romaji": "Maria-san wa" },
+            { "key": "kakimashita", "ja": "<ruby>書<rt>か</rt></ruby>きました", "romaji": "kakimashita" }
+          ],
+          "explanation": "マリアさんが書いた (oración informal con が) modifica directamente a 手紙."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b10_t7",
+      "theme_title": "7. Todavía no: まだ〜ていません",
+      "theory": {
+        "formula": "<span class='color-objeto'>まだ</span> + <span class='color-verbo'>[V-Forma TE] + いません</span>",
+        "explanation": "<p>Cuando te preguntan si <b>ya</b> has hecho algo (<b>もう〜ましたか</b>) y la respuesta es <b>«todavía no»</b>, en japonés NO se responde en pasado negativo (<s>まだ〜ませんでした</s>), sino con el estado actual <b>まだ〜ていません</b>:</p><p>• A: <b>もう</b><ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べましたか。(¿Ya almorzaste?)<br>• B (Sí): はい、<b>もう</b><ruby>食<rt>た</rt></ruby>べました。(Sí, ya comí.)<br>• B (Todavía no): いいえ、<b>まだ<ruby>食<rt>た</rt></ruby>べていません</b>。(No, todavía no he comido.)</p><p><b>¿Por qué 〜ていません?</b> Porque expresa que en el <b>momento presente</b> esa acción sigue sin haberse completado (aún está pendiente).</p>",
+        "common_trap": "El error más típico de los hispanohablantes es traducir literalmente «todavía no comí» como <s>まだ食べませんでした</s> ❌. Con <b>まだ</b> («todavía no») la fórmula obligatoria es <b>まだ + Forma TE + いません</b> (<b>まだ食べていません</b> ✅).",
+        "examples": [
+          {
+            "ja": "まだ<ruby>昼<rt>ひる</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べていません。",
+            "romaji": "Mada hirugohan o tabete imasen.",
+            "es": "Todavía no he almorzado."
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんはまだ<ruby>来<rt>き</rt></ruby>ていません。",
+            "romaji": "Tanaka-san wa mada kite imasen.",
+            "es": "El Sr. Tanaka todavía no ha llegado."
+          },
+          {
+            "ja": "その<ruby>映画<rt>えいが</rt></ruby>はまだ<ruby>見<rt>み</rt></ruby>ていません。",
+            "romaji": "Sono eiga wa mada mite imasen.",
+            "es": "Todavía no he visto esa película."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Te preguntan si ya has hecho los deberes (宿題 / しゅくだい)",
+          "a_ja": "もう<ruby>宿題<rt>しゅくだい</rt></ruby>をしましたか。",
+          "a_romaji": "Mou shukudai o shimashita ka.",
+          "a_es": "¿Ya hiciste los deberes?",
+          "b_ja": "いいえ、まだ [?]。",
+          "b_romaji": "Iie, mada [?].",
+          "b_es": "No, todavía no los he hecho.",
+          "options": [
+            { "ja": "していません", "romaji": "shite imasen", "correct": true },
+            { "ja": "しませんでした", "romaji": "shimasen deshita", "correct": false },
+            { "ja": "しました", "romaji": "shimashita", "correct": false },
+            { "ja": "していませんです", "romaji": "shite imasen desu", "correct": false }
+          ],
+          "explanation": "Para responder «todavía no» a もう〜ましたか, siempre usamos まだ〜ていません (していません)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Esperando a María en la estación",
+          "a_ja": "マリアさんはもう<ruby>来<rt>き</rt></ruby>ましたか。",
+          "a_romaji": "Maria-san wa mou kimashita ka.",
+          "a_es": "¿Ya ha llegado María?",
+          "b_ja": "いいえ、[?] <ruby>来<rt>き</rt></ruby>ていません。",
+          "b_romaji": "Iie, [?] kite imasen.",
+          "b_es": "No, todavía no ha llegado.",
+          "options": [
+            { "ja": "まだ", "romaji": "mada", "correct": true },
+            { "ja": "もう", "romaji": "mou", "correct": false },
+            { "ja": "いつも", "romaji": "itsumo", "correct": false },
+            { "ja": "よく", "romaji": "yoku", "correct": false }
+          ],
+          "explanation": "もう («ya») se usa en afirmativas y preguntas; まだ («todavía no») va con 〜ていません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "この<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みました。",
+          "base_romaji": "Kono hon o yomimashita.",
+          "base_es": "Leí este libro.",
+          "instruction": "Cámbiala a «Todavía no he leído este libro» (まだ〜ていません)",
+          "options": [
+            { "ja": "まだこの<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでいません。", "romaji": "Mada kono hon o yonde imasen.", "correct": true },
+            { "ja": "まだこの<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みませんでした。", "romaji": "Mada kono hon o yomimasen deshita.", "correct": false },
+            { "ja": "まだこの<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>っていません。", "romaji": "Mada kono hon o yotte imasen.", "correct": false },
+            { "ja": "もうこの<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでいません。", "romaji": "Mou kono hon o yonde imasen.", "correct": false }
+          ],
+          "explanation": "読む → 読んで + いません con まだ: まだこの本を読んでいません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Todavía no he comprado el billete (切符 / きっぷ).",
+          "segments": [
+            { "ja": "まだ", "romaji": "mada" },
+            { "ja": "<ruby>切符<rt>きっぷ</rt></ruby>を", "romaji": "kippu o" },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いませんでした。", "romaji": "kaimasen deshita." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>買<rt>か</rt></ruby>っていません。", "romaji": "katte imasen.", "correct": true },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いていません。", "romaji": "kaite imasen.", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いません。", "romaji": "kaimasen.", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>っていました。", "romaji": "katte imashita.", "correct": false }
+          ],
+          "explanation": "Con まだ nunca usamos 〜ませんでした; la estructura correcta es 買っていません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Todavía no he escrito la carta.",
+          "segments": [
+            { "ja": "もう", "romaji": "mou" },
+            { "ja": "<ruby>手紙<rt>てがみ</rt></ruby>を", "romaji": "tegami o" },
+            { "ja": "<ruby>書<rt>か</rt></ruby>いていません。", "romaji": "kaite imasen." }
+          ],
+          "error_index": 0,
+          "corrections": [
+            { "ja": "まだ", "romaji": "mada", "correct": true },
+            { "ja": "もうに", "romaji": "mou ni", "correct": false },
+            { "ja": "よく", "romaji": "yoku", "correct": false },
+            { "ja": "あまり", "romaji": "amari", "correct": false }
+          ],
+          "explanation": "«Todavía no» siempre se expresa con まだ, no con もう."
+        },
+        {
+          "type": "scramble",
+          "es": "Todavía no he ido a Kioto.",
+          "expected": [
+            { "key": "mada", "ja": "まだ", "romaji": "mada" },
+            { "key": "kyouto", "ja": "<ruby>京都<rt>きょうと</rt></ruby>へ", "romaji": "Kyouto e" },
+            { "key": "itte", "ja": "<ruby>行<rt>い</rt></ruby>って", "romaji": "itte" },
+            { "key": "imasen", "ja": "いません。", "romaji": "imasen." }
+          ],
+          "distractors": [
+            { "key": "iite", "ja": "<ruby>行<rt>い</rt></ruby>いて", "romaji": "iite" },
+            { "key": "ikimasendeshita", "ja": "<ruby>行<rt>い</rt></ruby>きませんでした。", "romaji": "ikimasen deshita." }
+          ],
+          "explanation": "まだ + 行って (excepción G1) + いません."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b10_t8",
+      "theme_title": "8. Propósito de movimiento: [Raíz verbal] + に行きます / に来ます",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Lugar]</span> <span class='color-particula'>へ / に</span> <span class='color-verbo'>[Raíz sin ます]</span> <span class='color-particula'>に</span> <span class='color-verbo'><ruby>行<rt>い</rt></ruby>きます / <ruby>来<rt>き</rt></ruby>ます / <ruby>帰<rt>かえ</rt></ruby>ります</span>",
+        "explanation": "<p>Para expresar el <b>propósito</b> con el que vas o vienes a un sitio («voy a comprar...», «vengo a estudiar...»), quitamos <b>ます</b> del verbo de la actividad y añadimos <b>に + 行きます / 来ます</b> (o <b>にいく / にくる</b> en informal):</p><p>• <ruby>買<rt>か</rt></ruby>います → <ruby>買<rt>か</rt></ruby>い<b>に<ruby>行<rt>い</rt></ruby>きます</b> (ir a comprar)<br>• <ruby>見<rt>み</rt></ruby>ます → <ruby>見<rt>み</rt></ruby><b>に<ruby>行<rt>い</rt></ruby>きます</b> (ir a ver)<br>• <ruby>食<rt>た</rt></ruby>べます → <ruby>食<rt>た</rt></ruby>べ<b>に<ruby>来<rt>き</rt></ruby>ます</b> (venir a comer)</p><p><b>Con verbos del Grupo 3 (〜します):</b> Basta usar el sustantivo de acción directamente + <b>に</b> (sin し):<br>• <ruby>日本<rt>にほん</rt></ruby>へ<ruby>日本語<rt>にほんご</rt></ruby>の<b><ruby>勉強<rt>べんきょう</rt></ruby>に<ruby>来<rt>き</rt></ruby>ました</b>。(Vine a Japón a estudiar japonés.)</p>",
+        "common_trap": "1) Nunca pongas la <b>forma diccionario</b> ni la <b>Forma TE</b> delante de に行きます (<s>買うに行きます</s> ❌ / <s>買ってに行きます</s> ❌ → <b>買いに行きます</b> ✅).<br>2) El tiempo verbal (pasado, negativo, informal) va siempre al final en <b>行きます / 来ます</b> (ej. 買いに行きました = fui a comprar).",
+        "examples": [
+          {
+            "ja": "デパートへ<ruby>傘<rt>かさ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Depaato e kasa o kai ni ikimasu.",
+            "es": "Voy a los grandes almacenes a comprar un paraguas."
+          },
+          {
+            "ja": "<ruby>友達<rt>ともだち</rt></ruby>がうちへ<ruby>遊<rt>あそ</rt></ruby>びに<ruby>来<rt>き</rt></ruby>ました。",
+            "romaji": "Tomodachi ga uchi e asobi ni kimashita.",
+            "es": "Un amigo vino a mi casa a pasar el rato / jugar."
+          },
+          {
+            "ja": "<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>りに<ruby>行<rt>い</rt></ruby>った。",
+            "romaji": "Kouen e shashin o tori ni itta.",
+            "es": "Fui al parque a sacar fotos. (Informal)"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Le cuentas a un amigo para qué vas al supermercado",
+          "a_ja": "どこへ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Doko e ikimasu ka.",
+          "a_es": "¿A dónde vas?",
+          "b_ja": "スーパーへパンを [?] に<ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Suupaa e pan o [?] ni ikimasu.",
+          "b_es": "Voy al supermercado a comprar pan.",
+          "options": [
+            { "ja": "<ruby>買<rt>か</rt></ruby>い", "romaji": "kai", "correct": true },
+            { "ja": "<ruby>買<rt>か</rt></ruby>う", "romaji": "kau", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>って", "romaji": "katte", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>います", "romaji": "kaimasu", "correct": false }
+          ],
+          "explanation": "Quitamos ます a 買います → 買い + に行きます."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando a María con qué propósito vino a Japón",
+          "a_ja": "<ruby>何<rt>なに</rt></ruby>をしに<ruby>日本<rt>にほん</rt></ruby>へ<ruby>来<rt>き</rt></ruby>ましたか。",
+          "a_romaji": "Nani o shi ni Nihon e kimashita ka.",
+          "a_es": "¿A qué viniste a Japón?",
+          "b_ja": "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>し [?] <ruby>来<rt>き</rt></ruby>ました。",
+          "b_romaji": "Nihongo o benkyou shi [?] kimashita.",
+          "b_es": "Vine a estudiar japonés.",
+          "options": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "La partícula que marca el propósito delante de 行きます / 来ます siempre es に."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+          "base_romaji": "Eiga o mimasu.",
+          "base_es": "Veo una película.",
+          "instruction": "Di «Ayer fui a ver una película»",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>に<ruby>行<rt>い</rt></ruby>きました。", "romaji": "Kinou, eiga o mi ni ikimashita.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>るに<ruby>行<rt>い</rt></ruby>きました。", "romaji": "Kinou, eiga o miru ni ikimashita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>てに<ruby>行<rt>い</rt></ruby>きました。", "romaji": "Kinou, eiga o mite ni ikimashita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ましたに<ruby>行<rt>い</rt></ruby>きました。", "romaji": "Kinou, eiga o mimashita ni ikimashita.", "correct": false }
+          ],
+          "explanation": "見ます sin ます es 見 → 見に行きました (el pasado va en 行きました)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Voy al restaurante a comer ramen.",
+          "segments": [
+            { "ja": "レストランへ", "romaji": "resutoran e" },
+            { "ja": "ラーメンを", "romaji": "raamen o" },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べるに", "romaji": "taberu ni" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べに", "romaji": "tabe ni", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べてに", "romaji": "tabete ni", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べで", "romaji": "tabe de", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べりを", "romaji": "taberi o", "correct": false }
+          ],
+          "explanation": "Delante de に行きます va la raíz sin ます: 食べます → 食べに行きます."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Tanaka vino a beber café.",
+          "segments": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは", "romaji": "Tanaka-san wa" },
+            { "ja": "コーヒーを", "romaji": "koohii o" },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みで", "romaji": "nomi de" },
+            { "ja": "<ruby>来<rt>き</rt></ruby>ました。", "romaji": "kimashita." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みに", "romaji": "nomi ni", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>むに", "romaji": "nomu ni", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>んでに", "romaji": "nonde ni", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みを", "romaji": "nomi o", "correct": false }
+          ],
+          "explanation": "La partícula de propósito es siempre に (飲みに来ました), nunca で."
+        },
+        {
+          "type": "scramble",
+          "es": "Mañana voy a la biblioteca a leer un libro.",
+          "expected": [
+            { "key": "ashita", "ja": "<ruby>明日<rt>あした</rt></ruby>、", "romaji": "ashita," },
+            { "key": "toshokan", "ja": "<ruby>図書館<rt>としょかん</rt></ruby>へ", "romaji": "toshokan e" },
+            { "key": "hon", "ja": "<ruby>本<rt>ほん</rt></ruby>を", "romaji": "hon o" },
+            { "key": "yomini", "ja": "<ruby>読<rt>よ</rt></ruby>みに", "romaji": "yomi ni" },
+            { "key": "ikimasu", "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "distractors": [
+            { "key": "yomuni", "ja": "<ruby>読<rt>よ</rt></ruby>むに", "romaji": "yomu ni" }
+          ],
+          "explanation": "読みます sin ます → 読みに行きます."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b10_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 10",
+      "items": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>飲<rt>の</rt></ruby>みます / <ruby>買<rt>か</rt></ruby>います / <ruby>来<rt>き</rt></ruby>ます",
+          "base_romaji": "nomimasu / kaimasu / kimasu",
+          "base_es": "Beber / Comprar / Venir",
+          "instruction": "Elige la serie con las tres formas negativas informales (〜ない) correctas",
+          "options": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>まない / <ruby>買<rt>か</rt></ruby>わない / <ruby>来<rt>こ</rt></ruby>ない", "romaji": "nomanai / kawanai / konai", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>まない / <ruby>買<rt>か</rt></ruby>あない / <ruby>来<rt>き</rt></ruby>ない", "romaji": "nomanai / kaanai / kinai", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みない / <ruby>買<rt>か</rt></ruby>わない / <ruby>来<rt>こ</rt></ruby>ない", "romaji": "nominai / kawanai / konai", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>まない / <ruby>買<rt>か</rt></ruby>いない / <ruby>来<rt>く</rt></ruby>ない", "romaji": "nomanai / kainai / kunai", "correct": false }
+          ],
+          "explanation": "飲む→飲まない, 買う→買わない (う→わ), 来る→来ない (konai)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Existencia con posición y ser vivo",
+          "a_ja": "<ruby>猫<rt>ねこ</rt></ruby>はどこにいますか。",
+          "a_romaji": "Neko wa doko ni imasu ka.",
+          "a_es": "¿Dónde está el gato?",
+          "b_ja": "<ruby>車<rt>くるま</rt></ruby>の [?] にいます。",
+          "b_romaji": "Kuruma no [?] ni imasu.",
+          "b_es": "Está detrás del coche.",
+          "options": [
+            { "ja": "<ruby>後<rt>うし</rt></ruby>ろ", "romaji": "ushiro", "correct": true },
+            { "ja": "<ruby>中<rt>なか</rt></ruby>", "romaji": "naka", "correct": false },
+            { "ja": "<ruby>前<rt>まえ</rt></ruby>", "romaji": "mae", "correct": false },
+            { "ja": "<ruby>上<rt>うえ</rt></ruby>", "romaji": "ue", "correct": false }
+          ],
+          "explanation": "車の後ろにいます = «Está detrás del coche»."
+        },
+        {
+          "type": "dialogue",
+          "context": "Respondiendo «todavía no» a una pregunta con もう",
+          "a_ja": "もう<ruby>晩<rt>ばん</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べましたか。",
+          "a_romaji": "Mou bangohan o tabemashita ka.",
+          "a_es": "¿Ya has cenado?",
+          "b_ja": "いいえ、まだ [?]。",
+          "b_romaji": "Iie, mada [?].",
+          "b_es": "No, todavía no he cenado.",
+          "options": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べていません", "romaji": "tabete imasen", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べませんでした", "romaji": "tabemasen deshita", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べません", "romaji": "tabemasen", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べていました", "romaji": "tabete imashita", "correct": false }
+          ],
+          "explanation": "Con まだ («todavía no») la forma obligatoria es 〜ていません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "No compré nada en el supermercado.",
+          "segments": [
+            { "ja": "スーパーで", "romaji": "suupaa de" },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>もを", "romaji": "nanimo o" },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いませんでした。", "romaji": "kaimasen deshita." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>何<rt>なに</rt></ruby>も", "romaji": "nanimo", "correct": true },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>かを", "romaji": "nanika o", "correct": false },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>もが", "romaji": "nanimo ga", "correct": false },
+            { "ja": "<ruby>何<rt>なに</rt></ruby>を", "romaji": "nani o", "correct": false }
+          ],
+          "explanation": "何も absorbe y elimina la partícula を: 何も買いませんでした."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Este es el café que preparó el Sr. Tanaka.",
+          "segments": [
+            { "ja": "これは", "romaji": "kore wa" },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは", "romaji": "Tanaka-san wa" },
+            { "ja": "<ruby>作<rt>つく</rt></ruby>った", "romaji": "tsukutta" },
+            { "ja": "コーヒーです。", "romaji": "koohii desu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんが", "romaji": "Tanaka-san ga", "correct": true },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんを", "romaji": "Tanaka-san o", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんに", "romaji": "Tanaka-san ni", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんで", "romaji": "Tanaka-san de", "correct": false }
+          ],
+          "explanation": "Dentro de una oración que modifica a un sustantivo, el sujeto lleva が (nunca は)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Fui al parque a sacar fotos.",
+          "segments": [
+            { "ja": "<ruby>公園<rt>こうえん</rt></ruby>へ", "romaji": "kouen e" },
+            { "ja": "<ruby>写真<rt>しゃしん</rt></ruby>を", "romaji": "shashin o" },
+            { "ja": "<ruby>撮<rt>と</rt></ruby>るに", "romaji": "toru ni" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きました。", "romaji": "ikimashita." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>撮<rt>と</rt></ruby>りに", "romaji": "tori ni", "correct": true },
+            { "ja": "<ruby>撮<rt>と</rt></ruby>ってに", "romaji": "totte ni", "correct": false },
+            { "ja": "<ruby>撮<rt>と</rt></ruby>りで", "romaji": "tori de", "correct": false },
+            { "ja": "<ruby>撮<rt>と</rt></ruby>りましたに", "romaji": "torimashita ni", "correct": false }
+          ],
+          "explanation": "Con に行きます se usa la raíz sin ます: 撮ります → 撮りに行きました."
+        },
+        {
+          "type": "scramble",
+          "es": "¿Quién vino ayer a ver la película?",
+          "expected": [
+            { "key": "kinou", "ja": "<ruby>昨日<rt>きのう</rt></ruby>、", "romaji": "kinou," },
+            { "key": "dare", "ja": "<ruby>誰<rt>だれ</rt></ruby>が", "romaji": "dare ga" },
+            { "key": "eiga", "ja": "<ruby>映画<rt>えいが</rt></ruby>を", "romaji": "eiga o" },
+            { "key": "mini", "ja": "<ruby>見<rt>み</rt></ruby>に", "romaji": "mi ni" },
+            { "key": "kimashitaka", "ja": "<ruby>来<rt>き</rt></ruby>ましたか。", "romaji": "kimashita ka." }
+          ],
+          "distractors": [
+            { "key": "darewa", "ja": "<ruby>誰<rt>だれ</rt></ruby>は", "romaji": "dare wa" },
+            { "key": "miruni", "ja": "<ruby>見<rt>み</rt></ruby>るに", "romaji": "miru ni" }
+          ],
+          "explanation": "誰が (interrogativo sujeto con が) + 見に来ましたか (propósito de movimiento)."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>は<ruby>駅<rt>えき</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にあるデパートへ<ruby>新<rt>あたら</rt></ruby>しいかばんを<ruby>買<rt>か</rt></ruby>いに<ruby>行<rt>い</rt></ruby>きました。でも、いいかばんがなかったので、<ruby>何<rt>なに</rt></ruby>も<ruby>買<rt>か</rt></ruby>いませんでした。そのデパートの<ruby>隣<rt>となり</rt></ruby>に<ruby>静<rt>しず</rt></ruby>かなレストランがあります。そこで<ruby>友達<rt>ともだち</rt></ruby>とコーヒーを<ruby>飲<rt>の</rt></ruby>みました。マリアさんが<ruby>書<rt>か</rt></ruby>いた<ruby>手紙<rt>てがみ</rt></ruby>はまだ<ruby>読<rt>よ</rt></ruby>んでいません。",
+          "romaji_support": "Kinou, watashi wa eki no mae ni aru depaato e atarashii kaban o kai ni ikimashita. Demo, ii kaban ga nakatta node, nanimo kaimasen deshita. Sono depaato no tonari ni shizuka na resutoran ga arimasu. Soko de tomodachi to koohii o nomimashita. Maria-san ga kaita tegami wa mada yonde imasen.",
+          "es_support": "Ayer fui a los grandes almacenes que están delante de la estación a comprar un bolso nuevo. Pero como no había un buen bolso, no compré nada. Al lado de esos grandes almacenes hay un restaurante tranquilo. Allí bebí café con un amigo. Todavía no he leído la carta que escribió María.",
+          "questions": [
+            {
+              "question": "¿Dónde están los grandes almacenes a los que fue ayer?",
+              "options": [
+                "Detrás de la estación",
+                "Delante de la estación",
+                "Dentro de la estación"
+              ],
+              "expected": "Delante de la estación"
+            },
+            {
+              "question": "¿Qué compró el narrador en los grandes almacenes?",
+              "options": [
+                "Un bolso nuevo",
+                "Café y un bolso",
+                "Nada"
+              ],
+              "expected": "Nada"
+            },
+            {
+              "question": "¿Ha leído ya la carta que escribió María?",
+              "options": [
+                "Sí, la leyó en el restaurante",
+                "No, todavía no la ha leído",
+                "No se menciona"
+              ],
+              "expected": "No, todavía no la ha leído"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

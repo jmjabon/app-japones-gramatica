@@ -1,0 +1,1244 @@
+{
+  "block_id": "n5_b9",
+  "block_title": "Bloque 9: La Forma TE (Acciones, Permisos y Estados)",
+  "themes": [
+    {
+      "theme_id": "n5_b9_t1",
+      "theme_title": "1. Conjugación de la Forma TE (〜て / 〜で)",
+      "theory": {
+        "formula": "<span class='color-verbo'>G2: -る → て</span> | <span class='color-verbo'>G3: する→して・<ruby>来<rt>く</rt></ruby>る→<ruby>来<rt>き</rt></ruby>て</span> | <span class='color-verbo'>G1: って・んで・いて・いで・して</span>",
+        "explanation": "<p>La <b>Forma TE</b> es el conector más importante del japonés. No tiene tiempo por sí sola, pero sirve de base para pedir favores, expresar gerundios, permisos, prohibiciones y encadenar frases:</p><p>• <b>Grupo 2 (Ichidan):</b> Quita <b>る</b> y añade <b>て</b> (<ruby>食<rt>た</rt></ruby>べる → <b><ruby>食<rt>た</rt></ruby>べて</b>, <ruby>見<rt>み</rt></ruby>る → <b><ruby>見<rt>み</rt></ruby>て</b>).<br>• <b>Grupo 3 (Irregulares):</b> する → <b>して</b> | <ruby>来<rt>く</rt></ruby>る → <b><ruby>来<rt>き</rt></ruby>て (kite)</b>.</p><p>• <b>Grupo 1 (Godan) — según la última sílaba en forma diccionario:</b><br>  - <b>う・つ・る → って</b> (<ruby>買<rt>か</rt></ruby>う→<ruby>買<rt>か</rt></ruby>って, <ruby>待<rt>ま</rt></ruby>つ→<ruby>待<rt>ま</rt></ruby>って, <ruby>帰<rt>かえ</rt></ruby>る→<ruby>帰<rt>かえ</rt></ruby>って)<br>  - <b>む・ぶ・ぬ → んで</b> (<ruby>飲<rt>の</rt></ruby>む→<ruby>飲<rt>の</rt></ruby>んで, <ruby>読<rt>よ</rt></ruby>む→<ruby>読<rt>よ</rt></ruby>んで, <ruby>遊<rt>あそ</rt></ruby>ぶ→<ruby>遊<rt>あそ</rt></ruby>んで)<br>  - <b>く → いて</b> (<ruby>書<rt>か</rt></ruby>く→<ruby>書<rt>か</rt></ruby>いて, <ruby>聞<rt>き</rt></ruby>く→<ruby>聞<rt>き</rt></ruby>いて)<br>  - <b>ぐ → いで</b> (<ruby>泳<rt>およ</rt></ruby>ぐ→<ruby>泳<rt>およ</rt></ruby>いで)<br>  - <b>す → して</b> (<ruby>話<rt>はな</rt></ruby>す→<ruby>話<rt>はな</rt></ruby>して)</p>",
+        "common_trap": "<b>¡La única excepción del Grupo 1!</b> El verbo <b><ruby>行<rt>い</rt></ruby>く</b> (ir) termina en く, pero NO hace <s>行いて</s>; siempre se conjuga <b><ruby>行<rt>い</rt></ruby>って (itte)</b>. Recuerda también que <b><ruby>帰<rt>かえ</rt></ruby>る</b> y <b><ruby>入<rt>はい</rt></ruby>る</b> son Grupo 1 (帰って / 入って).",
+        "examples": [
+          {
+            "ja": "<ruby>食<rt>た</rt></ruby>べる → <ruby>食<rt>た</rt></ruby>べて / <ruby>見<rt>み</rt></ruby>る → <ruby>見<rt>み</rt></ruby>て",
+            "romaji": "taberu → tabete / miru → mite",
+            "es": "Grupo 2: quitar る y añadir て."
+          },
+          {
+            "ja": "<ruby>飲<rt>の</rt></ruby>む → <ruby>飲<rt>の</rt></ruby>んで / <ruby>書<rt>か</rt></ruby>く → <ruby>書<rt>か</rt></ruby>いて",
+            "romaji": "nomu → nonde / kaku → kaite",
+            "es": "Grupo 1: む→んで, く→いて."
+          },
+          {
+            "ja": "<ruby>行<rt>い</rt></ruby>く → <ruby>行<rt>い</rt></ruby>って / <ruby>来<rt>く</rt></ruby>る → <ruby>来<rt>き</rt></ruby>て",
+            "romaji": "iku → itte / kuru → kite",
+            "es": "Excepción de G1 (行って) e irregular de G3 (来て)."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>飲<rt>の</rt></ruby>む",
+          "base_romaji": "nomu (Grupo 1)",
+          "base_es": "Beber",
+          "instruction": "Conjuga en Forma TE",
+          "options": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>んで", "romaji": "nonde", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>って", "romaji": "notte", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>いて", "romaji": "noite", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みて", "romaji": "nomite", "correct": false }
+          ],
+          "explanation": "Los verbos del Grupo 1 terminados en む・ぶ・ぬ cambian a んで: 飲む → 飲んで."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>買<rt>か</rt></ruby>う",
+          "base_romaji": "kau (Grupo 1)",
+          "base_es": "Comprar",
+          "instruction": "Conjuga en Forma TE",
+          "options": [
+            { "ja": "<ruby>買<rt>か</rt></ruby>って", "romaji": "katte", "correct": true },
+            { "ja": "<ruby>買<rt>か</rt></ruby>いて", "romaji": "kaite", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>んで", "romaji": "kande", "correct": false },
+            { "ja": "<ruby>買<rt>か</rt></ruby>うて", "romaji": "kaute", "correct": false }
+          ],
+          "explanation": "Los verbos terminados en う・つ・る (Grupo 1) cambian a って: 買う → 買って."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>書<rt>か</rt></ruby>く",
+          "base_romaji": "kaku (Grupo 1)",
+          "base_es": "Escribir",
+          "instruction": "Conjuga en Forma TE",
+          "options": [
+            { "ja": "<ruby>書<rt>か</rt></ruby>いて", "romaji": "kaite", "correct": true },
+            { "ja": "<ruby>書<rt>か</rt></ruby>って", "romaji": "katte", "correct": false },
+            { "ja": "<ruby>書<rt>か</rt></ruby>いで", "romaji": "kaide", "correct": false },
+            { "ja": "<ruby>書<rt>か</rt></ruby>きて", "romaji": "kakite", "correct": false }
+          ],
+          "explanation": "En el Grupo 1, く cambia a いて (sin dakuten): 書く → 書いて."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>行<rt>い</rt></ruby>く",
+          "base_romaji": "iku (Excepción Grupo 1)",
+          "base_es": "Ir",
+          "instruction": "¡Cuidado con la excepción! Conjuga 行く en Forma TE",
+          "options": [
+            { "ja": "<ruby>行<rt>い</rt></ruby>って", "romaji": "itte", "correct": true },
+            { "ja": "<ruby>行<rt>い</rt></ruby>いて", "romaji": "iite", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>んで", "romaji": "inde", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きて", "romaji": "ikite", "correct": false }
+          ],
+          "explanation": "行く es la única excepción de く en Grupo 1: siempre hace 行って (itte)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>泳<rt>およ</rt></ruby>ぐ",
+          "base_romaji": "oyogu (Grupo 1)",
+          "base_es": "Nadar",
+          "instruction": "Conjuga en Forma TE (fíjate en el dakuten de ぐ)",
+          "options": [
+            { "ja": "<ruby>泳<rt>およ</rt></ruby>いで", "romaji": "oyoide", "correct": true },
+            { "ja": "<ruby>泳<rt>およ</rt></ruby>いて", "romaji": "oyoite", "correct": false },
+            { "ja": "<ruby>泳<rt>およ</rt></ruby>んで", "romaji": "oyonde", "correct": false },
+            { "ja": "<ruby>泳<rt>およ</rt></ruby>って", "romaji": "oyotte", "correct": false }
+          ],
+          "explanation": "ぐ conserva la sonoridad (dakuten) y cambia a いで: 泳ぐ → 泳いで."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>話<rt>はな</rt></ruby>す",
+          "base_romaji": "hanasu (Grupo 1)",
+          "base_es": "Hablar",
+          "instruction": "Conjuga en Forma TE",
+          "options": [
+            { "ja": "<ruby>話<rt>はな</rt></ruby>して", "romaji": "hanashite", "correct": true },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>って", "romaji": "hanatte", "correct": false },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>いて", "romaji": "hanaite", "correct": false },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>んで", "romaji": "hanande", "correct": false }
+          ],
+          "explanation": "En el Grupo 1, す cambia a して: 話す → 話して."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "En esta lista de Formas TE, una está mal conjugada (fíjate en 帰る, que es Grupo 1).",
+          "segments": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べて", "romaji": "tabete" },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>て", "romaji": "kaete" },
+            { "ja": "<ruby>来<rt>き</rt></ruby>て", "romaji": "kite" },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んで", "romaji": "yonde" }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>って", "romaji": "kaette", "correct": true },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>いて", "romaji": "kaeite", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>んで", "romaji": "kaende", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>りて", "romaji": "kaerite", "correct": false }
+          ],
+          "explanation": "帰る (volver) es Grupo 1 (falso Ichidan), así que る cambia a って: 帰って."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Encuentra y corrige la Forma TE incorrecta en esta lista.",
+          "segments": [
+            { "ja": "<ruby>見<rt>み</rt></ruby>て", "romaji": "mite" },
+            { "ja": "<ruby>待<rt>ま</rt></ruby>って", "romaji": "matte" },
+            { "ja": "<ruby>来<rt>く</rt></ruby>て", "romaji": "kute" },
+            { "ja": "<ruby>聞<rt>き</rt></ruby>いて", "romaji": "kiite" }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>来<rt>き</rt></ruby>て", "romaji": "kite", "correct": true },
+            { "ja": "<ruby>来<rt>く</rt></ruby>って", "romaji": "kutte", "correct": false },
+            { "ja": "<ruby>来<rt>こ</rt></ruby>て", "romaji": "kote", "correct": false },
+            { "ja": "<ruby>来<rt>き</rt></ruby>んで", "romaji": "kinde", "correct": false }
+          ],
+          "explanation": "来る (Grupo 3) cambia de lectura a き delante de て: 来て (kite)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b9_t2",
+      "theme_title": "2. Acciones en curso y estados: 〜ている / 〜ています",
+      "theory": {
+        "formula": "<span class='color-verbo'>[V-Forma TE]</span> + <span class='color-verbo'>います / いません / いました</span>",
+        "explanation": "<p>Unir la <b>Forma TE + いる (います en formal)</b> tiene dos usos clave en N5:</p><p>1. <b>Acción en curso ahora mismo (gerundio «estar + -ando/-iendo»):</b><br>• <ruby>今<rt>いま</rt></ruby>、<ruby>本<rt>ほん</rt></ruby>を<b><ruby>読<rt>よ</rt></ruby>んでいます</b>。(Ahora estoy leyendo un libro.)</p><p>2. <b>Estado resultante o hábito continuo:</b> Situaciones que empezaron y siguen vigentes (vivir en un sitio, estar casado, trabajar en una empresa, conocer algo):<br>• <ruby>東京<rt>とうきょう</rt></ruby>に<b><ruby>住<rt>す</rt></ruby>んでいます</b>。(Vivo / estoy viviendo en Tokio.)<br>• <ruby>毎日<rt>まいにち</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しています。(Estoy estudiando japonés todos los días.)</p><p><b>Negación y pasado:</b> Se conjuga sobre います (Grupo 2): <b>〜ていません</b> (no está haciendo) / <b>〜ていました</b> (estaba haciendo).</p>",
+        "common_trap": "1) Nunca uses <b>あります</b> en lugar de <b>います</b> (<s>食べています</s> ✅ vs <s>食べてあります</s> ❌ para gerundio).<br>2) En <b><ruby>住<rt>す</rt></ruby>んでいます</b> (vivir en), el lugar lleva la partícula <b>に</b> (東京に住んでいます), no で.",
+        "examples": [
+          {
+            "ja": "<ruby>今<rt>いま</rt></ruby>、コーヒーを<ruby>飲<rt>の</rt></ruby>んでいます。",
+            "romaji": "Ima, koohii o nonde imasu.",
+            "es": "Ahora estoy bebiendo café."
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。",
+            "romaji": "Tanaka-san wa Toukyou ni sunde imasu.",
+            "es": "El Sr. Tanaka vive en Tokio."
+          },
+          {
+            "ja": "<ruby>今<rt>いま</rt></ruby>、テレビを<ruby>見<rt>み</rt></ruby>ていません。",
+            "romaji": "Ima, terebi o mite imasen.",
+            "es": "Ahora no estoy viendo la televisión."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Llamas a un amigo y le preguntas qué está haciendo en este momento",
+          "a_ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>何<rt>なに</rt></ruby>をしていますか。",
+          "a_romaji": "Ima, nani o shite imasu ka.",
+          "a_es": "¿Qué estás haciendo ahora?",
+          "b_ja": "<ruby>日本語<rt>にほんご</rt></ruby>を [?]。",
+          "b_romaji": "Nihongo o [?].",
+          "b_es": "Estoy estudiando japonés.",
+          "options": [
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しています", "romaji": "benkyou shite imasu", "correct": true },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>します", "romaji": "benkyou shimasu", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>してあります", "romaji": "benkyou shite arimasu", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>すています", "romaji": "benkyou sutemasu", "correct": false }
+          ],
+          "explanation": "Para una acción en desarrollo ahora mismo (今), usamos Forma TE + います: 勉強しています."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando en qué ciudad vive actualmente María (estado continuo)",
+          "a_ja": "マリアさんはどこに<ruby>住<rt>す</rt></ruby>んでいますか。",
+          "a_romaji": "Maria-san wa doko ni sunde imasu ka.",
+          "a_es": "¿Dónde vive María?",
+          "b_ja": "<ruby>京都<rt>きょうと</rt></ruby>に [?]。",
+          "b_romaji": "Kyouto ni [?].",
+          "b_es": "Vive en Kioto.",
+          "options": [
+            { "ja": "<ruby>住<rt>す</rt></ruby>んでいます", "romaji": "sunde imasu", "correct": true },
+            { "ja": "<ruby>住<rt>す</rt></ruby>みます", "romaji": "sumimasu", "correct": false },
+            { "ja": "<ruby>住<rt>す</rt></ruby>っています", "romaji": "sutte imasu", "correct": false },
+            { "ja": "<ruby>住<rt>す</rt></ruby>んでいますです", "romaji": "sunde imasu desu", "correct": false }
+          ],
+          "explanation": "住む (む→んで) + います expresa el estado continuo de residir en un lugar."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きます。",
+          "base_romaji": "Tanaka-san wa tegami o kakimasu.",
+          "base_es": "El Sr. Tanaka escribe una carta.",
+          "instruction": "Cámbiala a gerundio («Ahora está escribiendo una carta»)",
+          "options": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>今<rt>いま</rt></ruby>、<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いています。", "romaji": "Tanaka-san wa ima, tegami o kaite imasu.", "correct": true },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>今<rt>いま</rt></ruby>、<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>っています。", "romaji": "Tanaka-san wa ima, tegami o katte imasu.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>今<rt>いま</rt></ruby>、<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>きいます。", "romaji": "Tanaka-san wa ima, tegami o kaki imasu.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>今<rt>いま</rt></ruby>、<ruby>手紙<rt>てがみ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いでいます。", "romaji": "Tanaka-san wa ima, tegami o kaide imasu.", "correct": false }
+          ],
+          "explanation": "書く (く→いて) + います = 書いています."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っています。",
+          "base_romaji": "Ima, ame ga futte imasu.",
+          "base_es": "Ahora está lloviendo.",
+          "instruction": "Pásala a negativa («Ahora no está lloviendo»)",
+          "options": [
+            { "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っていません。", "romaji": "Ima, ame ga futte imasen.", "correct": true },
+            { "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>りません。", "romaji": "Ima, ame ga furimasen.", "correct": false },
+            { "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ってじゃないです。", "romaji": "Ima, ame ga futte janai desu.", "correct": false },
+            { "ja": "<ruby>今<rt>いま</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>ってありません。", "romaji": "Ima, ame ga futte arimasen.", "correct": false }
+          ],
+          "explanation": "La negación de 〜ています siempre es 〜ていません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Ahora estoy escuchando música.",
+          "segments": [
+            { "ja": "<ruby>今<rt>いま</rt></ruby>、", "romaji": "ima," },
+            { "ja": "<ruby>音楽<rt>おんがく</rt></ruby>を", "romaji": "ongaku o" },
+            { "ja": "<ruby>聞<rt>き</rt></ruby>いて", "romaji": "kiite" },
+            { "ja": "あります。", "romaji": "arimasu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "います。", "romaji": "imasu.", "correct": true },
+            { "ja": "です。", "romaji": "desu.", "correct": false },
+            { "ja": "します。", "romaji": "shimasu.", "correct": false },
+            { "ja": "ください。", "romaji": "kudasai.", "correct": false }
+          ],
+          "explanation": "El gerundio siempre se forma con Forma TE + います (聞いていま す)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Yamada está comiendo pan en el restaurante.",
+          "segments": [
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは", "romaji": "Yamada-san wa" },
+            { "ja": "レストランで", "romaji": "resutoran de" },
+            { "ja": "パンを", "romaji": "pan o" },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べっています。", "romaji": "tabette imasu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べています。", "romaji": "tabete imasu.", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べんでいます。", "romaji": "tabende imasu.", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べります。", "romaji": "taberimasu.", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べてあります。", "romaji": "tabete arimasu.", "correct": false }
+          ],
+          "explanation": "食べる es Grupo 2 (Ichidan): no lleva doble consonante (っ), es simplemente 食べています."
+        },
+        {
+          "type": "scramble",
+          "es": "Ahora estoy leyendo un libro en la biblioteca.",
+          "expected": [
+            { "key": "ima", "ja": "<ruby>今<rt>いま</rt></ruby>、", "romaji": "ima," },
+            { "key": "toshokan", "ja": "<ruby>図書館<rt>としょかん</rt></ruby>で", "romaji": "toshokan de" },
+            { "key": "hon", "ja": "<ruby>本<rt>ほん</rt></ruby>を", "romaji": "hon o" },
+            { "key": "yonde", "ja": "<ruby>読<rt>よ</rt></ruby>んで", "romaji": "yonde" },
+            { "key": "imasu", "ja": "います。", "romaji": "imasu." }
+          ],
+          "distractors": [
+            { "key": "yotte", "ja": "<ruby>読<rt>よ</rt></ruby>って", "romaji": "yotte" },
+            { "key": "arimasu", "ja": "あります。", "romaji": "arimasu." }
+          ],
+          "explanation": "読む (む→んで) + います: 読んでいます."
+        },
+        {
+          "type": "scramble",
+          "es": "Ayer por la noche estaba viendo una película en casa.",
+          "expected": [
+            { "key": "kinou", "ja": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>、", "romaji": "kinou no yoru," },
+            { "key": "uchi", "ja": "うちで", "romaji": "uchi de" },
+            { "key": "eiga", "ja": "<ruby>映画<rt>えいが</rt></ruby>を", "romaji": "eiga o" },
+            { "key": "mite", "ja": "<ruby>見<rt>み</rt></ruby>て", "romaji": "mite" },
+            { "key": "imashita", "ja": "いました。", "romaji": "imashita." }
+          ],
+          "distractors": [
+            { "key": "imasu", "ja": "います。", "romaji": "imasu." }
+          ],
+          "explanation": "Pasado continuo («estaba viendo»): Forma TE + いました."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b9_t3",
+      "theme_title": "3. Peticiones educadas: 〜てください",
+      "theory": {
+        "formula": "<span class='color-verbo'>[V-Forma TE]</span> + <span class='color-verbo'>ください</span>",
+        "explanation": "<p>Añadir <b>ください (kudasai)</b> después de un verbo en <b>Forma TE</b> sirve para hacer una petición amable, dar una instrucción educada o invitar a alguien a hacer algo («Por favor, haz [X]»):</p><p>• ちょっと<b><ruby>待<rt>ま</rt></ruby>ってください</b>。(Por favor, espere un momento.)<br>• ここに<ruby>名前<rt>なまえ</rt></ruby>を<b><ruby>書<rt>か</rt></ruby>いてください</b>。(Por favor, escriba su nombre aquí.)<br>• どうぞ、<b><ruby>食<rt>た</rt></ruby>べてください</b>。(Por favor, coma / sírvase.)</p><p><i>Matiz:</i> Aunque en español traduzcamos «por favor», en Japón <b>〜てください</b> se usa con compañeros, clientes o instrucciones, pero no para dar órdenes a un superior jerárquico.</p>",
+        "common_trap": "1) Nunca pongas <b>を</b> entre el verbo en Forma TE y ください (<s>待ってをください</s> ❌ → <b>待ってください</b> ✅). El <b>を</b> solo se usa con sustantivos (水をください = «agua, por favor»).<br>2) No uses la forma diccionario ni ます delante de ください (<s>読みますください</s> ❌ → <b>読んでください</b> ✅).",
+        "examples": [
+          {
+            "ja": "ちょっと<ruby>待<rt>ま</rt></ruby>ってください。",
+            "romaji": "Chotto matte kudasai.",
+            "es": "Por favor, espere un momento."
+          },
+          {
+            "ja": "ゆっくり<ruby>話<rt>はな</rt></ruby>してください。",
+            "romaji": "Yukkuri hanashite kudasai.",
+            "es": "Por favor, hable despacio."
+          },
+          {
+            "ja": "この<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでください。",
+            "romaji": "Kono hon o yonde kudasai.",
+            "es": "Por favor, lea este libro."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Alguien te habla demasiado rápido en japonés y le pides que hable despacio",
+          "a_ja": "すみません、もう<ruby>一度<rt>いちど</rt></ruby>ゆっくり [?]。",
+          "a_romaji": "Sumimasen, mou ichido yukkuri [?].",
+          "a_es": "Disculpe, hable despacio una vez más, por favor.",
+          "b_ja": "はい、わかりました。",
+          "b_romaji": "Hai, wakarimashita.",
+          "b_es": "Sí, entendido.",
+          "options": [
+            { "ja": "<ruby>話<rt>はな</rt></ruby>してください", "romaji": "hanashite kudasai", "correct": true },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>しますください", "romaji": "hanashimasu kudasai", "correct": false },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>ってください", "romaji": "hanatte kudasai", "correct": false },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>してをください", "romaji": "hanashite o kudasai", "correct": false }
+          ],
+          "explanation": "話す (す→して) + ください = 話してください."
+        },
+        {
+          "type": "dialogue",
+          "context": "En recepción te piden que escribas tu nombre en un formulario",
+          "a_ja": "ここに<ruby>名前<rt>なまえ</rt></ruby>を [?]。",
+          "a_romaji": "Koko ni namae o [?].",
+          "a_es": "Por favor, escriba su nombre aquí.",
+          "b_ja": "はい、ペンで<ruby>書<rt>か</rt></ruby>きます。",
+          "b_romaji": "Hai, pen de kakimasu.",
+          "b_es": "Sí, lo escribo con bolígrafo.",
+          "options": [
+            { "ja": "<ruby>書<rt>か</rt></ruby>いてください", "romaji": "kaite kudasai", "correct": true },
+            { "ja": "<ruby>書<rt>か</rt></ruby>ってください", "romaji": "katte kudasai", "correct": false },
+            { "ja": "<ruby>書<rt>か</rt></ruby>いでください", "romaji": "kaide kudasai", "correct": false },
+            { "ja": "<ruby>書<rt>か</rt></ruby>くください", "romaji": "kaku kudasai", "correct": false }
+          ],
+          "explanation": "書く (く→いて) + ください = 書いてください."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ります。",
+          "base_romaji": "Shashin o torimasu.",
+          "base_es": "Saco una foto.",
+          "instruction": "Transfórmala en petición educada («Por favor, saque una foto»)",
+          "options": [
+            { "ja": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってください。", "romaji": "Shashin o totte kudasai.", "correct": true },
+            { "ja": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>てください。", "romaji": "Shashin o tote kudasai.", "correct": false },
+            { "ja": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>んでください。", "romaji": "Shashin o tonde kudasai.", "correct": false },
+            { "ja": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>りますください。", "romaji": "Shashin o torimasu kudasai.", "correct": false }
+          ],
+          "explanation": "撮る (toru) es Grupo 1 (termina en -oru): る cambia a って → 撮ってください."
+        },
+        {
+          "type": "transform",
+          "base_ja": "ここに<ruby>座<rt>すわ</rt></ruby>ります。",
+          "base_romaji": "Koko ni suwarimasu.",
+          "base_es": "Me siento aquí.",
+          "instruction": "Invita a alguien a sentarse («Por favor, siéntese aquí»)",
+          "options": [
+            { "ja": "ここに<ruby>座<rt>すわ</rt></ruby>ってください。", "romaji": "Koko ni suwatte kudasai.", "correct": true },
+            { "ja": "ここに<ruby>座<rt>すわ</rt></ruby>てください。", "romaji": "Koko ni suwate kudasai.", "correct": false },
+            { "ja": "ここに<ruby>座<rt>すわ</rt></ruby>いてください。", "romaji": "Koko ni suwaite kudasai.", "correct": false },
+            { "ja": "ここに<ruby>座<rt>すわ</rt></ruby>りますください。", "romaji": "Koko ni suwarimasu kudasai.", "correct": false }
+          ],
+          "explanation": "座る (suwaru, Grupo 1) hace 座って + ください."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Por favor, mire este libro.",
+          "segments": [
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>を", "romaji": "kono hon o" },
+            { "ja": "<ruby>見<rt>み</rt></ruby>って", "romaji": "mitte" },
+            { "ja": "ください。", "romaji": "kudasai." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>見<rt>み</rt></ruby>て", "romaji": "mite", "correct": true },
+            { "ja": "<ruby>見<rt>み</rt></ruby>んで", "romaji": "minde", "correct": false },
+            { "ja": "<ruby>見<rt>み</rt></ruby>ます", "romaji": "mimasu", "correct": false },
+            { "ja": "<ruby>見<rt>み</rt></ruby>る", "romaji": "miru", "correct": false }
+          ],
+          "explanation": "見る es Grupo 2 (Ichidan): se quita る y se añade て directamente (見てください)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Por favor, beba este té verde.",
+          "segments": [
+            { "ja": "このお<ruby>茶<rt>ちゃ</rt></ruby>を", "romaji": "kono ocha o" },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>んでを", "romaji": "nonde o" },
+            { "ja": "ください。", "romaji": "kudasai." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>んで", "romaji": "nonde", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>って", "romaji": "notte", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みます", "romaji": "nomimasu", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>み", "romaji": "nomi", "correct": false }
+          ],
+          "explanation": "Entre la Forma TE y ください jamás se coloca la partícula を."
+        },
+        {
+          "type": "scramble",
+          "es": "Por favor, venga aquí mañana.",
+          "expected": [
+            { "key": "ashita", "ja": "<ruby>明日<rt>あした</rt></ruby>、", "romaji": "ashita," },
+            { "key": "koko", "ja": "ここへ", "romaji": "koko e" },
+            { "key": "kite", "ja": "<ruby>来<rt>き</rt></ruby>て", "romaji": "kite" },
+            { "key": "kudasai", "ja": "ください。", "romaji": "kudasai." }
+          ],
+          "distractors": [
+            { "key": "kute", "ja": "<ruby>来<rt>く</rt></ruby>て", "romaji": "kute" },
+            { "key": "ni", "ja": "に", "romaji": "ni" }
+          ],
+          "explanation": "来る (Grupo 3) → 来て + ください (明日 sin に)."
+        },
+        {
+          "type": "scramble",
+          "es": "Por favor, escuche esta música.",
+          "expected": [
+            { "key": "kono", "ja": "この", "romaji": "kono" },
+            { "key": "ongaku", "ja": "<ruby>音楽<rt>おんがく</rt></ruby>を", "romaji": "ongaku o" },
+            { "key": "kiite", "ja": "<ruby>聞<rt>き</rt></ruby>いて", "romaji": "kiite" },
+            { "key": "kudasai", "ja": "ください。", "romaji": "kudasai." }
+          ],
+          "distractors": [
+            { "key": "kore", "ja": "これ", "romaji": "kore" },
+            { "key": "kitte", "ja": "<ruby>聞<rt>き</rt></ruby>って", "romaji": "kitte" }
+          ],
+          "explanation": "この音楽 (determinante + sustantivo) + 聞いて (く→いて) + ください."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b9_t4",
+      "theme_title": "4. Pedir y dar permiso: 〜てもいいです(か)",
+      "theory": {
+        "formula": "<span class='color-verbo'>[V-Forma TE]</span> + <span class='color-particula'>も</span> <span class='color-verbo'>いいです(か)</span>",
+        "explanation": "<p>La estructura <b>〜てもいいです</b> (literalmente: «incluso si haces X, está bien») sirve para <b>dar permiso</b> («puedes hacer X») y, con <b>か</b> al final, para <b>pedir permiso</b> («¿puedo hacer X?»):</p><p>• <b>Pedir permiso:</b> ここで<ruby>写真<rt>しゃしん</rt></ruby>を<b><ruby>撮<rt>と</rt></ruby>ってもいいですか</b>。(¿Puedo sacar fotos aquí?)<br>• <b>Dar permiso:</b> はい、<b>いいですよ</b> / はい、<b><ruby>撮<rt>と</rt></ruby>ってもいいですよ</b>。(Sí, puedes / está bien.)</p><p><b>¡Atención a los verbos en 〜で!</b> Si la Forma TE termina en <b>で</b> (como 飲んで, 読んで, 泳いで), simplemente añadimos <b>もいいですか</b> → <b><ruby>飲<rt>の</rt></ruby>んでもいいですか</b> (¿puedo beber?).</p>",
+        "common_trap": "1) No cambies <b>も</b> por <b>は</b> ni <b>が</b> (<s>撮ってはいいですか</s> ❌ → <b>撮ってもいいですか</b> ✅).<br>2) Con verbos que hacen <b>んで / いで</b>, no quites el dakuten al añadir もいいです (<s>飲んてもいいですか</s> ❌ → <b>飲んでもいいですか</b> ✅).",
+        "examples": [
+          {
+            "ja": "ここに<ruby>座<rt>すわ</rt></ruby>ってもいいですか。",
+            "romaji": "Koko ni suwatte mo ii desu ka.",
+            "es": "¿Puedo sentarme aquí?"
+          },
+          {
+            "ja": "このペンを<ruby>使<rt>つか</rt></ruby>ってもいいですか。",
+            "romaji": "Kono pen o tsukatte mo ii desu ka.",
+            "es": "¿Puedo usar este bolígrafo?"
+          },
+          {
+            "ja": "ここでコーヒーを<ruby>飲<rt>の</rt></ruby>んでもいいですよ。",
+            "romaji": "Koko de koohii o nonde mo ii desu yo.",
+            "es": "Puedes beber café aquí."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "En un museo preguntas si se pueden sacar fotos",
+          "a_ja": "すみません、ここで<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>って [?] いいですか。",
+          "a_romaji": "Sumimasen, koko de shashin o totte [?] ii desu ka.",
+          "a_es": "Disculpe, ¿puedo sacar fotos aquí?",
+          "b_ja": "はい、いいですよ。",
+          "b_romaji": "Hai, ii desu yo.",
+          "b_es": "Sí, está bien.",
+          "options": [
+            { "ja": "も", "romaji": "mo", "correct": true },
+            { "ja": "は", "romaji": "wa", "correct": false },
+            { "ja": "が", "romaji": "ga", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "La estructura fija de permiso siempre lleva も entre la Forma TE y いいです."
+        },
+        {
+          "type": "dialogue",
+          "context": "Tienes un libro de tu compañero y le preguntas si puedes leerlo",
+          "a_ja": "この<ruby>本<rt>ほん</rt></ruby>を [?] もいいですか。",
+          "a_romaji": "Kono hon o [?] mo ii desu ka.",
+          "a_es": "¿Puedo leer este libro?",
+          "b_ja": "はい、どうぞ。",
+          "b_romaji": "Hai, douzo.",
+          "b_es": "Sí, adelante.",
+          "options": [
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んで", "romaji": "yonde", "correct": true },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んて", "romaji": "yonte", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>って", "romaji": "yotte", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>みます", "romaji": "yomimasu", "correct": false }
+          ],
+          "explanation": "読む hace 読んで (con dakuten), por lo que queda 読んでもいいですか."
+        },
+        {
+          "type": "transform",
+          "base_ja": "うちへ<ruby>帰<rt>かえ</rt></ruby>ります。",
+          "base_romaji": "Uchi e kaerimasu.",
+          "base_es": "Vuelvo a casa.",
+          "instruction": "Pide permiso educadamente («¿Puedo volver a casa?»)",
+          "options": [
+            { "ja": "うちへ<ruby>帰<rt>かえ</rt></ruby>ってもいいですか。", "romaji": "Uchi e kaette mo ii desu ka.", "correct": true },
+            { "ja": "うちへ<ruby>帰<rt>かえ</rt></ruby>てもいいですか。", "romaji": "Uchi e kaete mo ii desu ka.", "correct": false },
+            { "ja": "うちへ<ruby>帰<rt>かえ</rt></ruby>ってはいいですか。", "romaji": "Uchi e kaette wa ii desu ka.", "correct": false },
+            { "ja": "うちへ<ruby>帰<rt>かえ</rt></ruby>りますもいいですか。", "romaji": "Uchi e kaerimasu mo ii desu ka.", "correct": false }
+          ],
+          "explanation": "帰る (Grupo 1) → 帰って + もいいですか."
+        },
+        {
+          "type": "transform",
+          "base_ja": "テレビを<ruby>見<rt>み</rt></ruby>ます。",
+          "base_romaji": "Terebi o mimasu.",
+          "base_es": "Veo la televisión.",
+          "instruction": "Da permiso («Puedes ver la televisión»)",
+          "options": [
+            { "ja": "テレビを<ruby>見<rt>み</rt></ruby>てもいいですよ。", "romaji": "Terebi o mite mo ii desu yo.", "correct": true },
+            { "ja": "テレビを<ruby>見<rt>み</rt></ruby>ってもいいですよ。", "romaji": "Terebi o mitte mo ii desu yo.", "correct": false },
+            { "ja": "テレビを<ruby>見<rt>み</rt></ruby>てはいいですよ。", "romaji": "Terebi o mite wa ii desu yo.", "correct": false },
+            { "ja": "テレビを<ruby>見<rt>み</rt></ruby>てくださいよ。", "romaji": "Terebi o mite kudasai yo.", "correct": false }
+          ],
+          "explanation": "見る (Grupo 2) → 見て + もいいですよ."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "¿Puedo entrar en esta habitación? (入る = Grupo 1)",
+          "segments": [
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>に", "romaji": "kono heya ni" },
+            { "ja": "<ruby>入<rt>はい</rt></ruby>て", "romaji": "haite" },
+            { "ja": "もいいですか。", "romaji": "mo ii desu ka." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>入<rt>はい</rt></ruby>って", "romaji": "haitte", "correct": true },
+            { "ja": "<ruby>入<rt>はい</rt></ruby>んで", "romaji": "hainde", "correct": false },
+            { "ja": "<ruby>入<rt>はい</rt></ruby>ります", "romaji": "hairimasu", "correct": false },
+            { "ja": "<ruby>入<rt>はい</rt></ruby>る", "romaji": "hairu", "correct": false }
+          ],
+          "explanation": "入る es excepción del Grupo 1: su Forma TE es 入って (入ってもいいですか)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "¿Puedo escribir con lápiz (鉛筆 / えんぴつ)?",
+          "segments": [
+            { "ja": "<ruby>鉛筆<rt>えんぴつ</rt></ruby>で", "romaji": "enpitsu de" },
+            { "ja": "<ruby>書<rt>か</rt></ruby>いて", "romaji": "kaite" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "いいですか。", "romaji": "ii desu ka." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "も", "romaji": "mo", "correct": true },
+            { "ja": "が", "romaji": "ga", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "Para pedir permiso la partícula siempre es も (書いてもいいですか); は se reserva para prohibiciones."
+        },
+        {
+          "type": "scramble",
+          "es": "¿Puedo comer este pan?",
+          "expected": [
+            { "key": "kono", "ja": "この", "romaji": "kono" },
+            { "key": "pan", "ja": "パンを", "romaji": "pan o" },
+            { "key": "tabete", "ja": "<ruby>食<rt>た</rt></ruby>べて", "romaji": "tabete" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "iidesuka", "ja": "いいですか。", "romaji": "ii desu ka." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "kore", "ja": "これ", "romaji": "kore" }
+          ],
+          "explanation": "このパンを + 食べてもいいですか."
+        },
+        {
+          "type": "scramble",
+          "es": "¿Puedo beber agua aquí?",
+          "expected": [
+            { "key": "koko", "ja": "ここで", "romaji": "koko de" },
+            { "key": "mizu", "ja": "<ruby>水<rt>みず</rt></ruby>を", "romaji": "mizu o" },
+            { "key": "nonde", "ja": "<ruby>飲<rt>の</rt></ruby>んで", "romaji": "nonde" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "iidesuka", "ja": "いいですか。", "romaji": "ii desu ka." }
+          ],
+          "distractors": [
+            { "key": "kokoni", "ja": "ここに", "romaji": "koko ni" },
+            { "key": "notte", "ja": "<ruby>飲<rt>の</rt></ruby>って", "romaji": "notte" }
+          ],
+          "explanation": "ここで (lugar de acción) + 水を + 飲んでもいいですか."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b9_t5",
+      "theme_title": "5. Prohibiciones: 〜てはいけません",
+      "theory": {
+        "formula": "<span class='color-verbo'>[V-Forma TE]</span> + <span class='color-particula'>は</span> <span class='color-verbo'>いけません</span>",
+        "explanation": "<p>La estructura <b>〜てはいけません</b> expresa una <b>prohibición clara</b> («no debes hacer X / está prohibido hacer X»):</p><p>• ここでタバコを<b><ruby>吸<rt>す</rt></ruby>ってはいけません</b>。(No debes fumar aquí / Está prohibido fumar aquí.)<br>• この<ruby>部屋<rt>へや</rt></ruby>に<b><ruby>入<rt>はい</rt></ruby>ってはいけません</b>。(No debes entrar en esta habitación.)<br>• お<ruby>酒<rt>さけ</rt></ruby>を<b><ruby>飲<rt>の</rt></ruby>んではいけません</b>。(No debes beber alcohol.)</p><p><b>Contraste clave con permisos:</b><br>• Permiso: <code>〜て <b>も</b> いいですか</code> (¿puedo...?)<br>• Prohibición: <code>〜て <b>は</b> いけません</code> (no debes / está prohibido...)</p>",
+        "common_trap": "1) La partícula en prohibición es <b>は</b> (pronunciada <i>wa</i>), nunca <b>も</b> (<s>撮ってもいけません</s> ❌ → <b>撮ってはいけません</b> ✅).<br>2) Con verbos que terminan en <b>で</b> (飲んで, 泳いで), se mantiene el dakuten: <b>飲んではいけません</b> (nunca <s>飲んてはいけません</s> ❌).",
+        "examples": [
+          {
+            "ja": "ここで<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってはいけません。",
+            "romaji": "Koko de shashin o totte wa ikemasen.",
+            "es": "No se pueden sacar fotos aquí (está prohibido)."
+          },
+          {
+            "ja": "<ruby>図書館<rt>としょかん</rt></ruby>でパンを<ruby>食<rt>た</rt></ruby>べてはいけません。",
+            "romaji": "Toshokan de pan o tabete wa ikemasen.",
+            "es": "No debes comer pan en la biblioteca."
+          },
+          {
+            "ja": "ここで<ruby>泳<rt>およ</rt></ruby>いではいけません。",
+            "romaji": "Koko de oyoide wa ikemasen.",
+            "es": "Está prohibido nadar aquí."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "En un templo hay un cartel de prohibido hacer fotos",
+          "a_ja": "ここで<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってもいいですか。",
+          "a_romaji": "Koko de shashin o totte mo ii desu ka.",
+          "a_es": "¿Puedo sacar fotos aquí?",
+          "b_ja": "いいえ、<ruby>撮<rt>と</rt></ruby>って [?] いけません。",
+          "b_romaji": "Iie, totte [?] ikemasen.",
+          "b_es": "No, no se pueden sacar fotos.",
+          "options": [
+            { "ja": "は", "romaji": "wa", "correct": true },
+            { "ja": "も", "romaji": "mo", "correct": false },
+            { "ja": "が", "romaji": "ga", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "La prohibición siempre usa は delante de いけません: 撮ってはいけません."
+        },
+        {
+          "type": "dialogue",
+          "context": "El médico te prohíbe beber alcohol hoy",
+          "a_ja": "<ruby>今日<rt>きょう</rt></ruby>、お<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>んでもいいですか。",
+          "a_romaji": "Kyou, osake o nonde mo ii desu ka.",
+          "a_es": "¿Puedo beber alcohol hoy?",
+          "b_ja": "いいえ、[?] はいけません。",
+          "b_romaji": "Iie, [?] wa ikemasen.",
+          "b_es": "No, no debes beber.",
+          "options": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>んで", "romaji": "nonde", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>んて", "romaji": "nonte", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>って", "romaji": "notte", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みます", "romaji": "nomimasu", "correct": false }
+          ],
+          "explanation": "飲む hace 飲んで, así que la prohibición es 飲んではいけません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>ってもいいですか。",
+          "base_romaji": "Koko de tabako o sutte mo ii desu ka.",
+          "base_es": "¿Puedo fumar aquí?",
+          "instruction": "Transfórmala en prohibición («No debes fumar aquí»)",
+          "options": [
+            { "ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>ってはいけません。", "romaji": "Koko de tabako o sutte wa ikemasen.", "correct": true },
+            { "ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>ってもいけません。", "romaji": "Koko de tabako o sutte mo ikemasen.", "correct": false },
+            { "ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>いはいけません。", "romaji": "Koko de tabako o sui wa ikemasen.", "correct": false },
+            { "ja": "ここでタバコを<ruby>吸<rt>す</rt></ruby>ってよくないです。", "romaji": "Koko de tabako o sutte yokunai desu.", "correct": false }
+          ],
+          "explanation": "Cambiamos もいいですか por はいけません: 吸ってはいけません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "あの<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ります。",
+          "base_romaji": "Ano heya ni hairimasu.",
+          "base_es": "Entro en aquella habitación.",
+          "instruction": "Transfórmala en prohibición («Está prohibido entrar en aquella habitación»)",
+          "options": [
+            { "ja": "あの<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってはいけません。", "romaji": "Ano heya ni haitte wa ikemasen.", "correct": true },
+            { "ja": "あの<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>てはいけません。", "romaji": "Ano heya ni haite wa ikemasen.", "correct": false },
+            { "ja": "あの<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>ってもいけません。", "romaji": "Ano heya ni haitte mo ikemasen.", "correct": false },
+            { "ja": "あの<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りはいけません。", "romaji": "Ano heya ni hairi wa ikemasen.", "correct": false }
+          ],
+          "explanation": "入る (Grupo 1) → 入って + はいけません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "No debes hablar en la biblioteca.",
+          "segments": [
+            { "ja": "<ruby>図書館<rt>としょかん</rt></ruby>で", "romaji": "toshokan de" },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>して", "romaji": "hanashite" },
+            { "ja": "も", "romaji": "mo" },
+            { "ja": "いけません。", "romaji": "ikemasen." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "は", "romaji": "wa", "correct": true },
+            { "ja": "が", "romaji": "ga", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "Con いけません la partícula obligatoria es は (話してはいけません)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "No debes nadar aquí.",
+          "segments": [
+            { "ja": "ここで", "romaji": "koko de" },
+            { "ja": "<ruby>泳<rt>およ</rt></ruby>いて", "romaji": "oyoite" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "いけません。", "romaji": "ikemasen." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>泳<rt>およ</rt></ruby>いで", "romaji": "oyoide", "correct": true },
+            { "ja": "<ruby>泳<rt>およ</rt></ruby>って", "romaji": "oyotte", "correct": false },
+            { "ja": "<ruby>泳<rt>およ</rt></ruby>んで", "romaji": "oyonde", "correct": false },
+            { "ja": "<ruby>泳<rt>およ</rt></ruby>ぎ", "romaji": "oyogi", "correct": false }
+          ],
+          "explanation": "泳ぐ termina en ぐ, así que conserva el dakuten: 泳いではいけません."
+        },
+        {
+          "type": "scramble",
+          "es": "No debes usar el teléfono aquí.",
+          "expected": [
+            { "key": "koko", "ja": "ここで", "romaji": "koko de" },
+            { "key": "denwa", "ja": "<ruby>電話<rt>でんわ</rt></ruby>を", "romaji": "denwa o" },
+            { "key": "tsukatte", "ja": "<ruby>使<rt>つか</rt></ruby>って", "romaji": "tsukatte" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "ikemasen", "ja": "いけません。", "romaji": "ikemasen." }
+          ],
+          "distractors": [
+            { "key": "mo", "ja": "も", "romaji": "mo" }
+          ],
+          "explanation": "使う (う→って) + はいけません."
+        },
+        {
+          "type": "scramble",
+          "es": "No debes comer en el tren.",
+          "expected": [
+            { "key": "densha", "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>で", "romaji": "densha de" },
+            { "key": "tabete", "ja": "<ruby>食<rt>た</rt></ruby>べて", "romaji": "tabete" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "ikemasen", "ja": "いけません。", "romaji": "ikemasen." }
+          ],
+          "distractors": [
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "ni", "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>に", "romaji": "densha ni" }
+          ],
+          "explanation": "電車で (lugar de la acción) + 食べてはいけません."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b9_t6",
+      "theme_title": "6. Forma TE: Conectar dos o más acciones",
+      "theory": {
+        "formula": "<span class='color-verbo'>[Acción 1: V-Forma TE]</span>、<span class='color-verbo'>[Acción 2: V-ます / ました]</span>",
+        "explanation": "<p>Para narrar <b>varias acciones en orden cronológico</b> («hago A y luego hago B»), ponemos todos los verbos anteriores en <b>Forma TE</b> y conjugamos únicamente el <b>último verbo</b> de la oración:</p><p>• <b>En presente/rutina:</b> 7<ruby>時<rt>じ</rt></ruby>に<b><ruby>起<rt>お</rt></ruby>きて</b>、コーヒーを<b><ruby>飲<rt>の</rt></ruby>みます</b>。(Me levanto a las 7 y bebo café.)<br>• <b>En pasado:</b> <ruby>昨日<rt>きのう</rt></ruby>、<ruby>本<rt>ほん</rt></ruby>を<b><ruby>買<rt>か</rt></ruby>って</b>、うちへ<b><ruby>帰<rt>かえ</rt></ruby>りました</b>。(Ayer compré un libro y volví a casa.)</p><p><b>Regla de oro del tiempo verbal:</b> La Forma TE nunca marca pasado ni futuro; el <b>verbo final</b> decide el tiempo de toda la cadena.</p>",
+        "common_trap": "1) <b>Nunca uses と</b> para unir dos verbos (<s>パンを食べますとコーヒーを飲みます</s> ❌ → <b>パンを食べて、コーヒーを飲みます</b> ✅).<br>2) No conjugues el primer verbo en pasado (<s>本を買いましたて、帰りました</s> ❌ → <b>本を買って、帰りました</b> ✅).",
+        "examples": [
+          {
+            "ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、パンを<ruby>食<rt>た</rt></ruby>べて、<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Maiasa, pan o tabete, gakkou e ikimasu.",
+            "es": "Todas las mañanas como pan y voy a la escuela."
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>って、<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みました。",
+            "romaji": "Kinou, toshokan e itte, hon o yomimashita.",
+            "es": "Ayer fui a la biblioteca y leí un libro."
+          },
+          {
+            "ja": "うちへ<ruby>帰<rt>かえ</rt></ruby>って、テレビを<ruby>見<rt>み</rt></ruby>て、<ruby>寝<rt>ね</rt></ruby>ました。",
+            "romaji": "Uchi e kaette, terebi o mite, nemashita.",
+            "es": "Volví a casa, vi la tele y me acosté."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。パンを<ruby>食<rt>た</rt></ruby>べます。",
+          "base_romaji": "Shichiji ni okimasu. Pan o tabemasu.",
+          "base_es": "Me levanto a las 7. Como pan.",
+          "instruction": "Une las dos acciones en una sola frase usando la Forma TE",
+          "options": [
+            { "ja": "7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、パンを<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Shichiji ni okite, pan o tabemasu.", "correct": true },
+            { "ja": "7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きますと、パンを<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Shichiji ni okimasu to, pan o tabemasu.", "correct": false },
+            { "ja": "7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>って、パンを<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Shichiji ni otte, pan o tabemasu.", "correct": false },
+            { "ja": "7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、パンを<ruby>食<rt>た</rt></ruby>べて。", "romaji": "Shichiji ni okite, pan o tabete.", "correct": false }
+          ],
+          "explanation": "起きる (Grupo 2) pasa a 起きて para conectar con el verbo final 食べます."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートへ<ruby>行<rt>い</rt></ruby>きました。<ruby>傘<rt>かさ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。",
+          "base_romaji": "Kinou, depaato e ikimashita. Kasa o kaimashita.",
+          "base_es": "Ayer fui a los grandes almacenes. Compré un paraguas.",
+          "instruction": "Une ambas acciones en pasado usando la Forma TE",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートへ<ruby>行<rt>い</rt></ruby>って、<ruby>傘<rt>かさ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。", "romaji": "Kinou, depaato e itte, kasa o kaimashita.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートへ<ruby>行<rt>い</rt></ruby>いて、<ruby>傘<rt>かさ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。", "romaji": "Kinou, depaato e iite, kasa o kaimashita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートへ<ruby>行<rt>い</rt></ruby>きましたて、<ruby>傘<rt>かさ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。", "romaji": "Kinou, depaato e ikimashita te, kasa o kaimashita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、デパートへ<ruby>行<rt>い</rt></ruby>って、<ruby>傘<rt>かさ</rt></ruby>を<ruby>買<rt>か</rt></ruby>います。", "romaji": "Kinou, depaato e itte, kasa o kaimasu.", "correct": false }
+          ],
+          "explanation": "行く pasa a 行って (excepción G1) y solo el verbo final lleva el pasado (買いました)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Contando qué hiciste ayer por la tarde",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>、<ruby>何<rt>なに</rt></ruby>をしましたか。",
+          "a_romaji": "Kinou, nani o shimashita ka.",
+          "a_es": "¿Qué hiciste ayer?",
+          "b_ja": "<ruby>友達<rt>ともだち</rt></ruby>とレストランへ<ruby>行<rt>い</rt></ruby>って、<ruby>魚<rt>さかな</rt></ruby>を [?]。",
+          "b_romaji": "Tomodachi to resutoran e itte, sakana o [?].",
+          "b_es": "Fui al restaurante con un amigo y comí pescado.",
+          "options": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べました", "romaji": "tabemashita", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べて", "romaji": "tabete", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べます", "romaji": "tabemasu", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べっています", "romaji": "tabette imasu", "correct": false }
+          ],
+          "explanation": "Como habla de ayer (昨日), el verbo final que cierra la secuencia debe ir en pasado: 食べました."
+        },
+        {
+          "type": "dialogue",
+          "context": "Explicando tu rutina habitual de los domingos",
+          "a_ja": "<ruby>日曜日<rt>にちようび</rt></ruby>はいつも<ruby>何<rt>なに</rt></ruby>をしますか。",
+          "a_romaji": "Nichiyoubi wa itsumo nani o shimasu ka.",
+          "a_es": "¿Qué haces siempre los domingos?",
+          "b_ja": "うちで<ruby>音楽<rt>おんがく</rt></ruby>を [?]、<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+          "b_romaji": "Uchi de ongaku o [?], hon o yomimasu.",
+          "b_es": "En casa escucho música y leo libros.",
+          "options": [
+            { "ja": "<ruby>聞<rt>き</rt></ruby>いて", "romaji": "kiite", "correct": true },
+            { "ja": "<ruby>聞<rt>き</rt></ruby>きますと", "romaji": "kikimasu to", "correct": false },
+            { "ja": "<ruby>聞<rt>き</rt></ruby>って", "romaji": "kitte", "correct": false },
+            { "ja": "<ruby>聞<rt>き</rt></ruby>く", "romaji": "kiku", "correct": false }
+          ],
+          "explanation": "聞く (く→いて) conecta la primera acción con la segunda: 聞いて、本を読みます."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Bebo café y leo el periódico.",
+          "segments": [
+            { "ja": "コーヒーを", "romaji": "koohii o" },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みますと、", "romaji": "nomimasu to," },
+            { "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>を", "romaji": "shinbun o" },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>みます。", "romaji": "yomimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>飲<rt>の</rt></ruby>んで、", "romaji": "nonde,", "correct": true },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みますや、", "romaji": "nomimasu ya,", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>って、", "romaji": "notte,", "correct": false },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>み、", "romaji": "nomi,", "correct": false }
+          ],
+          "explanation": "と solo une sustantivos; para encadenar acciones se usa la Forma TE: 飲んで."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Volví a casa y dormí.",
+          "segments": [
+            { "ja": "うちへ", "romaji": "uchi e" },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>りましたて、", "romaji": "kaerimashita te," },
+            { "ja": "<ruby>寝<rt>ね</rt></ruby>ました。", "romaji": "nemashita." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>って、", "romaji": "kaette,", "correct": true },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>て、", "romaji": "kaete,", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>りますと、", "romaji": "kaerimasu to,", "correct": false },
+            { "ja": "<ruby>帰<rt>かえ</rt></ruby>んで、", "romaji": "kaende,", "correct": false }
+          ],
+          "explanation": "La Forma TE nunca se conjuga en pasado; 帰る → 帰って y el pasado lo marca 寝ました al final."
+        },
+        {
+          "type": "scramble",
+          "es": "Ayer estudié japonés y luego vi una película.",
+          "expected": [
+            { "key": "kinou", "ja": "<ruby>昨日<rt>きのう</rt></ruby>、", "romaji": "kinou," },
+            { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>を", "romaji": "nihongo o" },
+            { "key": "benkyou", "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>して、", "romaji": "benkyou shite," },
+            { "key": "eiga", "ja": "<ruby>映画<rt>えいが</rt></ruby>を", "romaji": "eiga o" },
+            { "key": "mimashita", "ja": "<ruby>見<rt>み</rt></ruby>ました。", "romaji": "mimashita." }
+          ],
+          "distractors": [
+            { "key": "shimasu", "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しますと、", "romaji": "benkyou shimasu to," }
+          ],
+          "explanation": "勉強して conecta la primera acción y 見ました marca el pasado de toda la frase."
+        },
+        {
+          "type": "scramble",
+          "es": "Compro pan en el supermercado y vuelvo a casa.",
+          "expected": [
+            { "key": "suupaa", "ja": "スーパーで", "romaji": "suupaa de" },
+            { "key": "pan", "ja": "パンを", "romaji": "pan o" },
+            { "key": "katte", "ja": "<ruby>買<rt>か</rt></ruby>って、", "romaji": "katte," },
+            { "key": "uchi", "ja": "うちへ", "romaji": "uchi e" },
+            { "key": "kaerimasu", "ja": "<ruby>帰<rt>かえ</rt></ruby>ります。", "romaji": "kaerimasu." }
+          ],
+          "distractors": [
+            { "key": "kaite", "ja": "<ruby>買<rt>か</rt></ruby>いて、", "romaji": "kaite," }
+          ],
+          "explanation": "買う (う→って) → 買って conecta con 帰ります."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b9_t7",
+      "theme_title": "7. Forma TE de estados: Adjetivos (〜くて / 〜で) y Sustantivos (〜で)",
+      "theory": {
+        "formula": "<span class='color-objeto'>Adj-I (sin い)</span> + <span class='color-verbo'>くて</span> &nbsp;|&nbsp; <span class='color-objeto'>Adj-NA / Sustantivo</span> + <span class='color-verbo'>で</span>",
+        "explanation": "<p>Al igual que con los verbos, para unir <b>dos o más cualidades o estados</b> («es barato y delicioso», «es tranquilo y bonito», «es español y estudiante»), usamos la <b>Forma TE de adjetivos y sustantivos</b>:</p><p>• <b>Adjetivo-I:</b> Quita la <b>い</b> final y añade <b>くて (kute)</b>.<br>  - <ruby>安<rt>やす</rt></ruby>い → <b><ruby>安<rt>やす</rt></ruby>くて</b>おいしいです。(Es barato y delicioso.)<br>  - <b>Excepción いい:</b> いい → <b>よくて</b> (ej. <ruby>天気<rt>てんき</rt></ruby>がよくて、<ruby>暑<rt>あつ</rt></ruby>いです).</p><p>• <b>Adjetivo-NA:</b> Añade <b>で (de)</b> directamente (sin な).<br>  - <ruby>静<rt>しず</rt></ruby>か → <b><ruby>静<rt>しず</rt></ruby>かで</b>きれいです。(Es tranquilo y bonito.)</p><p>• <b>Sustantivo:</b> Añade <b>で (de)</b> (es la Forma TE de です).<br>  - マリアさんはスペイン<ruby>人<rt>じん</rt></ruby><b>で</b>、<ruby>学生<rt>がくせい</rt></ruby>です。(María es española y estudiante.)</p>",
+        "common_trap": "1) <b>Nunca uses と</b> para unir dos adjetivos (<s>安いとおいしいです</s> ❌ → <b>安くておいしいです</b> ✅).<br>2) <b>きれい / 有名</b> son adjetivos-NA: hacen <b>きれいで / 有名で</b> (nunca <s>きれくて</s> ❌).<br>3) Solo el <b>último elemento</b> lleva el pasado (ej. 安くておいしかったです, nunca <s>安かったでおいしかったです</s> ❌).",
+        "examples": [
+          {
+            "ja": "このラーメンは<ruby>安<rt>やす</rt></ruby>くて、おいしいです。",
+            "romaji": "Kono raamen wa yasukute, oishii desu.",
+            "es": "Este ramen es barato y delicioso. (Adj-I + Adj-I)"
+          },
+          {
+            "ja": "<ruby>京都<rt>きょうと</rt></ruby>は<ruby>静<rt>しず</rt></ruby>かで、きれいな<ruby>町<rt>まち</rt></ruby>です。",
+            "romaji": "Kyouto wa shizuka de, kirei na machi desu.",
+            "es": "Kioto es una ciudad tranquila y bonita. (Adj-NA + Adj-NA)"
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>日本人<rt>にほんじん</rt></ruby>で、<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です。",
+            "romaji": "Tanaka-san wa nihonjin de, nihongo no sensei desu.",
+            "es": "El Sr. Tanaka es japonés y profesor de japonés. (Sust + Sust)"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きいです。<ruby>新<rt>あたら</rt></ruby>しいです。",
+          "base_romaji": "Kono heya wa ookii desu. Atarashii desu.",
+          "base_es": "Esta habitación es grande. Es nueva.",
+          "instruction": "Une los dos adjetivos-i en una sola frase",
+          "options": [
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きくて、<ruby>新<rt>あたら</rt></ruby>しいです。", "romaji": "Kono heya wa ookikute, atarashii desu.", "correct": true },
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きいと、<ruby>新<rt>あたら</rt></ruby>しいです。", "romaji": "Kono heya wa ookii to, atarashii desu.", "correct": false },
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きいで、<ruby>新<rt>あたら</rt></ruby>しいです。", "romaji": "Kono heya wa ookii de, atarashii desu.", "correct": false },
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きいくて、<ruby>新<rt>あたら</rt></ruby>しいです。", "romaji": "Kono heya wa ookiikute, atarashii desu.", "correct": false }
+          ],
+          "explanation": "大きい (adjetivo-i) pierde una い y añade くて: 大きくて."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby>です。<ruby>面白<rt>おもしろ</rt></ruby>いです。",
+          "base_romaji": "Tanaka-san wa shinsetsu desu. Omoshiroi desu.",
+          "base_es": "El Sr. Tanaka es amable. Es divertido.",
+          "instruction": "Une el adjetivo-na (親切) con el adjetivo-i (面白い)",
+          "options": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby>で、<ruby>面白<rt>おもしろ</rt></ruby>いです。", "romaji": "Tanaka-san wa shinsetsu de, omoshiroi desu.", "correct": true },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby>くて、<ruby>面白<rt>おもしろ</rt></ruby>いです。", "romaji": "Tanaka-san wa shinsetsukute, omoshiroi desu.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby>なで、<ruby>面白<rt>おもしろ</rt></ruby>いです。", "romaji": "Tanaka-san wa shinsetsu na de, omoshiroi desu.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby>と、<ruby>面白<rt>おもしろ</rt></ruby>いです。", "romaji": "Tanaka-san wa shinsetsu to, omoshiroi desu.", "correct": false }
+          ],
+          "explanation": "親切 es adjetivo-na, así que su Forma TE es 親切で (sin な)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "マリアさんはスペイン<ruby>人<rt>じん</rt></ruby>です。<ruby>学生<rt>がくせい</rt></ruby>です。",
+          "base_romaji": "Maria-san wa supeinjin desu. Gakusei desu.",
+          "base_es": "María es española. Es estudiante.",
+          "instruction": "Une ambos sustantivos usando la Forma TE de です (〜で)",
+          "options": [
+            { "ja": "マリアさんはスペイン<ruby>人<rt>じん</rt></ruby>で、<ruby>学生<rt>がくせい</rt></ruby>です。", "romaji": "Maria-san wa supeinjin de, gakusei desu.", "correct": true },
+            { "ja": "マリアさんはスペイン<ruby>人<rt>じん</rt></ruby>くて、<ruby>学生<rt>がくせい</rt></ruby>です。", "romaji": "Maria-san wa supeinjinkute, gakusei desu.", "correct": false },
+            { "ja": "マリアさんはスペイン<ruby>人<rt>じん</rt></ruby>ですで、<ruby>学生<rt>がくせい</rt></ruby>です。", "romaji": "Maria-san wa supeinjin desu de, gakusei desu.", "correct": false },
+            { "ja": "マリアさんはスペイン<ruby>人<rt>じん</rt></ruby>て、<ruby>学生<rt>がくせい</rt></ruby>です。", "romaji": "Maria-san wa supeinjin te, gakusei desu.", "correct": false }
+          ],
+          "explanation": "Con sustantivos, です cambia a で para encadenar dos descripciones."
+        },
+        {
+          "type": "dialogue",
+          "context": "Describiendo un restaurante que te encantó ayer (falso adjetivo-i: きれい)",
+          "a_ja": "あのレストランはどうでしたか。",
+          "a_romaji": "Ano resutoran wa dou deshita ka.",
+          "a_es": "¿Qué tal estuvo aquel restaurante?",
+          "b_ja": "きれい [?]、おいしかったです。",
+          "b_romaji": "Kirei [?], oishikatta desu.",
+          "b_es": "Era bonito/limpio y estaba delicioso.",
+          "options": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "くて", "romaji": "kute", "correct": false },
+            { "ja": "なで", "romaji": "na de", "correct": false },
+            { "ja": "と", "romaji": "to", "correct": false }
+          ],
+          "explanation": "きれい es adjetivo-na, así que su conector es きれいで (nunca きれくて)."
+        },
+        {
+          "type": "dialogue",
+          "context": "¡Ojo con la excepción いい (bueno)!",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>はどんな<ruby>日<rt>ひ</rt></ruby>でしたか。",
+          "a_romaji": "Kinou wa donna hi deshita ka.",
+          "a_es": "¿Qué tipo de día hizo ayer?",
+          "b_ja": "<ruby>天気<rt>てんき</rt></ruby>が [?]、<ruby>暖<rt>あたた</rt></ruby>かかったです。",
+          "b_romaji": "Tenki ga [?], atatakakatta desu.",
+          "b_es": "El tiempo estuvo bueno y cálido.",
+          "options": [
+            { "ja": "よくて", "romaji": "yokute", "correct": true },
+            { "ja": "いくて", "romaji": "ikute", "correct": false },
+            { "ja": "いいで", "romaji": "ii de", "correct": false },
+            { "ja": "よかったで", "romaji": "yokatta de", "correct": false }
+          ],
+          "explanation": "いい siempre usa su raíz よ- al conjugarse: いい → よくて."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Este café está caliente y delicioso.",
+          "segments": [
+            { "ja": "このコーヒーは", "romaji": "kono koohii wa" },
+            { "ja": "<ruby>熱<rt>あつ</rt></ruby>いと、", "romaji": "atsui to," },
+            { "ja": "おいしいです。", "romaji": "oishii desu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>熱<rt>あつ</rt></ruby>くて、", "romaji": "atsukute,", "correct": true },
+            { "ja": "<ruby>熱<rt>あつ</rt></ruby>いで、", "romaji": "atsui de,", "correct": false },
+            { "ja": "<ruby>熱<rt>あつ</rt></ruby>いくて、", "romaji": "atsuikute,", "correct": false },
+            { "ja": "<ruby>熱<rt>あつ</rt></ruby>いも、", "romaji": "atsui mo,", "correct": false }
+          ],
+          "explanation": "No se usa と para unir adjetivos; 熱い (adj-i) pasa a 熱くて."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Tokio es una ciudad animada y práctica (便利 / べんり).",
+          "segments": [
+            { "ja": "<ruby>東京<rt>とうきょう</rt></ruby>は", "romaji": "Toukyou wa" },
+            { "ja": "にぎやかくて、", "romaji": "nigiyakakute," },
+            { "ja": "<ruby>便利<rt>べんり</rt></ruby>な<ruby>町<rt>まち</rt></ruby>です。", "romaji": "benri na machi desu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "にぎやかで、", "romaji": "nigiyaka de,", "correct": true },
+            { "ja": "にぎやかなで、", "romaji": "nigiyaka na de,", "correct": false },
+            { "ja": "にぎやかと、", "romaji": "nigiyaka to,", "correct": false },
+            { "ja": "にぎやかて、", "romaji": "nigiyaka te,", "correct": false }
+          ],
+          "explanation": "にぎやか es adjetivo-na, así que se conecta con で: にぎやかで."
+        },
+        {
+          "type": "scramble",
+          "es": "Aquel paraguas era barato y grande.",
+          "expected": [
+            { "key": "ano", "ja": "あの<ruby>傘<rt>かさ</rt></ruby>は", "romaji": "ano kasa wa" },
+            { "key": "yasukute", "ja": "<ruby>安<rt>やす</rt></ruby>くて、", "romaji": "yasukute," },
+            { "key": "ookikatta", "ja": "<ruby>大<rt>おお</rt></ruby>きかったです。", "romaji": "ookikatta desu." }
+          ],
+          "distractors": [
+            { "key": "yasukatta", "ja": "<ruby>安<rt>やす</rt></ruby>かったで、", "romaji": "yasukatta de," },
+            { "key": "yasuito", "ja": "<ruby>安<rt>やす</rt></ruby>いと、", "romaji": "yasui to," }
+          ],
+          "explanation": "El primer adjetivo va en Forma TE (安くて) y el último marca el pasado (大きかったです)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b9_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 9",
+      "items": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>行<rt>い</rt></ruby>く / <ruby>飲<rt>の</rt></ruby>む / <ruby>来<rt>く</rt></ruby>る",
+          "base_romaji": "iku / nomu / kuru",
+          "base_es": "Ir / Beber / Venir",
+          "instruction": "Elige la serie con las tres Formas TE correctas",
+          "options": [
+            { "ja": "<ruby>行<rt>い</rt></ruby>って / <ruby>飲<rt>の</rt></ruby>んで / <ruby>来<rt>き</rt></ruby>て", "romaji": "itte / nonde / kite", "correct": true },
+            { "ja": "<ruby>行<rt>い</rt></ruby>いて / <ruby>飲<rt>の</rt></ruby>んで / <ruby>来<rt>き</rt></ruby>て", "romaji": "iite / nonde / kite", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>って / <ruby>飲<rt>の</rt></ruby>って / <ruby>来<rt>く</rt></ruby>て", "romaji": "itte / notte / kute", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>って / <ruby>飲<rt>の</rt></ruby>んで / <ruby>来<rt>こ</rt></ruby>て", "romaji": "itte / nonde / kote", "correct": false }
+          ],
+          "explanation": "行く→行って (excepción G1), 飲む→飲んで (む→んで), 来る→来て (irregular G3)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Pidiendo permiso para sentarte en un banco",
+          "a_ja": "ここに<ruby>座<rt>すわ</rt></ruby>って [?] いいですか。",
+          "a_romaji": "Koko ni suwatte [?] ii desu ka.",
+          "a_es": "¿Puedo sentarme aquí?",
+          "b_ja": "はい、どうぞ。",
+          "b_romaji": "Hai, douzo.",
+          "b_es": "Sí, adelante.",
+          "options": [
+            { "ja": "も", "romaji": "mo", "correct": true },
+            { "ja": "は", "romaji": "wa", "correct": false },
+            { "ja": "が", "romaji": "ga", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "Permiso = 〜てもいいですか."
+        },
+        {
+          "type": "dialogue",
+          "context": "Norma estricta en un hospital",
+          "a_ja": "ここで<ruby>電話<rt>でんわ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ってもいいですか。",
+          "a_romaji": "Koko de denwa o tsukatte mo ii desu ka.",
+          "a_es": "¿Puedo usar el teléfono aquí?",
+          "b_ja": "いいえ、<ruby>使<rt>つか</rt></ruby>って [?]。",
+          "b_romaji": "Iie, tsukatte [?].",
+          "b_es": "No, está prohibido usarlo.",
+          "options": [
+            { "ja": "はいけません", "romaji": "wa ikemasen", "correct": true },
+            { "ja": "もいけません", "romaji": "mo ikemasen", "correct": false },
+            { "ja": "ください", "romaji": "kudasai", "correct": false },
+            { "ja": "いません", "romaji": "imasen", "correct": false }
+          ],
+          "explanation": "Prohibición = 〜てはいけません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Ahora estoy leyendo una carta de María.",
+          "segments": [
+            { "ja": "<ruby>今<rt>いま</rt></ruby>、", "romaji": "ima," },
+            { "ja": "マリアさんの<ruby>手紙<rt>てがみ</rt></ruby>を", "romaji": "Maria-san no tegami o" },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>って", "romaji": "yotte" },
+            { "ja": "います。", "romaji": "imasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>読<rt>よ</rt></ruby>んで", "romaji": "yonde", "correct": true },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>いて", "romaji": "yoite", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>みて", "romaji": "yomite", "correct": false },
+            { "ja": "<ruby>読<rt>よ</rt></ruby>む", "romaji": "yomu", "correct": false }
+          ],
+          "explanation": "読む termina en む, por lo que su Forma TE es 読んで (読んでいます)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Ayer fui a Kioto y saqué fotos.",
+          "segments": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>、", "romaji": "kinou," },
+            { "ja": "<ruby>京都<rt>きょうと</rt></ruby>へ", "romaji": "Kyouto e" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>いて、", "romaji": "iite," },
+            { "ja": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>りました。", "romaji": "shashin o torimashita." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>行<rt>い</rt></ruby>って、", "romaji": "itte,", "correct": true },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きましたて、", "romaji": "ikimashita te,", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>んで、", "romaji": "inde,", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きますと、", "romaji": "ikimasu to,", "correct": false }
+          ],
+          "explanation": "行く es la excepción del Grupo 1: siempre es 行って."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Esta habitación es limpia y tranquila.",
+          "segments": [
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>は", "romaji": "kono heya wa" },
+            { "ja": "きれくて、", "romaji": "kirekute," },
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かです。", "romaji": "shizuka desu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "きれいで、", "romaji": "kirei de,", "correct": true },
+            { "ja": "きれいなで、", "romaji": "kirei na de,", "correct": false },
+            { "ja": "きれいくて、", "romaji": "kireikute,", "correct": false },
+            { "ja": "きれいと、", "romaji": "kirei to,", "correct": false }
+          ],
+          "explanation": "きれい es adjetivo-na (falso adjetivo-i), así que conecta con で: きれいで."
+        },
+        {
+          "type": "scramble",
+          "es": "Por favor, escribe tu nombre aquí y espera un momento.",
+          "expected": [
+            { "key": "kokoni", "ja": "ここに", "romaji": "koko ni" },
+            { "key": "namae", "ja": "<ruby>名前<rt>なまえ</rt></ruby>を", "romaji": "namae o" },
+            { "key": "kaite", "ja": "<ruby>書<rt>か</rt></ruby>いて、", "romaji": "kaite," },
+            { "key": "chotto", "ja": "ちょっと", "romaji": "chotto" },
+            { "key": "matte", "ja": "<ruby>待<rt>ま</rt></ruby>って", "romaji": "matte" },
+            { "key": "kudasai", "ja": "ください。", "romaji": "kudasai." }
+          ],
+          "distractors": [
+            { "key": "katte", "ja": "<ruby>書<rt>か</rt></ruby>って、", "romaji": "katte," }
+          ],
+          "explanation": "Encadenamos 書く→書いて con 待つ→待ってください."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>私<rt>わたし</rt></ruby>は<ruby>今<rt>いま</rt></ruby>、<ruby>東京<rt>とうきょう</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がよくて、<ruby>暖<rt>あたた</rt></ruby>かかったです。<ruby>朝<rt>あさ</rt></ruby>、8<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きて、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>公園<rt>こうえん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きました。その<ruby>公園<rt>こうえん</rt></ruby>は<ruby>広<rt>ひろ</rt></ruby>くて、とてもきれいでした。そこで<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってもいいですが、タバコを<ruby>吸<rt>す</rt></ruby>ってはいけません。",
+          "romaji_support": "Watashi wa ima, Toukyou ni sunde imasu. Kinou wa tenki ga yokute, atatakakatta desu. Asa, hachiji ni okite, tomodachi to yuumei na kouen e ikimashita. Sono kouen wa hirokute, totemo kirei deshita. Soko de shashin o totte mo ii desu ga, tabako o sutte wa ikemasen.",
+          "es_support": "Ahora vivo en Tokio. Ayer hizo buen tiempo y fue cálido. Por la mañana me levanté a las 8 y fui a un parque famoso con un amigo. Ese parque era amplio y muy bonito. Allí se pueden sacar fotos, pero está prohibido fumar.",
+          "questions": [
+            {
+              "question": "¿Dónde vive el narrador actualmente?",
+              "options": [
+                "En Kioto",
+                "En Tokio",
+                "En España"
+              ],
+              "expected": "En Tokio"
+            },
+            {
+              "question": "¿Cómo era el parque que visitó ayer?",
+              "options": [
+                "Pequeño y tranquilo",
+                "Amplio y muy bonito",
+                "Caro y ruidoso"
+              ],
+              "expected": "Amplio y muy bonito"
+            },
+            {
+              "question": "¿Qué está permitido y qué está prohibido en el parque?",
+              "options": [
+                "Se puede fumar, pero no sacar fotos",
+                "Se pueden sacar fotos, pero no se puede fumar",
+                "No se puede ni fumar ni sacar fotos"
+              ],
+              "expected": "Se pueden sacar fotos, pero no se puede fumar"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

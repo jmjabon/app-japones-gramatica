@@ -1,0 +1,731 @@
+{
+  "block_id": "n5_b5",
+  "block_title": "Bloque 5: Partículas II (ね・よ・と・や)",
+  "themes": [
+    {
+      "theme_id": "n5_b5_t1",
+      "theme_title": "1. Partículas finales: ね / よ",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Oración completa]</span> <span class='color-verbo'>です / ます</span> <span class='color-particula'>ね / よ</span>",
+        "explanation": "<p>Las partículas <b>ね (ne)</b> y <b>よ (yo)</b> se colocan siempre al <b>final absoluto de la oración</b> (justo después de <i>desu / masu / masen</i>) y marcan la actitud del hablante hacia quien escucha:</p><p>• <b>ね (ne) — Confirmación y empatía («¿verdad?», «¿no?», «eh»):</b> Se usa cuando <b>ambos comparten</b> la información o buscas que el otro esté de acuerdo contigo.<br>  Ej. <ruby>田中<rt>たなか</rt></ruby>さんは<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です<b>ね</b>。(El Sr. Tanaka es profesor de japonés, ¿verdad?)</p><p>• <b>よ (yo) — Información nueva o aviso («te digo que...», «que sepas que...»):</b> Se usa cuando le das al oyente un dato que <b>él no sabía</b>, cuando corriges un malentendido o cuando enfatizas algo.<br>  Ej. トイレはあそこです<b>よ</b>。(El baño está allí, ¡por si no lo sabías!)</p>",
+        "common_trap": "1) Nunca pongas <b>ね</b> o <b>よ</b> antes del verbo o de です (<s>学生ねです</s> ❌ → <b>学生ですね</b> ✅).<br>2) No uses <b>ね</b> cuando le das a alguien un dato nuevo que no conoce (por ejemplo, si te preguntan «¿Dónde está el baño?», respondes <b>あそこですよ</b>, nunca <s>あそこですね</s>).",
+        "examples": [
+          {
+            "ja": "<ruby>毎日<rt>まいにち</rt></ruby>、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しますね。",
+            "romaji": "Mainichi, nihongo o benkyou shimasu ne.",
+            "es": "Estudias japonés todos los días, ¿verdad? (Confirmación)"
+          },
+          {
+            "ja": "それは<ruby>私<rt>わたし</rt></ruby>の<ruby>傘<rt>かさ</rt></ruby>ですよ。",
+            "romaji": "Sore wa watashi no kasa desu yo.",
+            "es": "¡Oye, ese es mi paraguas! (Información nueva / aviso)"
+          },
+          {
+            "ja": "ここは<ruby>図書館<rt>としょかん</rt></ruby>じゃないですよ。",
+            "romaji": "Koko wa toshokan janai desu yo.",
+            "es": "Aquí no es la biblioteca, ¿eh? (Corrección amable)"
+          },
+          {
+            "ja": "そうですね。",
+            "romaji": "Sou desu ne.",
+            "es": "Sí, tienes razón / Así es. (Empatía / acuerdo)"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Alguien coge tu paraguas por error y tú se lo adviertes (dato que el otro no sabe)",
+          "a_ja": "あ、すみません。",
+          "a_romaji": "A, sumimasen.",
+          "a_es": "Ah, disculpe.",
+          "b_ja": "それは<ruby>私<rt>わたし</rt></ruby>の<ruby>傘<rt>かさ</rt></ruby>です [?]。",
+          "b_romaji": "Sore wa watashi no kasa desu [?].",
+          "b_es": "Ese es mi paraguas (te aviso).",
+          "options": [
+            { "ja": "よ", "romaji": "yo", "correct": true },
+            { "ja": "ね", "romaji": "ne", "correct": false },
+            { "ja": "か", "romaji": "ka", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "Al avisar de algo que la otra persona desconoce o corregir un error, usamos よ."
+        },
+        {
+          "type": "dialogue",
+          "context": "Confirmando un dato que crees recordar sobre tu compañero",
+          "a_ja": "マリアさんはスペイン<ruby>人<rt>じん</rt></ruby>です [?]。",
+          "a_romaji": "Maria-san wa supeinjin desu [?].",
+          "a_es": "María es española, ¿verdad?",
+          "b_ja": "はい、そうです。",
+          "b_romaji": "Hai, sou desu.",
+          "b_es": "Sí, así es.",
+          "options": [
+            { "ja": "ね", "romaji": "ne", "correct": true },
+            { "ja": "よ", "romaji": "yo", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "Cuando buscas confirmación («¿verdad?»), la partícula final es ね."
+        },
+        {
+          "type": "dialogue",
+          "context": "Un turista te pregunta dónde está la estación y tú le das la información nueva",
+          "a_ja": "すみません、<ruby>駅<rt>えき</rt></ruby>はどこですか。",
+          "a_romaji": "Sumimasen, eki wa doko desu ka.",
+          "a_es": "Disculpe, ¿dónde está la estación?",
+          "b_ja": "<ruby>駅<rt>えき</rt></ruby>はあそこです [?]。",
+          "b_romaji": "Eki wa asoko desu [?].",
+          "b_es": "La estación está allí (te informo).",
+          "options": [
+            { "ja": "よ", "romaji": "yo", "correct": true },
+            { "ja": "ね", "romaji": "ne", "correct": false },
+            { "ja": "か", "romaji": "ka", "correct": false },
+            { "ja": "も", "romaji": "mo", "correct": false }
+          ],
+          "explanation": "El oyente no sabe dónde está la estación; le entregas información nueva con よ."
+        },
+        {
+          "type": "dialogue",
+          "context": "Dos amigos hablan de que mañana es domingo y están de acuerdo",
+          "a_ja": "<ruby>明日<rt>あした</rt></ruby>は<ruby>日曜日<rt>にちようび</rt></ruby>ですね。",
+          "a_romaji": "Ashita wa nichiyoubi desu ne.",
+          "a_es": "Mañana es domingo, ¿verdad?",
+          "b_ja": "はい、そうです [?]。",
+          "b_romaji": "Hai, sou desu [?].",
+          "b_es": "Sí, así es (comparto lo que dices).",
+          "options": [
+            { "ja": "ね", "romaji": "ne", "correct": true },
+            { "ja": "よ", "romaji": "yo", "correct": false },
+            { "ja": "か", "romaji": "ka", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "そうですね es la expresión clásica para mostrar acuerdo y empatía."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>明日<rt>あした</rt></ruby>、<ruby>来<rt>き</rt></ruby>ません。",
+          "base_romaji": "Tanaka-san wa ashita, kimasen.",
+          "base_es": "El Sr. Tanaka no viene mañana.",
+          "instruction": "Añade el matiz de aviso porque tu compañero NO lo sabe («Oye, que mañana no viene Tanaka»)",
+          "options": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>明日<rt>あした</rt></ruby>、<ruby>来<rt>き</rt></ruby>ませんよ。", "romaji": "Tanaka-san wa ashita, kimasen yo.", "correct": true },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>明日<rt>あした</rt></ruby>、<ruby>来<rt>き</rt></ruby>ませんね。", "romaji": "Tanaka-san wa ashita, kimasen ne.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>明日<rt>あした</rt></ruby>、よ<ruby>来<rt>き</rt></ruby>ません。", "romaji": "Tanaka-san wa ashita, yo kimasen.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>明日<rt>あした</rt></ruby>、<ruby>来<rt>き</rt></ruby>ませんですよ。", "romaji": "Tanaka-san wa ashita, kimasen desu yo.", "correct": false }
+          ],
+          "explanation": "よ va pegado directamente al final de 来ません (sin añadir です)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "このコーヒーは<ruby>日本<rt>にほん</rt></ruby>のです。",
+          "base_romaji": "Kono koohii wa Nihon no desu.",
+          "base_es": "Este café es de Japón.",
+          "instruction": "Añade el matiz de confirmación («Este café es de Japón, ¿verdad?»)",
+          "options": [
+            { "ja": "このコーヒーは<ruby>日本<rt>にほん</rt></ruby>のですね。", "romaji": "Kono koohii wa Nihon no desu ne.", "correct": true },
+            { "ja": "このコーヒーは<ruby>日本<rt>にほん</rt></ruby>のですよ。", "romaji": "Kono koohii wa Nihon no desu yo.", "correct": false },
+            { "ja": "このコーヒーは<ruby>日本<rt>にほん</rt></ruby>ねです。", "romaji": "Kono koohii wa Nihon ne desu.", "correct": false },
+            { "ja": "このコーヒーねは<ruby>日本<rt>にほん</rt></ruby>のです。", "romaji": "Kono koohii ne wa Nihon no desu.", "correct": false }
+          ],
+          "explanation": "ね se coloca siempre después de です al final de la oración."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Aquí es la escuela, ¿verdad?",
+          "segments": [
+            { "ja": "ここ", "romaji": "koko" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby>ね", "romaji": "gakkou ne" },
+            { "ja": "です。", "romaji": "desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby> (y poner ね al final: ですね)", "romaji": "gakkou (desu ne)", "correct": true },
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby>よ", "romaji": "gakkou yo", "correct": false },
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby>の", "romaji": "gakkou no", "correct": false },
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby>を", "romaji": "gakkou o", "correct": false }
+          ],
+          "explanation": "Las partículas finales ね y よ jamás van antes de です; cierran toda la frase (学校ですね)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "¡Oye, el Sr. Yamada no bebe alcohol! (Le avisas a un amigo que iba a servirle)",
+          "segments": [
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは", "romaji": "Yamada-san wa" },
+            { "ja": "お<ruby>酒<rt>さけ</rt></ruby>を", "romaji": "osake o" },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みません", "romaji": "nomimasen" },
+            { "ja": "ね。", "romaji": "ne." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "よ。", "romaji": "yo.", "correct": true },
+            { "ja": "か。", "romaji": "ka.", "correct": false },
+            { "ja": "です。", "romaji": "desu.", "correct": false },
+            { "ja": "を。", "romaji": "o.", "correct": false }
+          ],
+          "explanation": "Estás advirtiendo de un dato nuevo para evitar un error, por lo tanto corresponde よ."
+        },
+        {
+          "type": "scramble",
+          "es": "¡Oye, ese libro no es mío!",
+          "expected": [
+            { "key": "sono", "ja": "その", "romaji": "sono" },
+            { "key": "hon", "ja": "<ruby>本<rt>ほん</rt></ruby>", "romaji": "hon" },
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>の", "romaji": "watashi no" },
+            { "key": "janai", "ja": "じゃないです", "romaji": "janai desu" },
+            { "key": "yo", "ja": "よ。", "romaji": "yo." }
+          ],
+          "distractors": [
+            { "key": "ne", "ja": "ね。", "romaji": "ne." }
+          ],
+          "explanation": "じゃないです + よ cierra la aclaración con tono informativo/amable."
+        },
+        {
+          "type": "scramble",
+          "es": "Vas a la empresa en tren todos los días, ¿verdad?",
+          "expected": [
+            { "key": "mainichi", "ja": "<ruby>毎日<rt>まいにち</rt></ruby>、", "romaji": "mainichi," },
+            { "key": "densha", "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>で", "romaji": "densha de" },
+            { "key": "kaisha", "ja": "<ruby>会社<rt>かいしゃ</rt></ruby>へ", "romaji": "kaisha e" },
+            { "key": "ikimasu", "ja": "<ruby>行<rt>い</rt></ruby>きます", "romaji": "ikimasu" },
+            { "key": "ne", "ja": "ね。", "romaji": "ne." }
+          ],
+          "distractors": [
+            { "key": "yo", "ja": "よ。", "romaji": "yo." },
+            { "key": "desu", "ja": "です", "romaji": "desu" }
+          ],
+          "explanation": "毎日 (sin に) + 電車で (medio) + 会社へ (destino) + 行きますね (confirmación)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b5_t2",
+      "theme_title": "2. Partícula と (Lista completa y compañía)",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Sust A]</span> <span class='color-particula'>と</span> <span class='color-objeto'>[Sust B]</span> &nbsp;|&nbsp; <span class='color-sujeto'>[Persona]</span> <span class='color-particula'>と</span> <span class='color-verbo'>[Verbo]</span>",
+        "explanation": "<p>La partícula <b>と (to)</b> tiene dos usos esenciales en N5:</p><p>1. <b>«Y» para enumerar una lista COMPLETA de sustantivos:</b> Al usar <b>と</b>, das a entender que mencionas <b>todos</b> los elementos de la lista (ni uno más).<br>• パン<b>と</b>コーヒーを<ruby>買<rt>か</rt></ruby>います。(Compro pan <b>y</b> café — solo esas dos cosas.)</p><p>2. <b>«Con [persona]» (compañía):</b> Indica la persona con la que haces una acción.<br>• <ruby>友達<rt>ともだち</rt></ruby><b>と</b><ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。(Veo una película <b>con</b> un amigo.)</p><p><i>Dato útil:</i> Si haces algo solo, se dice <b><ruby>一人<rt>ひとり</rt></ruby>で</b> (sin usar と).</p>",
+        "common_trap": "1) <b>と</b> solo conecta <b>sustantivos</b>; jamás une dos verbos ni dos frases (<s>パンを食べますとコーヒーを飲みます</s> ❌).<br>2) Nunca pongas <b>と</b> después del último elemento de la lista (<s>パンとコーヒーとを買います</s> ❌ → <b>パンとコーヒーを買います</b> ✅).",
+        "examples": [
+          {
+            "ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、パンと<ruby>卵<rt>たまご</rt></ruby>を<ruby>食<rt>た</rt></ruby>べます。",
+            "romaji": "Maiasa, pan to tamago o tabemasu.",
+            "es": "Todas las mañanas como pan y huevo. (Lista completa)"
+          },
+          {
+            "ja": "<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>友達<rt>ともだち</rt></ruby>と<ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Nichiyoubi ni tomodachi to Toukyou e ikimasu.",
+            "es": "El domingo voy a Tokio con un amigo. (Compañía)"
+          },
+          {
+            "ja": "マリアさんと<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>学生<rt>がくせい</rt></ruby>です。",
+            "romaji": "Maria-san to Tanaka-san wa gakusei desu.",
+            "es": "María y el Sr. Tanaka son estudiantes."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Te preguntan con quién vas al cine el sábado",
+          "a_ja": "<ruby>誰<rt>だれ</rt></ruby>と<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ますか。",
+          "a_romaji": "Dare to eiga o mimasu ka.",
+          "a_es": "¿Con quién ves la película?",
+          "b_ja": "マリアさん [?] <ruby>見<rt>み</rt></ruby>ます。",
+          "b_romaji": "Maria-san [?] mimasu.",
+          "b_es": "La veo con María.",
+          "options": [
+            { "ja": "と", "romaji": "to", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "Para indicar compañía («con alguien») siempre usamos [Persona] + と."
+        },
+        {
+          "type": "dialogue",
+          "context": "En la cafetería pides exactamente dos cosas (lista completa)",
+          "a_ja": "<ruby>何<rt>なに</rt></ruby>を<ruby>買<rt>か</rt></ruby>いますか。",
+          "a_romaji": "Nani o kaimasu ka.",
+          "a_es": "¿Qué compras?",
+          "b_ja": "パン [?] コーヒーを<ruby>買<rt>か</rt></ruby>います。",
+          "b_romaji": "Pan [?] koohii o kaimasu.",
+          "b_es": "Compro pan y café.",
+          "options": [
+            { "ja": "と", "romaji": "to", "correct": true },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "も", "romaji": "mo", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "と une dos sustantivos (パンとコーヒー) en una lista cerrada."
+        },
+        {
+          "type": "dialogue",
+          "context": "¡Contraste! Aquí NO vas acompañado, vas solo (一人で)",
+          "a_ja": "<ruby>誰<rt>だれ</rt></ruby>と<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Dare to toshokan e ikimasu ka.",
+          "a_es": "¿Con quién vas a la biblioteca?",
+          "b_ja": "<ruby>一人<rt>ひとり</rt></ruby> [?] <ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Hitori [?] ikimasu.",
+          "b_es": "Voy solo.",
+          "options": [
+            { "ja": "で", "romaji": "de", "correct": true },
+            { "ja": "と", "romaji": "to", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "«Solo / por uno mismo» es la expresión fija 一人で (hitori de), nunca 一人と."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>明日<rt>あした</rt></ruby>、デパートへ<ruby>行<rt>い</rt></ruby>きます。",
+          "base_romaji": "Ashita, depaato e ikimasu.",
+          "base_es": "Mañana voy a los grandes almacenes.",
+          "instruction": "Añade que vas «con un amigo» (友達)",
+          "options": [
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>とデパートへ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Ashita, tomodachi to depaato e ikimasu.", "correct": true },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>でデパートへ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Ashita, tomodachi de depaato e ikimasu.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>をデパートへ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Ashita, tomodachi o depaato e ikimasu.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、デパートと<ruby>友達<rt>ともだち</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Ashita, depaato to tomodachi e ikimasu.", "correct": false }
+          ],
+          "explanation": "El acompañante lleva と (友達と) y el destino conserva へ (デパートへ)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>土曜日<rt>どようび</rt></ruby>に<ruby>休<rt>やす</rt></ruby>みます。",
+          "base_romaji": "Doyoubi ni yasumimasu.",
+          "base_es": "El sábado descanso.",
+          "instruction": "Incluye también el domingo («Descanso el sábado y el domingo»)",
+          "options": [
+            { "ja": "<ruby>土曜日<rt>どようび</rt></ruby>と<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>休<rt>やす</rt></ruby>みます。", "romaji": "Doyoubi to nichiyoubi ni yasumimasu.", "correct": true },
+            { "ja": "<ruby>土曜日<rt>どようび</rt></ruby>と<ruby>日曜日<rt>にちようび</rt></ruby>とに<ruby>休<rt>やす</rt></ruby>みます。", "romaji": "Doyoubi to nichiyoubi to ni yasumimasu.", "correct": false },
+            { "ja": "<ruby>土曜日<rt>どようび</rt></ruby>の<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>休<rt>やす</rt></ruby>みます。", "romaji": "Doyoubi no nichiyoubi ni yasumimasu.", "correct": false },
+            { "ja": "<ruby>土曜日<rt>どようび</rt></ruby>で<ruby>日曜日<rt>にちようび</rt></ruby>に<ruby>休<rt>やす</rt></ruby>みます。", "romaji": "Doyoubi de nichiyoubi ni yasumimasu.", "correct": false }
+          ],
+          "explanation": "と conecta los dos días (土曜日と日曜日) y la partícula de tiempo に va una sola vez al final del bloque."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Compro un libro y un bolígrafo.",
+          "segments": [
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>", "romaji": "hon" },
+            { "ja": "と", "romaji": "to" },
+            { "ja": "ペンと", "romaji": "pen to" },
+            { "ja": "を<ruby>買<rt>か</rt></ruby>います。", "romaji": "o kaimasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "ペン", "romaji": "pen", "correct": true },
+            { "ja": "ペンや", "romaji": "pen ya", "correct": false },
+            { "ja": "ペンの", "romaji": "pen no", "correct": false },
+            { "ja": "ペンで", "romaji": "pen de", "correct": false }
+          ],
+          "explanation": "と solo va ENTRE los sustantivos, nunca después del último: 本とペンを買います."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Hablo japonés con el Sr. Tanaka.",
+          "segments": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+            { "ja": "で", "romaji": "de" },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>を", "romaji": "nihongo o" },
+            { "ja": "<ruby>話<rt>はな</rt></ruby>します。", "romaji": "hanashimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "と", "romaji": "to", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "Con una persona (田中さん) para indicar compañía se usa と, nunca で."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Yamada y el Sr. Tanaka son empleados de empresa.",
+          "segments": [
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さん", "romaji": "Yamada-san" },
+            { "ja": "の", "romaji": "no" },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは", "romaji": "Tanaka-san wa" },
+            { "ja": "<ruby>会社員<rt>かいしゃいん</rt></ruby>です。", "romaji": "kaishain desu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "と", "romaji": "to", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "の indicaría pertenencia («el Tanaka de Yamada»). Para unir dos sujetos («y») usamos と."
+        },
+        {
+          "type": "scramble",
+          "es": "El domingo juego al tenis con el Sr. Tanaka.",
+          "expected": [
+            { "key": "nichiyoubi", "ja": "<ruby>日曜日<rt>にちようび</rt></ruby>に", "romaji": "nichiyoubi ni" },
+            { "key": "tanaka", "ja": "<ruby>田中<rt>たなか</rt></ruby>さん", "romaji": "Tanaka-san" },
+            { "key": "to", "ja": "と", "romaji": "to" },
+            { "key": "tenisu", "ja": "テニスを", "romaji": "tenisu o" },
+            { "key": "shimasu", "ja": "します。", "romaji": "shimasu." }
+          ],
+          "distractors": [
+            { "key": "de", "ja": "で", "romaji": "de" }
+          ],
+          "explanation": "日曜日に (tiempo) + 田中さんと (compañía) + テニスをします."
+        },
+        {
+          "type": "scramble",
+          "es": "En el supermercado compro pescado y agua.",
+          "expected": [
+            { "key": "suupaa", "ja": "スーパーで", "romaji": "suupaa de" },
+            { "key": "sakana", "ja": "<ruby>魚<rt>さかな</rt></ruby>", "romaji": "sakana" },
+            { "key": "to", "ja": "と", "romaji": "to" },
+            { "key": "mizu", "ja": "<ruby>水<rt>みず</rt></ruby>", "romaji": "mizu" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "kaimasu", "ja": "<ruby>買<rt>か</rt></ruby>います。", "romaji": "kaimasu." }
+          ],
+          "distractors": [
+            { "key": "ni", "ja": "に", "romaji": "ni" }
+          ],
+          "explanation": "スーパーで (lugar de acción) + 魚と水を (lista completa + objeto directo) + 買います."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b5_t3",
+      "theme_title": "3. Partícula や (Lista incompleta: «y otros»)",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Sust A]</span> <span class='color-particula'>や</span> <span class='color-objeto'>[Sust B]</span> (<span class='color-particula'>など</span>) <span class='color-particula'>を / は</span> <span class='color-verbo'>[Verbo]</span>",
+        "explanation": "<p>La partícula <b>や (ya)</b> también une sustantivos («y»), pero con una diferencia clave respecto a <b>と</b>: indica una <b>lista INCOMPLETA o de ejemplos</b> (das a entender que hay más cosas aparte de las que nombras).</p><p>Muy a menudo se remata al final de la enumeración con <b>など (nado)</b> («etcétera / entre otros»):</p><p>• <b>と (lista cerrada):</b> パン<b>と</b><ruby>魚<rt>さかな</rt></ruby>を<ruby>買<rt>か</rt></ruby>います。(Compro pan y pescado — <i>nada más</i>.)<br>• <b>や (lista abierta):</b> パン<b>や</b><ruby>魚<rt>さかな</rt></ruby>(など)を<ruby>買<rt>か</rt></ruby>います。(Compro pan, pescado <i>y otras cosas más</i>.)</p><p>Fíjate en que <b>など</b> es opcional, pero cuando aparece va justo después del último sustantivo y antes de la partícula (<b>〜や〜などを</b>).</p>",
+        "common_trap": "1) No mezcles <b>と</b> y <b>や</b> en la misma enumeración (<s>本とペンやノート</s> ❌ → usa solo <b>や</b> si es abierta, o solo <b>と</b> si es cerrada).<br>2) No uses <b>や</b> para decir «con alguien» (<s>友達や行きます</s> ❌ → <b>友達と行きます</b> ✅).<br>3) Como と, <b>や</b> solo une sustantivos, nunca verbos.",
+        "examples": [
+          {
+            "ja": "スーパーでパンや<ruby>魚<rt>さかな</rt></ruby>などを<ruby>買<rt>か</rt></ruby>います。",
+            "romaji": "Suupaa de pan ya sakana nado o kaimasu.",
+            "es": "En el supermercado compro pan, pescado y otras cosas."
+          },
+          {
+            "ja": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>本<rt>ほん</rt></ruby>や<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+            "romaji": "Toshokan de hon ya shinbun o yomimasu.",
+            "es": "En la biblioteca leo libros, periódicos (entre otras cosas)."
+          },
+          {
+            "ja": "<ruby>東京<rt>とうきょう</rt></ruby>や<ruby>京都<rt>きょうと</rt></ruby>へ行きます。",
+            "romaji": "Toukyou ya Kyouto e ikimasu.",
+            "es": "Voy a Tokio, Kioto (y otros lugares)."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Dices algunos ejemplos de lo que compras normalmente en el supermercado (hay más cosas)",
+          "a_ja": "スーパーで<ruby>何<rt>なに</rt></ruby>を<ruby>買<rt>か</rt></ruby>いますか。",
+          "a_romaji": "Suupaa de nani o kaimasu ka.",
+          "a_es": "¿Qué sueles comprar en el supermercado?",
+          "b_ja": "パン [?] <ruby>魚<rt>さかな</rt></ruby>などを<ruby>買<rt>か</rt></ruby>います。",
+          "b_romaji": "Pan [?] sakana nado o kaimasu.",
+          "b_es": "Compro pan, pescado, etc.",
+          "options": [
+            { "ja": "や", "romaji": "ya", "correct": true },
+            { "ja": "と", "romaji": "to", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "Al ser una lista de ejemplos acompañada de など («etc.»), la partícula adecuada es や."
+        },
+        {
+          "type": "dialogue",
+          "context": "Contraste: aquí vas acompañado de una persona, NO es una lista de cosas",
+          "a_ja": "<ruby>誰<rt>だれ</rt></ruby>と<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Dare to Kyouto e ikimasu ka.",
+          "a_es": "¿Con quién vas a Kioto?",
+          "b_ja": "<ruby>友達<rt>ともだち</rt></ruby> [?] <ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Tomodachi [?] ikimasu.",
+          "b_es": "Voy con un amigo.",
+          "options": [
+            { "ja": "と", "romaji": "to", "correct": true },
+            { "ja": "や", "romaji": "ya", "correct": false },
+            { "ja": "など", "romaji": "nado", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false }
+          ],
+          "explanation": "¡Ojo! や nunca significa «con». Para compañía siempre es と."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、コーヒーとパンを<ruby>買<rt>か</rt></ruby>います。",
+          "base_romaji": "Maiasa, koohii to pan o kaimasu.",
+          "base_es": "Todas las mañanas compro (solo) café y pan.",
+          "instruction": "Cámbiala a lista abierta («café, pan y otras cosas») usando や y など",
+          "options": [
+            { "ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、コーヒーやパンなどを<ruby>買<rt>か</rt></ruby>います。", "romaji": "Maiasa, koohii ya pan nado o kaimasu.", "correct": true },
+            { "ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、コーヒーとパンなどを<ruby>買<rt>か</rt></ruby>います。", "romaji": "Maiasa, koohii to pan nado o kaimasu.", "correct": false },
+            { "ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、コーヒーやパンやを<ruby>買<rt>か</rt></ruby>います。", "romaji": "Maiasa, koohii ya pan ya o kaimasu.", "correct": false },
+            { "ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、コーヒーなどパンやを<ruby>買<rt>か</rt></ruby>います。", "romaji": "Maiasa, koohii nado pan ya o kaimasu.", "correct": false }
+          ],
+          "explanation": "Sustituimos と por や y colocamos など justo después del último sustantivo y antes de を."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+          "base_romaji": "Hon o yomimasu.",
+          "base_es": "Leo libros.",
+          "instruction": "Amplíala como ejemplos: «Leo libros, periódicos (新聞), entre otras cosas»",
+          "options": [
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>や<ruby>新聞<rt>しんぶん</rt></ruby>などを<ruby>読<rt>よ</rt></ruby>みます。", "romaji": "Hon ya shinbun nado o yomimasu.", "correct": true },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>や<ruby>新聞<rt>しんぶん</rt></ruby>をなど<ruby>読<rt>よ</rt></ruby>みます。", "romaji": "Hon ya shinbun o nado yomimasu.", "correct": false },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>の<ruby>新聞<rt>しんぶん</rt></ruby>などを<ruby>読<rt>よ</rt></ruby>みます。", "romaji": "Hon no shinbun nado o yomimasu.", "correct": false },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>や<ruby>新聞<rt>しんぶん</rt></ruby>やを<ruby>読<rt>よ</rt></ruby>みます。", "romaji": "Hon ya shinbun ya o yomimasu.", "correct": false }
+          ],
+          "explanation": "など siempre va ANTES de la partícula を: 本や新聞などを読みます."
+        },
+        {
+          "type": "dialogue",
+          "context": "Planes de viaje por Japón (nombras dos ciudades de varias que visitarás)",
+          "a_ja": "<ruby>日本<rt>にほん</rt></ruby>でどこへ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Nihon de doko e ikimasu ka.",
+          "a_es": "¿A dónde vas en Japón?",
+          "b_ja": "<ruby>東京<rt>とうきょう</rt></ruby> [?] <ruby>京都<rt>きょうと</rt></ruby>などへ行きます。",
+          "b_romaji": "Toukyou [?] Kyouto nado e ikimasu.",
+          "b_es": "Voy a Tokio, Kioto y otros sitios.",
+          "options": [
+            { "ja": "や", "romaji": "ya", "correct": true },
+            { "ja": "と", "romaji": "to", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "Al incluir など para dejar abierta la lista de ciudades, corresponde や."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "En mi bolso llevo libros, bolígrafos, etc. (aquí: compro libros, bolígrafos, etc.)",
+          "segments": [
+            { "ja": "デパートで", "romaji": "depaato de" },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>とペンや", "romaji": "hon to pen ya" },
+            { "ja": "かばんなどを", "romaji": "kaban nado o" },
+            { "ja": "<ruby>買<rt>か</rt></ruby>います。", "romaji": "kaimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>やペンや", "romaji": "hon ya pen ya", "correct": true },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>をペンと", "romaji": "hon o pen to", "correct": false },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>のペンや", "romaji": "hon no pen ya", "correct": false },
+            { "ja": "<ruby>本<rt>ほん</rt></ruby>とペンと", "romaji": "hon to pen to", "correct": false }
+          ],
+          "explanation": "No se mezclan と y や en la misma enumeración. En una lista abierta con など, usa や entre cada elemento."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Bebo té verde, café y otras bebidas.",
+          "segments": [
+            { "ja": "お<ruby>茶<rt>ちゃ</rt></ruby>", "romaji": "ocha" },
+            { "ja": "や", "romaji": "ya" },
+            { "ja": "コーヒーを", "romaji": "koohii o" },
+            { "ja": "など<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "nado nomimasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "コーヒーなどを (quitando など de detrás)", "romaji": "koohii nado o", "correct": true },
+            { "ja": "コーヒーやを", "romaji": "koohii ya o", "correct": false },
+            { "ja": "コーヒーとを", "romaji": "koohii to o", "correct": false },
+            { "ja": "コーヒーに", "romaji": "koohii ni", "correct": false }
+          ],
+          "explanation": "など forma parte del bloque nominal y siempre va ANTES de を (コーヒーなどを飲みます)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Estudio japonés e inglés (entre otros idiomas).",
+          "segments": [
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>", "romaji": "nihongo" },
+            { "ja": "や", "romaji": "ya" },
+            { "ja": "<ruby>英語<rt>えいご</rt></ruby>や", "romaji": "eigo ya" },
+            { "ja": "を<ruby>勉強<rt>べんきょう</rt></ruby>します。", "romaji": "o benkyou shimasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>英語<rt>えいご</rt></ruby> (o <ruby>英語<rt>えいご</rt></ruby>など)", "romaji": "eigo (o eigo nado)", "correct": true },
+            { "ja": "<ruby>英語<rt>えいご</rt></ruby>と", "romaji": "eigo to", "correct": false },
+            { "ja": "<ruby>英語<rt>えいご</rt></ruby>で", "romaji": "eigo de", "correct": false },
+            { "ja": "<ruby>英語<rt>えいご</rt></ruby>の", "romaji": "eigo no", "correct": false }
+          ],
+          "explanation": "Igual que と, や nunca va después del último sustantivo de la lista."
+        },
+        {
+          "type": "scramble",
+          "es": "En casa veo películas, la televisión, etc.",
+          "expected": [
+            { "key": "uchi", "ja": "うちで", "romaji": "uchi de" },
+            { "key": "eiga", "ja": "<ruby>映画<rt>えいが</rt></ruby>", "romaji": "eiga" },
+            { "key": "ya", "ja": "や", "romaji": "ya" },
+            { "key": "terebi", "ja": "テレビ", "romaji": "terebi" },
+            { "key": "nado", "ja": "など", "romaji": "nado" },
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "mimasu", "ja": "<ruby>見<rt>み</rt></ruby>ます。", "romaji": "mimasu." }
+          ],
+          "distractors": [
+            { "key": "to", "ja": "と", "romaji": "to" }
+          ],
+          "explanation": "うちで (lugar de acción) + 映画やテレビなどを (lista abierta) + 見ます."
+        },
+        {
+          "type": "scramble",
+          "es": "Compro zapatos (くつ), paraguas, etc. con María.",
+          "expected": [
+            { "key": "maria", "ja": "マリアさんと", "romaji": "Maria-san to" },
+            { "key": "kutsu", "ja": "くつ", "romaji": "kutsu" },
+            { "key": "ya", "ja": "や", "romaji": "ya" },
+            { "key": "kasa", "ja": "<ruby>傘<rt>かさ</rt></ruby>", "romaji": "kasa" },
+            { "key": "nado", "ja": "などを", "romaji": "nado o" },
+            { "key": "kaimasu", "ja": "<ruby>買<rt>か</rt></ruby>います。", "romaji": "kaimasu." }
+          ],
+          "distractors": [
+            { "key": "maria_ya", "ja": "マリアさんや", "romaji": "Maria-san ya" }
+          ],
+          "explanation": "Aquí conviven ambas partículas con sus funciones exactas: と para compañía (マリアさんと) y や〜など para la lista abierta de compras."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b5_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 5",
+      "items": [
+        {
+          "type": "dialogue",
+          "context": "Le corriges amablemente a alguien que cree que hoy es lunes (dato que el otro no sabe)",
+          "a_ja": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>月曜日<rt>げつようび</rt></ruby>ですね。",
+          "a_romaji": "Kyou wa getsuyoubi desu ne.",
+          "a_es": "Hoy es lunes, ¿verdad?",
+          "b_ja": "いいえ、<ruby>火曜日<rt>かようび</rt></ruby>です [?]。",
+          "b_romaji": "Iie, kayoubi desu [?].",
+          "b_es": "No, ¡es martes!",
+          "options": [
+            { "ja": "よ", "romaji": "yo", "correct": true },
+            { "ja": "ね", "romaji": "ne", "correct": false },
+            { "ja": "か", "romaji": "ka", "correct": false },
+            { "ja": "と", "romaji": "to", "correct": false }
+          ],
+          "explanation": "Al corregir un error con información nueva para el oyente, siempre usamos よ."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablas de algunas cosas que estudias (lista abierta con など)",
+          "a_ja": "<ruby>大学<rt>だいがく</rt></ruby>で<ruby>何<rt>なに</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
+          "a_romaji": "Daigaku de nani o benkyou shimasu ka.",
+          "a_es": "¿Qué estudias en la universidad?",
+          "b_ja": "<ruby>日本語<rt>にほんご</rt></ruby> [?] <ruby>英語<rt>えいご</rt></ruby>などを<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+          "b_romaji": "Nihongo [?] eigo nado o benkyou shimasu.",
+          "b_es": "Estudio japonés, inglés, etc.",
+          "options": [
+            { "ja": "や", "romaji": "ya", "correct": true },
+            { "ja": "と", "romaji": "to", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "や combina con など para dar ejemplos dentro de una lista incompleta."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+          "base_romaji": "Ashita, eiga o mimasu.",
+          "base_es": "Mañana veo una película.",
+          "instruction": "Añade «con el Sr. Yamada» (山田さん) y busca confirmación al final («¿verdad?»)",
+          "options": [
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>山田<rt>やまだ</rt></ruby>さんと<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ますね。", "romaji": "Ashita, Yamada-san to eiga o mimasu ne.", "correct": true },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>山田<rt>やまだ</rt></ruby>さんや<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ますね。", "romaji": "Ashita, Yamada-san ya eiga o mimasu ne.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>山田<rt>やまだ</rt></ruby>さんと<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ますよ。", "romaji": "Ashita, Yamada-san to eiga o mimasu yo.", "correct": false },
+            { "ja": "<ruby>明日<rt>あした</rt></ruby>、<ruby>山田<rt>やまだ</rt></ruby>さんで<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ますね。", "romaji": "Ashita, Yamada-san de eiga o mimasu ne.", "correct": false }
+          ],
+          "explanation": "Compañía con persona → と (山田さんと); confirmación al final → ね (見ますね)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Voy a la biblioteca con un amigo.",
+          "segments": [
+            { "ja": "<ruby>友達<rt>ともだち</rt></ruby>", "romaji": "tomodachi" },
+            { "ja": "や", "romaji": "ya" },
+            { "ja": "<ruby>図書館<rt>としょかん</rt></ruby>へ", "romaji": "toshokan e" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "と", "romaji": "to", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "や no expresa compañía; para «con un amigo» siempre usamos 友達と."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El sábado compro pan, agua y otras cosas.",
+          "segments": [
+            { "ja": "<ruby>土曜日<rt>どようび</rt></ruby>に", "romaji": "doyoubi ni" },
+            { "ja": "パンや", "romaji": "pan ya" },
+            { "ja": "<ruby>水<rt>みず</rt></ruby>をなど", "romaji": "mizu o nado" },
+            { "ja": "<ruby>買<rt>か</rt></ruby>います。", "romaji": "kaimasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>水<rt>みず</rt></ruby>などを", "romaji": "mizu nado o", "correct": true },
+            { "ja": "<ruby>水<rt>みず</rt></ruby>やを", "romaji": "mizu ya o", "correct": false },
+            { "ja": "<ruby>水<rt>みず</rt></ruby>とを", "romaji": "mizu to o", "correct": false },
+            { "ja": "<ruby>水<rt>みず</rt></ruby>など", "romaji": "mizu nado", "correct": false }
+          ],
+          "explanation": "など siempre va delante de la partícula を: 水などを買います."
+        },
+        {
+          "type": "scramble",
+          "es": "El domingo estudio con María en la biblioteca, ¿eh? (aviso)",
+          "expected": [
+            { "key": "nichiyoubi", "ja": "<ruby>日曜日<rt>にちようび</rt></ruby>に", "romaji": "nichiyoubi ni" },
+            { "key": "maria", "ja": "マリアさんと", "romaji": "Maria-san to" },
+            { "key": "toshokan", "ja": "<ruby>図書館<rt>としょかん</rt></ruby>で", "romaji": "toshokan de" },
+            { "key": "benkyou", "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>します", "romaji": "benkyou shimasu" },
+            { "key": "yo", "ja": "よ。", "romaji": "yo." }
+          ],
+          "distractors": [
+            { "key": "ne", "ja": "ね。", "romaji": "ne." },
+            { "key": "ya", "ja": "マリアさんや", "romaji": "Maria-san ya" }
+          ],
+          "explanation": "日曜日に (tiempo) + マリアさんと (compañía) + 図書館で (lugar de acción) + 勉強しますよ (aviso)."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>私<rt>わたし</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>に<ruby>友達<rt>ともだち</rt></ruby>とデパートへ<ruby>行<rt>い</rt></ruby>きます。デパートで<ruby>本<rt>ほん</rt></ruby>やペンなどを<ruby>買<rt>か</rt></ruby>います。それから、レストランでパンとコーヒーを<ruby>食<rt>た</rt></ruby>べます。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>でうちで<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます。<ruby>田中<rt>たなか</rt></ruby>さんも<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きますね。",
+          "romaji_support": "Watashi wa doyoubi ni tomodachi to depaato e ikimasu. Depaato de hon ya pen nado o kaimasu. Sorekara, resutoran de pan to koohii o tabemasu. Nichiyoubi wa hitori de uchi de ongaku o kikimasu. Tanaka-san mo ongaku o kikimasu ne.",
+          "es_support": "El sábado voy a los grandes almacenes con un amigo. En los grandes almacenes compro libros, bolígrafos y otras cosas. Después, en el restaurante tomo pan y café. El domingo escucho música solo en casa. El Sr. Tanaka también escucha música, ¿verdad?",
+          "questions": [
+            {
+              "question": "¿Con quién va a los grandes almacenes el sábado?",
+              "options": [
+                "Solo",
+                "Con un amigo",
+                "Con el Sr. Tanaka"
+              ],
+              "expected": "Con un amigo"
+            },
+            {
+              "question": "¿Qué indica «本やペンなどを買います»?",
+              "options": [
+                "Que compra únicamente un libro y un bolígrafo",
+                "Que compra libros, bolígrafos y otras cosas más",
+                "Que no compra ni libros ni bolígrafos"
+              ],
+              "expected": "Que compra libros, bolígrafos y otras cosas más"
+            },
+            {
+              "question": "¿Qué hace el narrador el domingo?",
+              "options": [
+                "Escucha música solo en casa",
+                "Va al restaurante con un amigo",
+                "Va a los grandes almacenes"
+              ],
+              "expected": "Escucha música solo en casa"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

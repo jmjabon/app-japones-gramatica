@@ -1,0 +1,924 @@
+{
+  "block_id": "n5_b8",
+  "block_title": "Bloque 8: Adjetivos, Gustos y Cambios de Estado",
+  "themes": [
+    {
+      "theme_id": "n5_b8_t1",
+      "theme_title": "1. Adjetivos tipo I (い): Presente, Pasado y Excepción いい",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Raíz]</span> + <span class='color-verbo'>い / くない / かった / くなかった</span> + です",
+        "explanation": "<p>Los <b>adjetivos-i (い)</b> se conjugan directamente en su propia terminación (quitando la <b>い</b> final), y <b>です</b> al final solo añade cortesía (no cambia a でした):</p><p>• <b>Presente afirmativo:</b> <ruby>高<rt>たか</rt></ruby><b>い</b>です (es caro/alto)<br>• <b>Presente negativo:</b> <ruby>高<rt>たか</rt></ruby><b>くない</b>です (no es caro)<br>• <b>Pasado afirmativo:</b> <ruby>高<rt>たか</rt></ruby><b>かった</b>です (era/fue caro)<br>• <b>Pasado negativo:</b> <ruby>高<rt>たか</rt></ruby><b>くなかった</b>です (no era/fue caro)</p><p><b>Delante de un sustantivo:</b> Se pegan directamente sin ninguna partícula:<br>• <b><ruby>新<rt>あたら</rt></ruby>しい</b><ruby>車<rt>くるま</rt></ruby> (un coche nuevo) / <b><ruby>暑<rt>あつ</rt></ruby>い</b><ruby>日<rt>ひ</rt></ruby> (un día caluroso).</p><p><b>Excepción obligatoria — いい (bueno):</b> En todas las conjugaciones recupera su raíz original <b>よ-</b>:<br>• いいです → <b>よくない</b>です → <b>よかった</b>です → <b>よくなかった</b>です.</p>",
+        "common_trap": "1) Nunca niegues un adjetivo-i con <b>じゃないです / ではありません</b> (<s>高いじゃないです</s> ❌ → <b>高くないです</b> ✅).<br>2) Nunca pongas <b>でした</b> detrás de un adjetivo-i (<s>高いでした</s> ❌ → <b>高かったです</b> ✅).<br>3) Nunca conjugues いい como <s>いくない</s> ni <s>いかった</s>; siempre usa la raíz <b>よ-</b> (<b>よくない / よかった</b>).",
+        "examples": [
+          {
+            "ja": "このコーヒーは<ruby>熱<rt>あつ</rt></ruby>いです。",
+            "romaji": "Kono koohii wa atsui desu.",
+            "es": "Este café está caliente."
+          },
+          {
+            "ja": "その<ruby>本<rt>ほん</rt></ruby>はあまり<ruby>高<rt>たか</rt></ruby>くないです。",
+            "romaji": "Sono hon wa amari takakunai desu.",
+            "es": "Ese libro no es muy caro."
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>はとても<ruby>面白<rt>おもしろ</rt></ruby>かったです。",
+            "romaji": "Kinou no eiga wa totemo omoshirokatta desu.",
+            "es": "La película de ayer fue muy interesante."
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がよくなかったです。",
+            "romaji": "Kinou wa tenki ga yokunakatta desu.",
+            "es": "Ayer el tiempo no fue bueno."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いです。",
+          "base_romaji": "Kono hon wa takai desu.",
+          "base_es": "Este libro es caro.",
+          "instruction": "Pásala a presente negativo («Este libro no es caro»)",
+          "options": [
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>くないです。", "romaji": "Kono hon wa takakunai desu.", "correct": true },
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いじゃないです。", "romaji": "Kono hon wa takai janai desu.", "correct": false },
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>いくないです。", "romaji": "Kono hon wa takaikunai desu.", "correct": false },
+            { "ja": "この<ruby>本<rt>ほん</rt></ruby>は<ruby>高<rt>たか</rt></ruby>くありませんでした。", "romaji": "Kono hon wa takaku arimasen deshita.", "correct": false }
+          ],
+          "explanation": "En los adjetivos-i se quita la い final y se añade くない delante de です: 高い → 高くないです."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>いです。",
+          "base_romaji": "Kyou wa atsui desu.",
+          "base_es": "Hoy hace calor.",
+          "instruction": "Pásala a pasado afirmativo («Ayer hizo calor», usando 昨日)",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>かったです。", "romaji": "Kinou wa atsukatta desu.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>いでした。", "romaji": "Kinou wa atsui deshita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>いかったです。", "romaji": "Kinou wa atsuikatta desu.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>かったでした。", "romaji": "Kinou wa atsukatta deshita.", "correct": false }
+          ],
+          "explanation": "Para el pasado afirmativo de adjetivos-i, quitamos い y añadimos かった + です (暑かったです)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "このテストは<ruby>難<rt>むずか</rt></ruby>しいです。",
+          "base_romaji": "Kono tesuto wa muzukashii desu.",
+          "base_es": "Este examen es difícil.",
+          "instruction": "Pásala a pasado negativo («No fue difícil»)",
+          "options": [
+            { "ja": "このテストは<ruby>難<rt>むずか</rt></ruby>しくなかったです。", "romaji": "Kono tesuto wa muzukashikunakatta desu.", "correct": true },
+            { "ja": "このテストは<ruby>難<rt>むずか</rt></ruby>しくないでした。", "romaji": "Kono tesuto wa muzukashikunai deshita.", "correct": false },
+            { "ja": "このテストは<ruby>難<rt>むずか</rt></ruby>しいじゃなかったです。", "romaji": "Kono tesuto wa muzukashii janakatta desu.", "correct": false },
+            { "ja": "このテストは<ruby>難<rt>むずか</rt></ruby>しくなかったでした。", "romaji": "Kono tesuto wa muzukashikunakatta deshita.", "correct": false }
+          ],
+          "explanation": "Pasado negativo de adjetivos-i: quitar い y añadir くなかった + です."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がいいです。",
+          "base_romaji": "Kyou wa tenki ga ii desu.",
+          "base_es": "Hoy hace buen tiempo.",
+          "instruction": "¡Excepción いい! Pásala a pasado afirmativo («Ayer hizo buen tiempo»)",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がよかったです。", "romaji": "Kinou wa tenki ga yokatta desu.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がいかったです。", "romaji": "Kinou wa tenki ga ikatta desu.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がいいでした。", "romaji": "Kinou wa tenki ga ii deshita.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>天気<rt>てんき</rt></ruby>がよかったでした。", "romaji": "Kinou wa tenki ga yokatta deshita.", "correct": false }
+          ],
+          "explanation": "いい siempre cambia su raíz a よ- al conjugarse: いい → よかったです."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando qué tal estuvo la película de ayer",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>の<ruby>映画<rt>えいが</rt></ruby>は<ruby>面白<rt>おもしろ</rt></ruby>かったですか。",
+          "a_romaji": "Kinou no eiga wa omoshirokatta desu ka.",
+          "a_es": "¿Estuvo interesante la película de ayer?",
+          "b_ja": "いいえ、あまり [?]。",
+          "b_romaji": "Iie, amari [?].",
+          "b_es": "No, no estuvo muy interesante.",
+          "options": [
+            { "ja": "<ruby>面白<rt>おもしろ</rt></ruby>くなかったです", "romaji": "omoshirokunakatta desu", "correct": true },
+            { "ja": "<ruby>面白<rt>おもしろ</rt></ruby>くないです", "romaji": "omoshirokunai desu", "correct": false },
+            { "ja": "<ruby>面白<rt>おもしろ</rt></ruby>かったです", "romaji": "omoshirokatta desu", "correct": false },
+            { "ja": "<ruby>面白<rt>おもしろ</rt></ruby>いじゃなかったです", "romaji": "omoshiroi janakatta desu", "correct": false }
+          ],
+          "explanation": "La pregunta está en pasado (面白かった) y lleva あまり, así que respondemos en pasado negativo: 面白くなかったです."
+        },
+        {
+          "type": "dialogue",
+          "context": "Probando un ramen en un restaurante",
+          "a_ja": "そのラーメンはおいしいですか。",
+          "a_romaji": "Sono raamen wa oishii desu ka.",
+          "a_es": "¿Está rico ese ramen?",
+          "b_ja": "はい、とても [?] よ。",
+          "b_romaji": "Hai, totemo [?] yo.",
+          "b_es": "Sí, ¡está muy rico!",
+          "options": [
+            { "ja": "おいしいです", "romaji": "oishii desu", "correct": true },
+            { "ja": "おいしくないです", "romaji": "oishikunai desu", "correct": false },
+            { "ja": "おいしです", "romaji": "oishi desu", "correct": false },
+            { "ja": "おいしいなです", "romaji": "oishii na desu", "correct": false }
+          ],
+          "explanation": "おいし termina en doble い (おいしい) y conserva la い final en presente afirmativo."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Ayer hizo frío (寒い / さむい).",
+          "segments": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>は", "romaji": "kinou wa" },
+            { "ja": "とても", "romaji": "totemo" },
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>いでした。", "romaji": "samui deshita." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>かったです。", "romaji": "samukatta desu.", "correct": true },
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>かったでした。", "romaji": "samukatta deshita.", "correct": false },
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>いだった。", "romaji": "samui datta.", "correct": false },
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>くなかったです。", "romaji": "samukunakatta desu.", "correct": false }
+          ],
+          "explanation": "Los adjetivos-i no usan でした; el pasado es 寒かったです."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Este bolso no es bueno (いい).",
+          "segments": [
+            { "ja": "このかばん", "romaji": "kono kaban" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "あまり", "romaji": "amari" },
+            { "ja": "いくないです。", "romaji": "ikunai desu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "よくないです。", "romaji": "yokunai desu.", "correct": true },
+            { "ja": "いいじゃないです。", "romaji": "ii janai desu.", "correct": false },
+            { "ja": "よかったです。", "romaji": "yokatta desu.", "correct": false },
+            { "ja": "いいくないです。", "romaji": "iikunai desu.", "correct": false }
+          ],
+          "explanation": "いい es irregular y en negativa siempre cambia a よくないです."
+        },
+        {
+          "type": "scramble",
+          "es": "Ayer compré un paraguas barato (安い / やすい).",
+          "expected": [
+            { "key": "kinou", "ja": "<ruby>昨日<rt>きのう</rt></ruby>、", "romaji": "kinou," },
+            { "key": "yasui", "ja": "<ruby>安<rt>やす</rt></ruby>い", "romaji": "yasui" },
+            { "key": "kasa", "ja": "<ruby>傘<rt>かさ</rt></ruby>を", "romaji": "kasa o" },
+            { "key": "kaimashita", "ja": "<ruby>買<rt>か</rt></ruby>いました。", "romaji": "kaimashita." }
+          ],
+          "distractors": [
+            { "key": "na", "ja": "な", "romaji": "na" },
+            { "key": "no", "ja": "の", "romaji": "no" }
+          ],
+          "explanation": "Los adjetivos-i modifican directamente al sustantivo sin の ni な: 安い傘."
+        },
+        {
+          "type": "scramble",
+          "es": "Mi habitación no es grande (大きい / おおきい).",
+          "expected": [
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>の", "romaji": "watashi no" },
+            { "key": "heya", "ja": "<ruby>部屋<rt>へや</rt></ruby>は", "romaji": "heya wa" },
+            { "key": "ookikunai", "ja": "<ruby>大<rt>おお</rt></ruby>きくない", "romaji": "ookikunai" },
+            { "key": "desu", "ja": "です。", "romaji": "desu." }
+          ],
+          "distractors": [
+            { "key": "janai", "ja": "じゃない", "romaji": "janai" },
+            { "key": "ookii", "ja": "<ruby>大<rt>おお</rt></ruby>きい", "romaji": "ookii" }
+          ],
+          "explanation": "大きい (adjetivo-i) pasa a 大きくないです en presente negativo."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b8_t2",
+      "theme_title": "2. Adjetivos tipo NA (な): Conjugación y Falsos Adjetivos-i",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Adj-NA]</span> <span class='color-verbo'>です / じゃないです / でした / じゃなかったです</span> &nbsp;|&nbsp; <span class='color-objeto'>[Adj-NA]</span> <span class='color-particula'>な</span> <span class='color-sujeto'>[Sustantivo]</span>",
+        "explanation": "<p>Los <b>adjetivos-na (な)</b> se conjugan <b>exactamente igual que los sustantivos</b> (Bloques 1 y 7):</p><p>• <b>Presente afirmativo:</b> <ruby>静<rt>しず</rt></ruby>か<b>です</b> (es tranquilo)<br>• <b>Presente negativo:</b> <ruby>静<rt>しず</rt></ruby>か<b>じゃないです</b> / <b>ではありません</b><br>• <b>Pasado afirmativo:</b> <ruby>静<rt>しず</rt></ruby>か<b>でした</b> (era tranquilo)<br>• <b>Pasado negativo:</b> <ruby>静<rt>しず</rt></ruby>か<b>じゃなかったです</b> / <b>ではありませんでした</b></p><p><b>¿Por qué se llaman «adjetivos-na»?</b> Porque cuando van <b>delante de un sustantivo</b> necesitan la partícula <b>な</b> como pegamento:<br>• <b><ruby>静<rt>しず</rt></ruby>かな</b><ruby>部屋<rt>へや</rt></ruby> (una habitación tranquila)<br>• <b><ruby>親切<rt>しんせつ</rt></ruby>な</b><ruby>先生<rt>せんせい</rt></ruby> (un profesor amable)</p>",
+        "common_trap": "<b>¡Los falsos adjetivos-i!</b> Hay adjetivos muy frecuentes que terminan en sonido <i>-i</i> pero son <b>adjetivos-NA</b>:<br>• <b>きれい (kirei — bonito / limpio)</b> → きれいな<ruby>花<rt>はな</rt></ruby> / きれいじゃないです (NUNCA <s>きれくない</s> ❌).<br>• <b><ruby>有名<rt>ゆうめい</rt></ruby> (yuumei — famoso)</b> → <ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>町<rt>まち</rt></ruby> / <ruby>有名<rt>ゆうめい</rt></ruby>じゃないです.<br>• <b><ruby>嫌<rt>きら</rt></ruby>い (kirai — que no gusta)</b> → <ruby>嫌<rt>きら</rt></ruby>いじゃないです.<br>Además, nunca pongas <b>な</b> delante de です (<s>静かなです</s> ❌ → <b>静かです</b> ✅).",
+        "examples": [
+          {
+            "ja": "この<ruby>図書館<rt>としょかん</rt></ruby>はとても<ruby>静<rt>しず</rt></ruby>かです。",
+            "romaji": "Kono toshokan wa totemo shizuka desu.",
+            "es": "Esta biblioteca es muy tranquila."
+          },
+          {
+            "ja": "<ruby>京都<rt>きょうと</rt></ruby>は<ruby>有名<rt>ゆうめい</rt></ruby>な<ruby>町<rt>まち</rt></ruby>です。",
+            "romaji": "Kyouto wa yuumei na machi desu.",
+            "es": "Kioto es una ciudad famosa."
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>暇<rt>ひま</rt></ruby>じゃなかったです。",
+            "romaji": "Kinou wa hima janakatta desu.",
+            "es": "Ayer no estuve libre (no tuve tiempo libre)."
+          },
+          {
+            "ja": "その<ruby>部屋<rt>へや</rt></ruby>はきれいでした。",
+            "romaji": "Sono heya wa kirei deshita.",
+            "es": "Esa habitación estaba limpia / era bonita."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "ここは<ruby>静<rt>しず</rt></ruby>かです。",
+          "base_romaji": "Koko wa shizuka desu.",
+          "base_es": "Aquí es tranquilo.",
+          "instruction": "Pásala a presente negativo («Aquí no es tranquilo»)",
+          "options": [
+            { "ja": "ここは<ruby>静<rt>しず</rt></ruby>かじゃないです。", "romaji": "Koko wa shizuka janai desu.", "correct": true },
+            { "ja": "ここは<ruby>静<rt>しず</rt></ruby>かくないです。", "romaji": "Koko wa shizukakunai desu.", "correct": false },
+            { "ja": "ここは<ruby>静<rt>しず</rt></ruby>かなじゃないです。", "romaji": "Koko wa shizuka na janai desu.", "correct": false },
+            { "ja": "ここは<ruby>静<rt>しず</rt></ruby>かません。", "romaji": "Koko wa shizukamasen.", "correct": false }
+          ],
+          "explanation": "Los adjetivos-na se niegan igual que los sustantivos: 静かじゃないです (o ではありません)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "この<ruby>部屋<rt>へや</rt></ruby>はきれいです。",
+          "base_romaji": "Kono heya wa kirei desu.",
+          "base_es": "Esta habitación está limpia / es bonita.",
+          "instruction": "¡Ojo con el falso adjetivo-i! Pásala a pasado negativo («No estaba limpia»)",
+          "options": [
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>はきれいじゃなかったです。", "romaji": "Kono heya wa kirei janakatta desu.", "correct": true },
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>はきれくなかったです。", "romaji": "Kono heya wa kirekunakatta desu.", "correct": false },
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>はきれいくなかったです。", "romaji": "Kono heya wa kireikunakatta desu.", "correct": false },
+            { "ja": "この<ruby>部屋<rt>へや</rt></ruby>はきれいなじゃなかったです。", "romaji": "Kono heya wa kirei na janakatta desu.", "correct": false }
+          ],
+          "explanation": "きれい es un adjetivo-na, por eso su pasado negativo es きれいじゃなかったです (o ではありませんでした)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby>です。",
+          "base_romaji": "Tanaka-san wa shinsetsu desu.",
+          "base_es": "El Sr. Tanaka es amable.",
+          "instruction": "Únelo al sustantivo 人 («El Sr. Tanaka es una persona amable»)",
+          "options": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby>な<ruby>人<rt>ひと</rt></ruby>です。", "romaji": "Tanaka-san wa shinsetsu na hito desu.", "correct": true },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby><ruby>人<rt>ひと</rt></ruby>です。", "romaji": "Tanaka-san wa shinsetsu hito desu.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>です。", "romaji": "Tanaka-san wa shinsetsu no hito desu.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>親切<rt>しんせつ</rt></ruby>い<ruby>人<rt>ひと</rt></ruby>です。", "romaji": "Tanaka-san wa shinsetsui hito desu.", "correct": false }
+          ],
+          "explanation": "Cuando un adjetivo-na modifica a un sustantivo, siempre lleva な entre ambos: 親切な人."
+        },
+        {
+          "type": "dialogue",
+          "context": "Preguntando si el restaurante de ayer estuvo animado (にぎやか)",
+          "a_ja": "<ruby>昨日<rt>きのう</rt></ruby>、そのレストランはにぎやかでしたか。",
+          "a_romaji": "Kinou, sono resutoran wa nigiyaka deshita ka.",
+          "a_es": "¿Ayer estuvo animado ese restaurante?",
+          "b_ja": "はい、とても [?] よ。",
+          "b_romaji": "Hai, totemo [?] yo.",
+          "b_es": "Sí, estuvo muy animado.",
+          "options": [
+            { "ja": "にぎやかでした", "romaji": "nigiyaka deshita", "correct": true },
+            { "ja": "にぎやかかったです", "romaji": "nigiyakakatta desu", "correct": false },
+            { "ja": "にぎやかなでした", "romaji": "nigiyaka na deshita", "correct": false },
+            { "ja": "にぎやかです", "romaji": "nigiyaka desu", "correct": false }
+          ],
+          "explanation": "にぎやか es adjetivo-na; su pasado afirmativo es にぎやかでした (sin な delante de でした)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablando de una ciudad famosa (有名 / ゆうめい)",
+          "a_ja": "<ruby>京都<rt>きょうと</rt></ruby>はどんな<ruby>町<rt>まち</rt></ruby>ですか。",
+          "a_romaji": "Kyouto wa donna machi desu ka.",
+          "a_es": "¿Qué tipo de ciudad es Kioto?",
+          "b_ja": "とても<ruby>有名<rt>ゆうめい</rt></ruby> [?] <ruby>町<rt>まち</rt></ruby>です。",
+          "b_romaji": "Totemo yuumei [?] machi desu.",
+          "b_es": "Es una ciudad muy famosa.",
+          "options": [
+            { "ja": "な", "romaji": "na", "correct": true },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "有名 es adjetivo-na (falso adjetivo-i), así que delante de 町 exige な: 有名な町."
+        },
+        {
+          "type": "dialogue",
+          "context": "Contraste directo: aquí 新しい SÍ es adjetivo-i",
+          "a_ja": "それはどんなかばんですか。",
+          "a_romaji": "Sore wa donna kaban desu ka.",
+          "a_es": "¿Qué tipo de bolso es ese?",
+          "b_ja": "<ruby>新<rt>あたら</rt></ruby>しい [?] かばんです。",
+          "b_romaji": "Atarashii [?] kaban desu.",
+          "b_es": "Es un bolso nuevo.",
+          "options": [
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": true },
+            { "ja": "な", "romaji": "na", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "新しい es adjetivo-i verdadero: va pegado directamente a かばん sin な (新しいかばん)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Esta estación es muy práctica (便利 / べんり).",
+          "segments": [
+            { "ja": "この<ruby>駅<rt>えき</rt></ruby>は", "romaji": "kono eki wa" },
+            { "ja": "とても", "romaji": "totemo" },
+            { "ja": "<ruby>便利<rt>べんり</rt></ruby>な", "romaji": "benri na" },
+            { "ja": "です。", "romaji": "desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>便利<rt>べんり</rt></ruby>", "romaji": "benri", "correct": true },
+            { "ja": "<ruby>便利<rt>べんり</rt></ruby>い", "romaji": "benrii", "correct": false },
+            { "ja": "<ruby>便利<rt>べんり</rt></ruby>の", "romaji": "benri no", "correct": false },
+            { "ja": "<ruby>便利<rt>べんり</rt></ruby>く", "romaji": "benriku", "correct": false }
+          ],
+          "explanation": "な solo aparece delante de un sustantivo. Delante de です desaparece: 便利です."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Aquel restaurante no es famoso.",
+          "segments": [
+            { "ja": "あのレストランは", "romaji": "ano resutoran wa" },
+            { "ja": "あまり", "romaji": "amari" },
+            { "ja": "<ruby>有名<rt>ゆうめい</rt></ruby>くないです。", "romaji": "yuumeikunai desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>有名<rt>ゆうめい</rt></ruby>じゃないです。", "romaji": "yuumei janai desu.", "correct": true },
+            { "ja": "<ruby>有名<rt>ゆうめい</rt></ruby>なじゃないです。", "romaji": "yuumei na janai desu.", "correct": false },
+            { "ja": "<ruby>有名<rt>ゆうめい</rt></ruby>くなかったです。", "romaji": "yuumeikunakatta desu.", "correct": false },
+            { "ja": "<ruby>有名<rt>ゆうめい</rt></ruby>ません。", "romaji": "yuumeimasen.", "correct": false }
+          ],
+          "explanation": "有名 es adjetivo-na, nunca lleva くない; se niega con じゃないです / ではありません."
+        },
+        {
+          "type": "scramble",
+          "es": "Vi una foto bonita (きれいな写真).",
+          "expected": [
+            { "key": "kirei", "ja": "きれい", "romaji": "kirei" },
+            { "key": "na", "ja": "な", "romaji": "na" },
+            { "key": "shashin", "ja": "<ruby>写真<rt>しゃしん</rt></ruby>を", "romaji": "shashin o" },
+            { "key": "mimashita", "ja": "<ruby>見<rt>み</rt></ruby>ました。", "romaji": "mimashita." }
+          ],
+          "distractors": [
+            { "key": "no", "ja": "の", "romaji": "no" }
+          ],
+          "explanation": "きれい es adjetivo-na y exige な delante del sustantivo 写真: きれいな写真を見ました."
+        },
+        {
+          "type": "scramble",
+          "es": "El sábado no estuve libre (暇 / ひま).",
+          "expected": [
+            { "key": "doyoubi", "ja": "<ruby>土曜日<rt>どようび</rt></ruby>は", "romaji": "doyoubi wa" },
+            { "key": "hima", "ja": "<ruby>暇<rt>ひま</rt></ruby>", "romaji": "hima" },
+            { "key": "janakatta", "ja": "じゃなかったです。", "romaji": "janakatta desu." }
+          ],
+          "distractors": [
+            { "key": "na", "ja": "な", "romaji": "na" },
+            { "key": "kunakatta", "ja": "くなかったです。", "romaji": "kunakatta desu." }
+          ],
+          "explanation": "暇 es adjetivo-na: pasado negativo = 暇じゃなかったです (sin な)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b8_t3",
+      "theme_title": "3. Gustos y aversiones: 〜が好きです / 〜が嫌いです",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Persona]</span> <span class='color-particula'>は</span> <span class='color-objeto'>[Cosa / Actividad]</span> <span class='color-particula'>が</span> <span class='color-verbo'><ruby>好<rt>す</rt></ruby>き / <ruby>嫌<rt>きら</rt></ruby>い です</span>",
+        "explanation": "<p>En japonés, «gustar» y «no gustar / odiar» <b>NO son verbos</b>, sino <b>adjetivos tipo NA</b>:</p><p>• <b><ruby>好<rt>す</rt></ruby>き (suki):</b> que gusta / agradable.<br>• <b><ruby>大好<rt>だいす</rt></ruby>き (daisuki):</b> que encanta (me gusta muchísimo).<br>• <b><ruby>嫌<rt>きら</rt></ruby>い (kirai):</b> que disgusta / que se odia (¡falso adjetivo-i, es <b>NA</b>!).<br>• <b><ruby>大嫌<rt>だいきら</rt></ruby>い (daikirai):</b> que se detesta por completo.</p><p><b>Regla de oro de la partícula:</b> Como son adjetivos y no verbos de acción, lo que te gusta o disgusta SIEMPRE lleva la partícula <b>が</b> (nunca を):<br>• <ruby>私<rt>わたし</rt></ruby>は<ruby>魚<rt>さかな</rt></ruby><b>が</b><ruby>好<rt>す</rt></ruby>きです。(Me gusta el pescado.)</p><p><b>Matiz cultural:</b> Decir 嫌いです en Japón suena bastante directo y duro. Para decir suavemente «no me gusta mucho», se prefiere <b>あまり<ruby>好<rt>す</rt></ruby>きじゃないです</b>.</p>",
+        "common_trap": "1) <b>Jamás uses を</b> delante de 好き o 嫌い (<s>魚を好きです</s> ❌ → <b>魚が好きです</b> ✅).<br>2) <b>嫌い es adjetivo-NA</b>, no adjetivo-i: se niega <b>嫌いじゃないです</b> (nunca <s>嫌いくないです</s> ❌).<br>3) Tampoco se conjugan como verbos (<s>好きます</s> ❌).",
+        "examples": [
+          {
+            "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>の<ruby>音楽<rt>おんがく</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。",
+            "romaji": "Watashi wa Nihon no ongaku ga suki desu.",
+            "es": "Me gusta la música japonesa."
+          },
+          {
+            "ja": "マリアさんは<ruby>猫<rt>ねこ</rt></ruby>が<ruby>大好<rt>だいす</rt></ruby>きです。",
+            "romaji": "Maria-san wa neko ga daisuki desu.",
+            "es": "A María le encantan los gatos."
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんはコーヒーがあまり<ruby>好<rt>す</rt></ruby>きじゃないです。",
+            "romaji": "Tanaka-san wa koohii ga amari suki janai desu.",
+            "es": "Al Sr. Tanaka no le gusta mucho el café."
+          },
+          {
+            "ja": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>嫌<rt>きら</rt></ruby>いです。",
+            "romaji": "Ame ga kirai desu.",
+            "es": "No me gusta / odio la lluvia."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Conociendo los gustos de un compañero nuevo",
+          "a_ja": "どんなスポーツが<ruby>好<rt>す</rt></ruby>きですか。",
+          "a_romaji": "Donna supootsu ga suki desu ka.",
+          "a_es": "¿Qué deporte te gusta?",
+          "b_ja": "テニス [?] <ruby>好<rt>す</rt></ruby>きです。",
+          "b_romaji": "Tenisu [?] suki desu.",
+          "b_es": "Me gusta el tenis.",
+          "options": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "好き es un adjetivo-na y siempre marca el objeto del gusto con が, nunca con を."
+        },
+        {
+          "type": "dialogue",
+          "context": "Dices con suavidad que no te gusta mucho el pescado",
+          "a_ja": "<ruby>魚<rt>さかな</rt></ruby>が<ruby>好<rt>す</rt></ruby>きですか。",
+          "a_romaji": "Sakana ga suki desu ka.",
+          "a_es": "¿Te gusta el pescado?",
+          "b_ja": "いいえ、あまり [?]。",
+          "b_romaji": "Iie, amari [?].",
+          "b_es": "No, no me gusta mucho.",
+          "options": [
+            { "ja": "<ruby>好<rt>す</rt></ruby>きじゃないです", "romaji": "suki janai desu", "correct": true },
+            { "ja": "<ruby>好<rt>す</rt></ruby>きくないです", "romaji": "sukikunai desu", "correct": false },
+            { "ja": "<ruby>好<rt>す</rt></ruby>きません", "romaji": "sukimasen", "correct": false },
+            { "ja": "<ruby>好<rt>す</rt></ruby>きです", "romaji": "suki desu", "correct": false }
+          ],
+          "explanation": "好き es adjetivo-na y con あまり debe ir en negativa: 好きじゃないです."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablando sobre los perros (te encantan muchísimo)",
+          "a_ja": "<ruby>犬<rt>いぬ</rt></ruby>が<ruby>好<rt>す</rt></ruby>きですか。",
+          "a_romaji": "Inu ga suki desu ka.",
+          "a_es": "¿Te gustan los perros?",
+          "b_ja": "はい、[?] です！",
+          "b_romaji": "Hai, [?] desu!",
+          "b_es": "¡Sí, me encantan!",
+          "options": [
+            { "ja": "<ruby>大好<rt>だいす</rt></ruby>き", "romaji": "daisuki", "correct": true },
+            { "ja": "<ruby>大嫌<rt>だいきら</rt></ruby>い", "romaji": "daikirai", "correct": false },
+            { "ja": "<ruby>嫌<rt>きら</rt></ruby>い", "romaji": "kirai", "correct": false },
+            { "ja": "<ruby>好<rt>す</rt></ruby>きな", "romaji": "suki na", "correct": false }
+          ],
+          "explanation": "大好き (daisuki) intensifica 好き y equivale a «me encanta» (sin な delante de です)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーが<ruby>好<rt>す</rt></ruby>きです。",
+          "base_romaji": "Watashi wa koohii ga suki desu.",
+          "base_es": "Me gusta el café.",
+          "instruction": "Pásala a pasado negativo («No me gustaba el café»)",
+          "options": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーが<ruby>好<rt>す</rt></ruby>きじゃなかったです。", "romaji": "Watashi wa koohii ga suki janakatta desu.", "correct": true },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーが<ruby>好<rt>す</rt></ruby>きくなかったです。", "romaji": "Watashi wa koohii ga sukikunakatta desu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーを<ruby>好<rt>す</rt></ruby>きじゃなかったです。", "romaji": "Watashi wa koohii o suki janakatta desu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はコーヒーが<ruby>好<rt>す</rt></ruby>きませんでした。", "romaji": "Watashi wa koohii ga sukimasen deshita.", "correct": false }
+          ],
+          "explanation": "Como adjetivo-na, su pasado negativo es 好きじゃなかったです y conserva la partícula が."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>映画<rt>えいが</rt></ruby>が<ruby>好<rt>す</rt></ruby>きです。",
+          "base_romaji": "Watashi wa eiga ga suki desu.",
+          "base_es": "Me gustan las películas.",
+          "instruction": "Usa 好き como modificador de sustantivo («Esta es mi película favorita / que me gusta»)",
+          "options": [
+            { "ja": "これは<ruby>私<rt>わたし</rt></ruby>の<ruby>好<rt>す</rt></ruby>きな<ruby>映画<rt>えいが</rt></ruby>です。", "romaji": "Kore wa watashi no suki na eiga desu.", "correct": true },
+            { "ja": "これは<ruby>私<rt>わたし</rt></ruby>の<ruby>好<rt>す</rt></ruby>き<ruby>映画<rt>えいが</rt></ruby>です。", "romaji": "Kore wa watashi no suki eiga desu.", "correct": false },
+            { "ja": "これは<ruby>私<rt>わたし</rt></ruby>の<ruby>好<rt>す</rt></ruby>きの<ruby>映画<rt>えいが</rt></ruby>です。", "romaji": "Kore wa watashi no suki no eiga desu.", "correct": false },
+            { "ja": "これは<ruby>私<rt>わたし</rt></ruby>の<ruby>好<rt>す</rt></ruby>きが<ruby>映画<rt>えいが</rt></ruby>です。", "romaji": "Kore wa watashi no suki ga eiga desu.", "correct": false }
+          ],
+          "explanation": "Al ser un adjetivo-na, delante de un sustantivo lleva な: 好きな映画."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Me gusta la comida japonesa (日本の食べ物).",
+          "segments": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は", "romaji": "watashi wa" },
+            { "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>", "romaji": "Nihon no tabemono" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>好<rt>す</rt></ruby>きです。", "romaji": "suki desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "El error más habitual en N5: con 好き y 嫌い siempre va が, jamás を."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "No odio el café (no es que lo odie).",
+          "segments": [
+            { "ja": "コーヒー", "romaji": "koohii" },
+            { "ja": "は", "romaji": "wa" },
+            { "ja": "<ruby>嫌<rt>きら</rt></ruby>いくないです。", "romaji": "kiraikunai desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>嫌<rt>きら</rt></ruby>いじゃないです。", "romaji": "kirai janai desu.", "correct": true },
+            { "ja": "<ruby>嫌<rt>きら</rt></ruby>くないです。", "romaji": "kirakunai desu.", "correct": false },
+            { "ja": "<ruby>嫌<rt>きら</rt></ruby>いません。", "romaji": "kiraimasen.", "correct": false },
+            { "ja": "<ruby>嫌<rt>きら</rt></ruby>いなじゃないです。", "romaji": "kirai na janai desu.", "correct": false }
+          ],
+          "explanation": "嫌い es un falso adjetivo-i (es adjetivo-na), por lo que su negación es 嫌いじゃないです."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Yamada odia los exámenes.",
+          "segments": [
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは", "romaji": "Yamada-san wa" },
+            { "ja": "<ruby>試験<rt>しけん</rt></ruby>", "romaji": "shiken" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>大嫌<rt>だいきら</rt></ruby>いです。", "romaji": "daikirai desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "大嫌い también es un adjetivo-na y exige が delante."
+        },
+        {
+          "type": "scramble",
+          "es": "A María no le gusta nada el alcohol.",
+          "expected": [
+            { "key": "maria", "ja": "マリアさんは", "romaji": "Maria-san wa" },
+            { "key": "osake", "ja": "お<ruby>酒<rt>さけ</rt></ruby>が", "romaji": "osake ga" },
+            { "key": "zenzen", "ja": "ぜんぜん", "romaji": "zenzen" },
+            { "key": "sukijanai", "ja": "<ruby>好<rt>す</rt></ruby>きじゃないです。", "romaji": "suki janai desu." }
+          ],
+          "distractors": [
+            { "key": "osake_o", "ja": "お<ruby>酒<rt>さけ</rt></ruby>を", "romaji": "osake o" },
+            { "key": "suki", "ja": "<ruby>好<rt>す</rt></ruby>きです。", "romaji": "suki desu." }
+          ],
+          "explanation": "お酒が (partícula が) + ぜんぜん + 好きじゃないです (negativa obligatoria con ぜんぜん)."
+        },
+        {
+          "type": "scramble",
+          "es": "A mí también me encanta el té verde.",
+          "expected": [
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "ocha", "ja": "お<ruby>茶<rt>ちゃ</rt></ruby>が", "romaji": "ocha ga" },
+            { "key": "daisuki", "ja": "<ruby>大好<rt>だいす</rt></ruby>きです。", "romaji": "daisuki desu." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "ocha_o", "ja": "お<ruby>茶<rt>ちゃ</rt></ruby>を", "romaji": "ocha o" }
+          ],
+          "explanation": "私も (sustituyendo a は) + お茶が + 大好きです."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b8_t4",
+      "theme_title": "4. Cambios de estado: 〜になる / 〜くなる",
+      "theory": {
+        "formula": "<span class='color-objeto'>[Sust / Adj-NA]</span> + <span class='color-verbo'>になります</span> &nbsp;|&nbsp; <span class='color-objeto'>[Adj-I sin い]</span> + <span class='color-verbo'>くなります</span>",
+        "explanation": "<p>El verbo <b>なる (なります — Grupo 1)</b> significa <b>«volverse / hacerse / ponerse / llegar a ser»</b> y sirve para expresar un <b>cambio de estado</b>. La forma de unirlo depende del tipo de palabra:</p><p>• <b>Sustantivo + になります:</b><br>  <ruby>先生<rt>せんせい</rt></ruby><b>になります</b> (hacerse profesor) / <ruby>春<rt>はる</rt></ruby><b>になりました</b> (llegó la primavera).</p><p>• <b>Adjetivo-NA + になります:</b><br>  <ruby>静<rt>しず</rt></ruby>か<b>になります</b> (volverse tranquilo) / きれい<b>になりました</b> (quedó limpio / se puso bonito).</p><p>• <b>Adjetivo-I (quita い) + くなります:</b><br>  <ruby>寒<rt>さむ</rt></ruby>い → <ruby>寒<rt>さむ</rt></ruby><b>くなりました</b> (se ha puesto frío / empezó a hacer frío).<br>  <b>Excepción いい:</b> いい → <b>よくなります / よくなりました</b> (mejorar / ponerse bien).</p>",
+        "common_trap": "1) Nunca pongas <b>になります</b> con un adjetivo-i (<s>寒いになります</s> ❌ → <b>寒くなります</b> ✅).<br>2) Nunca pongas <b>くなります</b> con un adjetivo-na ni con un falso adjetivo-i (<s>きれくなります</s> ❌ → <b>きれいになります</b> ✅).<br>3) Tampoco pongas <b>な</b> antes de になります (<s>静かなになります</s> ❌ → <b>静かになります</b> ✅).",
+        "examples": [
+          {
+            "ja": "<ruby>部屋<rt>へや</rt></ruby>がきれいになりました。",
+            "romaji": "Heya ga kirei ni narimashita.",
+            "es": "La habitación quedó limpia."
+          },
+          {
+            "ja": "<ruby>昨日<rt>きのう</rt></ruby>より<ruby>寒<rt>さむ</rt></ruby>くなりましたね。",
+            "romaji": "Kinou yori samuku narimashita ne.",
+            "es": "Se ha puesto más frío que ayer, ¿verdad?"
+          },
+          {
+            "ja": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>になります。",
+            "romaji": "Nihongo no sensei ni narimasu.",
+            "es": "Me haré profesor de japonés."
+          },
+          {
+            "ja": "<ruby>天気<rt>てんき</rt></ruby>がよくなりました。",
+            "romaji": "Tenki ga yoku narimashita.",
+            "es": "El tiempo ha mejorado (se puso bueno)."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>寒<rt>さむ</rt></ruby>い (adjetivo-i)",
+          "base_romaji": "samui (frío)",
+          "base_es": "Expresa el cambio en pasado",
+          "instruction": "Di «Se ha puesto frío / Empezó a hacer frío»",
+          "options": [
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>くなりました。", "romaji": "Samuku narimashita.", "correct": true },
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>いになりました。", "romaji": "Samui ni narimashita.", "correct": false },
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>になりました。", "romaji": "Samu ni narimashita.", "correct": false },
+            { "ja": "<ruby>寒<rt>さむ</rt></ruby>いくなりました。", "romaji": "Samuiku narimashita.", "correct": false }
+          ],
+          "explanation": "Los adjetivos-i pierden la い final y añaden くなります / くなりました."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>静<rt>しず</rt></ruby>か (adjetivo-na)",
+          "base_romaji": "shizuka (tranquilo)",
+          "base_es": "Expresa el cambio en pasado",
+          "instruction": "Di «Se volvió tranquilo / Quedó en silencio»",
+          "options": [
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かになりました。", "romaji": "Shizuka ni narimashita.", "correct": true },
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かくなりました。", "romaji": "Shizukaku narimashita.", "correct": false },
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かなになりました。", "romaji": "Shizuka na ni narimashita.", "correct": false },
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かなりました。", "romaji": "Shizuka narimashita.", "correct": false }
+          ],
+          "explanation": "Los adjetivos-na van directamente seguidos de になります / になりました (sin な)."
+        },
+        {
+          "type": "transform",
+          "base_ja": "いい (excepción adjetivo-i)",
+          "base_romaji": "ii (bueno)",
+          "base_es": "Expresa que algo mejoró",
+          "instruction": "Di «El tiempo ha mejorado (se puso bueno)»",
+          "options": [
+            { "ja": "<ruby>天気<rt>てんき</rt></ruby>がよくなりました。", "romaji": "Tenki ga yoku narimashita.", "correct": true },
+            { "ja": "<ruby>天気<rt>てんき</rt></ruby>がいくなりました。", "romaji": "Tenki ga iku narimashita.", "correct": false },
+            { "ja": "<ruby>天気<rt>てんき</rt></ruby>がいいになりました。", "romaji": "Tenki ga ii ni narimashita.", "correct": false },
+            { "ja": "<ruby>天気<rt>てんき</rt></ruby>がよくになりました。", "romaji": "Tenki ga yoku ni narimashita.", "correct": false }
+          ],
+          "explanation": "いい siempre usa su raíz よ- al conjugarse: いい → よくなりました."
+        },
+        {
+          "type": "transform",
+          "base_ja": "きれい (falso adjetivo-i → es NA)",
+          "base_romaji": "kirei (limpio / bonito)",
+          "base_es": "Expresa el cambio tras limpiar",
+          "instruction": "Di «La habitación quedó limpia»",
+          "options": [
+            { "ja": "<ruby>部屋<rt>へや</rt></ruby>がきれいになりました。", "romaji": "Heya ga kirei ni narimashita.", "correct": true },
+            { "ja": "<ruby>部屋<rt>へや</rt></ruby>がきれくなりました。", "romaji": "Heya ga kireku narimashita.", "correct": false },
+            { "ja": "<ruby>部屋<rt>へや</rt></ruby>がきれいくなりました。", "romaji": "Heya ga kireiku narimashita.", "correct": false },
+            { "ja": "<ruby>部屋<rt>へや</rt></ruby>がきれいなになりました。", "romaji": "Heya ga kirei na ni narimashita.", "correct": false }
+          ],
+          "explanation": "きれい es adjetivo-na, por eso lleva になりました: きれいになりました."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablando del precio de la fruta este año",
+          "a_ja": "このりんごは<ruby>高<rt>たか</rt></ruby>いですね。",
+          "a_romaji": "Kono ringo wa takai desu ne.",
+          "a_es": "Esta manzana es cara, ¿verdad?",
+          "b_ja": "はい、<ruby>今年<rt>ことし</rt></ruby>は<ruby>高<rt>たか</rt></ruby> [?] ね。",
+          "b_romaji": "Hai, kotoshi wa taka [?] ne.",
+          "b_es": "Sí, este año se ha vuelto cara, ¿verdad?",
+          "options": [
+            { "ja": "くなりました", "romaji": "ku narimashita", "correct": true },
+            { "ja": "いになりました", "romaji": "i ni narimashita", "correct": false },
+            { "ja": "になりました", "romaji": "ni narimashita", "correct": false },
+            { "ja": "くになります", "romaji": "ku ni narimasu", "correct": false }
+          ],
+          "explanation": "高い (adjetivo-i) cambia い por くなりました → 高くなりました."
+        },
+        {
+          "type": "dialogue",
+          "context": "Un amigo te habla sobre el cambio en su nivel de japonés (上手 / じょうず = hábil, adj-NA)",
+          "a_ja": "マリアさんは<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>ですね。",
+          "a_romaji": "Maria-san wa nihongo ga jouzu desu ne.",
+          "a_es": "A María se le da bien el japonés, ¿verdad?",
+          "b_ja": "はい、とても<ruby>上手<rt>じょうず</rt></ruby> [?] よ。",
+          "b_romaji": "Hai, totemo jouzu [?] yo.",
+          "b_es": "Sí, ¡se ha vuelto muy buena!",
+          "options": [
+            { "ja": "になりました", "romaji": "ni narimashita", "correct": true },
+            { "ja": "くなりました", "romaji": "ku narimashita", "correct": false },
+            { "ja": "なになりました", "romaji": "na ni narimashita", "correct": false },
+            { "ja": "くになりました", "romaji": "ku ni narimashita", "correct": false }
+          ],
+          "explanation": "上手 es adjetivo-na, por eso lleva になりました."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El año que viene (来年) me haré estudiante universitario.",
+          "segments": [
+            { "ja": "<ruby>来年<rt>らいねん</rt></ruby>、", "romaji": "rainen," },
+            { "ja": "<ruby>大学生<rt>だいがくせい</rt></ruby>", "romaji": "daigakusei" },
+            { "ja": "く", "romaji": "ku" },
+            { "ja": "なります。", "romaji": "narimasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "に", "romaji": "ni", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "な", "romaji": "na", "correct": false }
+          ],
+          "explanation": "Con sustantivos (大学生) siempre usamos になります."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Se ha puesto oscuro (暗い / くらい, adj-i).",
+          "segments": [
+            { "ja": "<ruby>暗<rt>くら</rt></ruby>い", "romaji": "kurai" },
+            { "ja": "に", "romaji": "ni" },
+            { "ja": "なりました。", "romaji": "narimashita." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "く (quitando い → 暗くなりました)", "romaji": "ku (kuraku narimashita)", "correct": true },
+            { "ja": "な", "romaji": "na", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "暗い es adjetivo-i: se quita la い y se añade くなりました (暗くなりました)."
+        },
+        {
+          "type": "scramble",
+          "es": "Esta ciudad se ha vuelto muy famosa.",
+          "expected": [
+            { "key": "kono", "ja": "この<ruby>町<rt>まち</rt></ruby>は", "romaji": "kono machi wa" },
+            { "key": "totemo", "ja": "とても", "romaji": "totemo" },
+            { "key": "yuumei", "ja": "<ruby>有名<rt>ゆうめい</rt></ruby>", "romaji": "yuumei" },
+            { "key": "ni", "ja": "に", "romaji": "ni" },
+            { "key": "narimashita", "ja": "なりました。", "romaji": "narimashita." }
+          ],
+          "distractors": [
+            { "key": "ku", "ja": "く", "romaji": "ku" },
+            { "key": "na", "ja": "な", "romaji": "na" }
+          ],
+          "explanation": "有名 es adjetivo-na → 有名になりました."
+        },
+        {
+          "type": "scramble",
+          "es": "Empezó a gustarme la comida japonesa (好きになりました).",
+          "expected": [
+            { "key": "nihon", "ja": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby>", "romaji": "Nihon no tabemono" },
+            { "key": "ga", "ja": "が", "romaji": "ga" },
+            { "key": "suki", "ja": "<ruby>好<rt>す</rt></ruby>き", "romaji": "suki" },
+            { "key": "ni", "ja": "に", "romaji": "ni" },
+            { "key": "narimashita", "ja": "なりました。", "romaji": "narimashita." }
+          ],
+          "distractors": [
+            { "key": "o", "ja": "を", "romaji": "o" },
+            { "key": "ku", "ja": "く", "romaji": "ku" }
+          ],
+          "explanation": "好き es adjetivo-na y usa が: 〜が好きになりました significa «empezó a gustarme / me acabó gustando»."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b8_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 8",
+      "items": [
+        {
+          "type": "transform",
+          "base_ja": "<ruby>昨日<rt>きのう</rt></ruby>のテストはいいです。",
+          "base_romaji": "Kinou no tesuto wa ii desu.",
+          "base_es": "Corrige el tiempo verbal (pasado negativo de いい)",
+          "instruction": "Di «El examen de ayer no fue bueno»",
+          "options": [
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>のテストはよくなかったです。", "romaji": "Kinou no tesuto wa yokunakatta desu.", "correct": true },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>のテストはいくなかったです。", "romaji": "Kinou no tesuto wa ikunakatta desu.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>のテストはいいじゃなかったです。", "romaji": "Kinou no tesuto wa ii janakatta desu.", "correct": false },
+            { "ja": "<ruby>昨日<rt>きのう</rt></ruby>のテストはよくないでした。", "romaji": "Kinou no tesuto wa yokunai deshita.", "correct": false }
+          ],
+          "explanation": "いい es irregular y en pasado negativo se conjuga よくなかったです."
+        },
+        {
+          "type": "dialogue",
+          "context": "Modificando un sustantivo con un falso adjetivo-i (きれい)",
+          "a_ja": "<ruby>京都<rt>きょうと</rt></ruby>はどうでしたか。",
+          "a_romaji": "Kyouto wa dou deshita ka.",
+          "a_es": "¿Qué tal estuvo Kioto?",
+          "b_ja": "とてもきれい [?] <ruby>町<rt>まち</rt></ruby>でした。",
+          "b_romaji": "Totemo kirei [?] machi deshita.",
+          "b_es": "Fue una ciudad muy bonita.",
+          "options": [
+            { "ja": "な", "romaji": "na", "correct": true },
+            { "ja": "の", "romaji": "no", "correct": false },
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false }
+          ],
+          "explanation": "きれい es adjetivo-na, así que delante del sustantivo 町 lleva な."
+        },
+        {
+          "type": "dialogue",
+          "context": "Hablando sobre gustos musicales",
+          "a_ja": "<ruby>田中<rt>たなか</rt></ruby>さんはどんな<ruby>音楽<rt>おんがく</rt></ruby>が<ruby>好<rt>す</rt></ruby>きですか。",
+          "a_romaji": "Tanaka-san wa donna ongaku ga suki desu ka.",
+          "a_es": "¿Qué tipo de música le gusta al Sr. Tanaka?",
+          "b_ja": "<ruby>静<rt>しず</rt></ruby>かな<ruby>音楽<rt>おんがく</rt></ruby> [?] <ruby>大好<rt>だいす</rt></ruby>きです。",
+          "b_romaji": "Shizuka na ongaku [?] daisuki desu.",
+          "b_es": "Le encanta la música tranquila.",
+          "options": [
+            { "ja": "が", "romaji": "ga", "correct": true },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false }
+          ],
+          "explanation": "Con 好き / 大好き el objeto del gusto siempre se marca con が."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>暑<rt>あつ</rt></ruby>い (adjetivo-i)",
+          "base_romaji": "atsui (caluroso)",
+          "base_es": "Expresa el cambio de temperatura",
+          "instruction": "Di «Se ha puesto caluroso, ¿verdad?»",
+          "options": [
+            { "ja": "<ruby>暑<rt>あつ</rt></ruby>くなりましたね。", "romaji": "Atsuku narimashita ne.", "correct": true },
+            { "ja": "<ruby>暑<rt>あつ</rt></ruby>いになりましたね。", "romaji": "Atsui ni narimashita ne.", "correct": false },
+            { "ja": "<ruby>暑<rt>あつ</rt></ruby>になりましたね。", "romaji": "Atsu ni narimashita ne.", "correct": false },
+            { "ja": "<ruby>暑<rt>あつ</rt></ruby>くになりますね。", "romaji": "Atsuku ni narimasu ne.", "correct": false }
+          ],
+          "explanation": "暑 (raíz sin い) + くなりました + ね (confirmación)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El español no es difícil (難しい / むずかしい).",
+          "segments": [
+            { "ja": "スペイン<ruby>語<rt>ご</rt></ruby>は", "romaji": "supeingo wa" },
+            { "ja": "あまり", "romaji": "amari" },
+            { "ja": "<ruby>難<rt>むずか</rt></ruby>しいじゃないです。", "romaji": "muzukashii janai desu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>難<rt>むずか</rt></ruby>しくないです。", "romaji": "muzukashikunai desu.", "correct": true },
+            { "ja": "<ruby>難<rt>むずか</rt></ruby>しいくないです。", "romaji": "muzukashiikunai desu.", "correct": false },
+            { "ja": "<ruby>難<rt>むずか</rt></ruby>しじゃないです。", "romaji": "muzukashi janai desu.", "correct": false },
+            { "ja": "<ruby>難<rt>むずか</rt></ruby>しくありませんでした。", "romaji": "muzukashiku arimasen deshita.", "correct": false }
+          ],
+          "explanation": "難しい es un adjetivo-i real: quita una い y añade くないです → 難しくないです."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Mi habitación se ha vuelto muy tranquila.",
+          "segments": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>の<ruby>部屋<rt>へや</rt></ruby>は", "romaji": "watashi no heya wa" },
+            { "ja": "とても", "romaji": "totemo" },
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かく", "romaji": "shizukaku" },
+            { "ja": "なりました。", "romaji": "narimashita." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かに", "romaji": "shizuka ni", "correct": true },
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かなに", "romaji": "shizuka na ni", "correct": false },
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かを", "romaji": "shizuka o", "correct": false },
+            { "ja": "<ruby>静<rt>しず</rt></ruby>かで", "romaji": "shizuka de", "correct": false }
+          ],
+          "explanation": "静か es adjetivo-na y con なる siempre usa に: 静かになりました."
+        },
+        {
+          "type": "scramble",
+          "es": "Ayer hizo buen tiempo y la ciudad estuvo muy animada.",
+          "expected": [
+            { "key": "kinou", "ja": "<ruby>昨日<rt>きのう</rt></ruby>は", "romaji": "kinou wa" },
+            { "key": "tenki", "ja": "<ruby>天気<rt>てんき</rt></ruby>が", "romaji": "tenki ga" },
+            { "key": "yokatta", "ja": "よかったです。", "romaji": "yokatta desu." },
+            { "key": "machi", "ja": "<ruby>町<rt>まち</rt></ruby>も", "romaji": "machi mo" },
+            { "key": "totemo", "ja": "とても", "romaji": "totemo" },
+            { "key": "nigiyaka", "ja": "にぎやかでした。", "romaji": "nigiyaka deshita." }
+          ],
+          "distractors": [
+            { "key": "ikatta", "ja": "いかったです。", "romaji": "ikatta desu." },
+            { "key": "nigiyakakatta", "ja": "にぎやかかったです。", "romaji": "nigiyakakatta desu." }
+          ],
+          "explanation": "Contraste en pasado entre adjetivo-i irregular (よかったです) y adjetivo-na (にぎやかでした)."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>去年<rt>きょねん</rt></ruby>、<ruby>私<rt>わたし</rt></ruby>はお<ruby>茶<rt>ちゃ</rt></ruby>があまり<ruby>好<rt>す</rt></ruby>きじゃなかったです。いつもコーヒーを<ruby>飲<rt>の</rt></ruby>みました。でも、<ruby>今年<rt>ことし</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>の<ruby>静<rt>しず</rt></ruby>かなレストランでおいしいお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みました。とてもよかったです。お<ruby>茶<rt>ちゃ</rt></ruby>が<ruby>大好<rt>だいす</rt></ruby>きになりました。今、<ruby>毎日<rt>まいにち</rt></ruby>お<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みます。",
+          "romaji_support": "Kyonen, watashi wa ocha ga amari suki janakatta desu. Itsumo koohii o nomimashita. Demo, kotoshi, Nihon no shizuka na resutoran de oishii ocha o nomimashita. Totemo yokatta desu. Ocha ga daisuki ni narimashita. Ima, mainichi ocha o nomimasu.",
+          "es_support": "El año pasado no me gustaba mucho el té verde. Siempre bebía café. Pero este año bebí un té verde delicioso en un restaurante tranquilo de Japón. Estuvo muy bueno. Me empezó a encantar el té verde. Ahora bebo té verde todos los días.",
+          "questions": [
+            {
+              "question": "¿Le gustaba el té verde al narrador el año pasado?",
+              "options": [
+                "Sí, le encantaba",
+                "No le gustaba mucho",
+                "Lo bebía todos los días"
+              ],
+              "expected": "No le gustaba mucho"
+            },
+            {
+              "question": "¿Cómo era el restaurante donde probó el té verde este año?",
+              "options": [
+                "Muy animado y caro",
+                "Tranquilo",
+                "Grande y famoso"
+              ],
+              "expected": "Tranquilo"
+            },
+            {
+              "question": "¿Qué cambio ocurrió tras probar ese té verde?",
+              "options": [
+                "Dejó de beber té verde para siempre",
+                "Le empezó a encantar el té verde y ahora lo bebe a diario",
+                "Solo bebe café todos los días"
+              ],
+              "expected": "Le empezó a encantar el té verde y ahora lo bebe a diario"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "block_id": "n5_b6",
+  "block_title": "Bloque 6: Adverbios de Frecuencia",
+  "themes": [
+    {
+      "theme_id": "n5_b6_t1",
+      "theme_title": "1. Frecuencia afirmativa: いつも・たいてい・よく・時々",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> <span class='color-objeto'>いつも / たいてい / よく / <ruby>時々<rt>ときどき</rt></ruby></span> <span class='color-verbo'>[Verbo 〜ます]</span>",
+        "explanation": "<p>Estos cuatro adverbios indican con qué frecuencia ocurre una acción y se usan normalmente con <b>verbos en afirmativa (〜ます)</b>:</p><p>• <b>いつも (itsumo) — Siempre (~100%):</b> Sin excepción.<br>• <b>たいてい (taitei) — Normalmente / Casi siempre (~80%):</b> Por regla general.<br>• <b>よく (yoku) — A menudo / Frecuentemente (~60–70%):</b> Con bastante frecuencia.<br>• <b><ruby>時々<rt>ときどき</rt></ruby> (tokidoki) — A veces (~30–40%):</b> De vez en cuando.</p><p><b>Posición en la frase:</b> Van después del sujeto (<code>〜は</code>) y antes del complemento o del verbo. Son adverbios puros, así que <b>no llevan ninguna partícula detrás</b>.</p>",
+        "common_trap": "1) <b>Nunca pongas に ni を</b> detrás de un adverbio de frecuencia (<s>いつもに飲みます</s> ❌ → <b>いつも飲みます</b> ✅).<br>2) No uses <b>いつも</b> con verbo negativo para decir «nunca» (eso lo veremos en el Tema 2 con <b>ぜんぜん〜ません</b>).",
+        "examples": [
+          {
+            "ja": "<ruby>私<rt>わたし</rt></ruby>はいつもコーヒーを<ruby>飲<rt>の</rt></ruby>みます。",
+            "romaji": "Watashi wa itsumo koohii o nomimasu.",
+            "es": "Yo siempre bebo café."
+          },
+          {
+            "ja": "<ruby>日曜日<rt>にちようび</rt></ruby>はたいていうちで<ruby>休<rt>やす</rt></ruby>みます。",
+            "romaji": "Nichiyoubi wa taitei uchi de yasumimasu.",
+            "es": "Los domingos normalmente descanso en casa."
+          },
+          {
+            "ja": "<ruby>図書館<rt>としょかん</rt></ruby>でよく<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+            "romaji": "Toshokan de yoku hon o yomimasu.",
+            "es": "A menudo leo libros en la biblioteca."
+          },
+          {
+            "ja": "<ruby>時々<rt>ときどき</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>と<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+            "romaji": "Tokidoki, tomodachi to eiga o mimasu.",
+            "es": "A veces veo películas con un amigo."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Tomas café el 100% de las mañanas, sin fallar un solo día",
+          "a_ja": "<ruby>朝<rt>あさ</rt></ruby>、コーヒーを<ruby>飲<rt>の</rt></ruby>みますか。",
+          "a_romaji": "Asa, koohii o nomimasu ka.",
+          "a_es": "¿Bebes café por la mañana?",
+          "b_ja": "はい、[?] <ruby>飲<rt>の</rt></ruby>みます。",
+          "b_romaji": "Hai, [?] nomimasu.",
+          "b_es": "Sí, siempre bebo.",
+          "options": [
+            { "ja": "いつも", "romaji": "itsumo", "correct": true },
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki", "correct": false },
+            { "ja": "よく", "romaji": "yoku", "correct": false },
+            { "ja": "たいてい", "romaji": "taitei", "correct": false }
+          ],
+          "explanation": "いつも expresa el 100% de frecuencia («siempre»)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Solo vas al cine de vez en cuando (una vez cada varios meses)",
+          "a_ja": "<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ますか。",
+          "a_romaji": "Eiga o mimasu ka.",
+          "a_es": "¿Ves películas?",
+          "b_ja": "はい、[?] <ruby>見<rt>み</rt></ruby>ます。",
+          "b_romaji": "Hai, [?] mimasu.",
+          "b_es": "Sí, a veces veo.",
+          "options": [
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki", "correct": true },
+            { "ja": "いつも", "romaji": "itsumo", "correct": false },
+            { "ja": "たいてい", "romaji": "taitei", "correct": false },
+            { "ja": "よく", "romaji": "yoku", "correct": false }
+          ],
+          "explanation": "時々 (tokidoki) significa «a veces / de vez en cuando»."
+        },
+        {
+          "type": "dialogue",
+          "context": "Por regla general (~80%) te levantas a las 7, salvo alguna excepción",
+          "a_ja": "<ruby>毎朝<rt>まいあさ</rt></ruby>、<ruby>何時<rt>なんじ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きますか。",
+          "a_romaji": "Maiasa, nanji ni okimasu ka.",
+          "a_es": "¿A qué hora te levantas cada mañana?",
+          "b_ja": "[?] 7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。",
+          "b_romaji": "[?] shichiji ni okimasu.",
+          "b_es": "Normalmente me levanto a las 7.",
+          "options": [
+            { "ja": "たいてい", "romaji": "taitei", "correct": true },
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki", "correct": false },
+            { "ja": "よく", "romaji": "yoku", "correct": false },
+            { "ja": "いつもに", "romaji": "itsumo ni", "correct": false }
+          ],
+          "explanation": "たいてい significa «normalmente / casi siempre» y va sin partícula."
+        },
+        {
+          "type": "dialogue",
+          "context": "Vas a la biblioteca con bastante frecuencia (3 o 4 veces por semana)",
+          "a_ja": "<ruby>図書館<rt>としょかん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Toshokan e ikimasu ka.",
+          "a_es": "¿Vas a la biblioteca?",
+          "b_ja": "はい、[?] <ruby>行<rt>い</rt></ruby>きます。",
+          "b_romaji": "Hai, [?] ikimasu.",
+          "b_es": "Sí, voy a menudo.",
+          "options": [
+            { "ja": "よく", "romaji": "yoku", "correct": true },
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki", "correct": false },
+            { "ja": "いつも", "romaji": "itsumo", "correct": false },
+            { "ja": "よくに", "romaji": "yoku ni", "correct": false }
+          ],
+          "explanation": "よく equivale a «a menudo / frecuentemente» y nunca lleva に detrás."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます。",
+          "base_romaji": "Tanaka-san wa ongaku o kikimasu.",
+          "base_es": "El Sr. Tanaka escucha música.",
+          "instruction": "Añade «a menudo» (よく) en la posición correcta",
+          "options": [
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんはよく<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます。", "romaji": "Tanaka-san wa yoku ongaku o kikimasu.", "correct": true },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんはよくに<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きます。", "romaji": "Tanaka-san wa yoku ni ongaku o kikimasu.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>音楽<rt>おんがく</rt></ruby>をよくを<ruby>聞<rt>き</rt></ruby>きます。", "romaji": "Tanaka-san wa ongaku o yoku o kikimasu.", "correct": false },
+            { "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きますよく。", "romaji": "Tanaka-san wa ongaku o kikimasu yoku.", "correct": false }
+          ],
+          "explanation": "El adverbio よく va antes del objeto o del verbo, sin partícula y nunca después del verbo final."
+        },
+        {
+          "type": "transform",
+          "base_ja": "マリアさんはパンを<ruby>食<rt>た</rt></ruby>べます。",
+          "base_romaji": "Maria-san wa pan o tabemasu.",
+          "base_es": "María come pan.",
+          "instruction": "Añade «siempre» (いつも)",
+          "options": [
+            { "ja": "マリアさんはいつもパンを<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Maria-san wa itsumo pan o tabemasu.", "correct": true },
+            { "ja": "マリアさんはいつもにパンを<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Maria-san wa itsumo ni pan o tabemasu.", "correct": false },
+            { "ja": "マリアさんはパンを<ruby>食<rt>た</rt></ruby>べますいつも。", "romaji": "Maria-san wa pan o tabemasu itsumo.", "correct": false },
+            { "ja": "マリアさんはいつものパンを<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Maria-san wa itsumo no pan o tabemasu.", "correct": false }
+          ],
+          "explanation": "いつも funciona como adverbio libre antes del complemento/verbo (sin に ni の)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "A veces voy a Kioto con un amigo.",
+          "segments": [
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki" },
+            { "ja": "に", "romaji": "ni" },
+            { "ja": "<ruby>友達<rt>ともだち</rt></ruby>と", "romaji": "tomodachi to" },
+            { "ja": "<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Kyouto e ikimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": true },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "を", "romaji": "o", "correct": false },
+            { "ja": "へ", "romaji": "e", "correct": false }
+          ],
+          "explanation": "Los adverbios de frecuencia (時々, いつも, たいてい, よく) jamás llevan に detrás."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Normalmente voy a la escuela en tren.",
+          "segments": [
+            { "ja": "たいてい", "romaji": "taitei" },
+            { "ja": "を", "romaji": "o" },
+            { "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>で", "romaji": "densha de" },
+            { "ja": "<ruby>学校<rt>がっこう</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "gakkou e ikimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "(sin partícula)", "romaji": "ninguna", "correct": true },
+            { "ja": "に", "romaji": "ni", "correct": false },
+            { "ja": "で", "romaji": "de", "correct": false },
+            { "ja": "の", "romaji": "no", "correct": false }
+          ],
+          "explanation": "たいてい no es un objeto directo; no lleva を ni ninguna otra partícula."
+        },
+        {
+          "type": "scramble",
+          "es": "Siempre estudio japonés en la biblioteca.",
+          "expected": [
+            { "key": "itsumo", "ja": "いつも", "romaji": "itsumo" },
+            { "key": "toshokan", "ja": "<ruby>図書館<rt>としょかん</rt></ruby>で", "romaji": "toshokan de" },
+            { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>を", "romaji": "nihongo o" },
+            { "key": "benkyou", "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>します。", "romaji": "benkyou shimasu." }
+          ],
+          "distractors": [
+            { "key": "ni", "ja": "に", "romaji": "ni" }
+          ],
+          "explanation": "いつも (sin partícula) + 図書館で (lugar de acción) + 日本語を勉強します."
+        },
+        {
+          "type": "scramble",
+          "es": "A veces compro pan y café en ese supermercado.",
+          "expected": [
+            { "key": "tokidoki", "ja": "<ruby>時々<rt>ときどき</rt></ruby>、", "romaji": "tokidoki," },
+            { "key": "sono", "ja": "そのスーパーで", "romaji": "sono suupaa de" },
+            { "key": "pan", "ja": "パンとコーヒーを", "romaji": "pan to koohii o" },
+            { "key": "kaimasu", "ja": "<ruby>買<rt>か</rt></ruby>います。", "romaji": "kaimasu." }
+          ],
+          "distractors": [
+            { "key": "sore", "ja": "それスーパーで", "romaji": "sore suupaa de" }
+          ],
+          "explanation": "時々 + そのスーパーで (determinante + lugar de acción) + パンとコーヒーを買います."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b6_t2",
+      "theme_title": "2. Frecuencia negativa: あまり / ぜんぜん + 〜ません",
+      "theory": {
+        "formula": "<span class='color-sujeto'>[Sujeto]</span> <span class='color-particula'>は</span> <span class='color-objeto'>あまり / ぜんぜん</span> <span class='color-verbo'>[Verbo 〜ません]</span>",
+        "explanation": "<p>En japonés hay dos adverbios de frecuencia que <b>OBLIGAN a conjugar el verbo en negativa (〜ません)</b>:</p><p>• <b>あまり + 〜ません (amari ... masen) — «No mucho / Casi nunca / Rara vez» (~10%):</b> Suaviza la negación. Indica que lo haces muy pocas veces.<br>  Ej. コーヒーは<b>あまり<ruby>飲<rt>の</rt></ruby>みません</b>。(Casi no bebo café / No bebo mucho café.)</p><p>• <b>ぜんぜん + 〜ません (zenzen ... masen) — «Nunca / Nada en absoluto» (0%):</b> Negación total.<br>  Ej. お<ruby>酒<rt>さけ</rt></ruby>は<b>ぜんぜん<ruby>飲<rt>の</rt></ruby>みません</b>。(No bebo nada de alcohol / Nunca bebo alcohol.)</p><p><i>Matiz natural:</i> En frases negativas con あまり o ぜんぜん, es muy común cambiar la partícula <code>を</code> del objeto por <code>は</code> para contrastar (ej. テレビ<b>は</b>あまり見ません), aunque <code>を</code> también es gramaticalmente correcto.</p>",
+        "common_trap": "La trampa #1 del JLPT N5: <b>jamás</b> combines <b>あまり</b> o <b>ぜんぜん</b> con un verbo afirmativo <b>〜ます</b> (<s>ぜんぜん食べます</s> ❌ / <s>あまり見ます</s> ❌). Cuando veas あまり o ぜんぜん en la frase, el verbo final tiene que terminar en <b>〜ません</b>.",
+        "examples": [
+          {
+            "ja": "<ruby>私<rt>わたし</rt></ruby>はテレビをあまり<ruby>見<rt>み</rt></ruby>ません。",
+            "romaji": "Watashi wa terebi o amari mimasen.",
+            "es": "No veo mucho la televisión / Casi no veo la tele."
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんはお<ruby>酒<rt>さけ</rt></ruby>をぜんぜん<ruby>飲<rt>の</rt></ruby>みません。",
+            "romaji": "Tanaka-san wa osake o zenzen nomimasen.",
+            "es": "El Sr. Tanaka no bebe nada de alcohol (nunca)."
+          },
+          {
+            "ja": "<ruby>新聞<rt>しんぶん</rt></ruby>はあまり<ruby>読<rt>よ</rt></ruby>みません。",
+            "romaji": "Shinbun wa amari yomimasen.",
+            "es": "Casi no leo el periódico."
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "No bebes ni una gota de alcohol (0% absoluto)",
+          "a_ja": "お<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みますか。",
+          "a_romaji": "Osake o nomimasu ka.",
+          "a_es": "¿Bebes alcohol?",
+          "b_ja": "いいえ、[?] <ruby>飲<rt>の</rt></ruby>みません。",
+          "b_romaji": "Iie, [?] nomimasen.",
+          "b_es": "No, no bebo nada en absoluto.",
+          "options": [
+            { "ja": "ぜんぜん", "romaji": "zenzen", "correct": true },
+            { "ja": "あまり", "romaji": "amari", "correct": false },
+            { "ja": "いつも", "romaji": "itsumo", "correct": false },
+            { "ja": "よく", "romaji": "yoku", "correct": false }
+          ],
+          "explanation": "ぜんぜん + 〜ません expresa negación total (0%, «nada / nunca»)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Ves la tele muy de vez en cuando, casi nada (~10%)",
+          "a_ja": "よくテレビを<ruby>見<rt>み</rt></ruby>ますか。",
+          "a_romaji": "Yoku terebi o mimasu ka.",
+          "a_es": "¿Ves la televisión a menudo?",
+          "b_ja": "いいえ、[?] <ruby>見<rt>み</rt></ruby>ません。",
+          "b_romaji": "Iie, [?] mimasen.",
+          "b_es": "No, no la veo mucho (casi nunca).",
+          "options": [
+            { "ja": "あまり", "romaji": "amari", "correct": true },
+            { "ja": "ぜんぜん", "romaji": "zenzen", "correct": false },
+            { "ja": "よく", "romaji": "yoku", "correct": false },
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki", "correct": false }
+          ],
+          "explanation": "あまり + 〜ません suaviza la negación: «no mucho / casi nunca»."
+        },
+        {
+          "type": "dialogue",
+          "context": "Fíjate en el adverbio あまり: ¿cómo debe terminar el verbo?",
+          "a_ja": "マリアさんは<ruby>魚<rt>さかな</rt></ruby>を<ruby>食<rt>た</rt></ruby>べますか。",
+          "a_romaji": "Maria-san wa sakana o tabemasu ka.",
+          "a_es": "¿María come pescado?",
+          "b_ja": "いいえ、あまり [?]。",
+          "b_romaji": "Iie, amari [?].",
+          "b_es": "No, no come mucho.",
+          "options": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べません", "romaji": "tabemasen", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べます", "romaji": "tabemasu", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べじゃないです", "romaji": "tabe janai desu", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べります", "romaji": "taberimasu", "correct": false }
+          ],
+          "explanation": "あまり exige obligatoriamente la forma negativa del verbo (食べません)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Fíjate en el adverbio ぜんぜん: ¿cómo debe terminar el verbo?",
+          "a_ja": "<ruby>週末<rt>しゅうまつ</rt></ruby>、テニスをしますか。",
+          "a_romaji": "Shuumatsu, tenisu o shimasu ka.",
+          "a_es": "¿Los fines de semana juegas al tenis?",
+          "b_ja": "いいえ、ぜんぜん [?]。",
+          "b_romaji": "Iie, zenzen [?].",
+          "b_es": "No, no juego nunca.",
+          "options": [
+            { "ja": "しません", "romaji": "shimasen", "correct": true },
+            { "ja": "します", "romaji": "shimasu", "correct": false },
+            { "ja": "すません", "romaji": "sumasen", "correct": false },
+            { "ja": "じゃないです", "romaji": "janai desu", "correct": false }
+          ],
+          "explanation": "ぜんぜん siempre va ligado al verbo en negativa: します → しません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>私<rt>わたし</rt></ruby>はよくコーヒーを<ruby>飲<rt>の</rt></ruby>みます。",
+          "base_romaji": "Watashi wa yoku koohii o nomimasu.",
+          "base_es": "Yo bebo café a menudo.",
+          "instruction": "Cámbiala a «No bebo mucho café» usando あまり",
+          "options": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はあまりコーヒーを<ruby>飲<rt>の</rt></ruby>みません。", "romaji": "Watashi wa amari koohii o nomimasen.", "correct": true },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はあまりコーヒーを<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "Watashi wa amari koohii o nomimasu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はぜんぜんコーヒーを<ruby>飲<rt>の</rt></ruby>みません。", "romaji": "Watashi wa zenzen koohii o nomimasen.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はあまりにコーヒーを<ruby>飲<rt>の</rt></ruby>みません。", "romaji": "Watashi wa amari ni koohii o nomimasen.", "correct": false }
+          ],
+          "explanation": "Al cambiar よく por あまり, el verbo 飲みます debe pasar a negativa: 飲みません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みます。",
+          "base_romaji": "Yamada-san wa shinbun o yomimasu.",
+          "base_es": "El Sr. Yamada lee el periódico.",
+          "instruction": "Cámbiala a «El Sr. Yamada no lee el periódico en absoluto» (ぜんぜん)",
+          "options": [
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>新聞<rt>しんぶん</rt></ruby>をぜんぜん<ruby>読<rt>よ</rt></ruby>みません。", "romaji": "Yamada-san wa shinbun o zenzen yomimasen.", "correct": true },
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>新聞<rt>しんぶん</rt></ruby>をぜんぜん<ruby>読<rt>よ</rt></ruby>みます。", "romaji": "Yamada-san wa shinbun o zenzen yomimasu.", "correct": false },
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>新聞<rt>しんぶん</rt></ruby>をぜんぜん<ruby>読<rt>よ</rt></ruby>むません。", "romaji": "Yamada-san wa shinbun o zenzen yomumasen.", "correct": false },
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>新聞<rt>しんぶん</rt></ruby>をいつも<ruby>読<rt>よ</rt></ruby>みません。", "romaji": "Yamada-san wa shinbun o itsumo yomimasen.", "correct": false }
+          ],
+          "explanation": "ぜんぜん + 読みません expresa que no lo lee nunca / en absoluto."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "No voy mucho a los grandes almacenes.",
+          "segments": [
+            { "ja": "デパートへ", "romaji": "depaato e" },
+            { "ja": "あまり", "romaji": "amari" },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "<ruby>行<rt>い</rt></ruby>きません。", "romaji": "ikimasen.", "correct": true },
+            { "ja": "<ruby>行<rt>い</rt></ruby>くません。", "romaji": "ikumasen.", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きじゃないです。", "romaji": "iki janai desu.", "correct": false },
+            { "ja": "<ruby>行<rt>い</rt></ruby>きますね。", "romaji": "ikimasu ne.", "correct": false }
+          ],
+          "explanation": "Con あまり el verbo nunca puede ir en afirmativa (行きます); debe ir en negativa (行きません)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Yo no entiendo nada de inglés (英語が分かります).",
+          "segments": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は", "romaji": "watashi wa" },
+            { "ja": "<ruby>英語<rt>えいご</rt></ruby>が", "romaji": "eigo ga" },
+            { "ja": "ぜんぜん", "romaji": "zenzen" },
+            { "ja": "<ruby>分<rt>わ</rt></ruby>かります。", "romaji": "wakarimasu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "<ruby>分<rt>わ</rt></ruby>かりません。", "romaji": "wakarimasen.", "correct": true },
+            { "ja": "<ruby>分<rt>わ</rt></ruby>かるません。", "romaji": "wakarumasen.", "correct": false },
+            { "ja": "<ruby>分<rt>わ</rt></ruby>かりませんです。", "romaji": "wakarimasen desu.", "correct": false },
+            { "ja": "<ruby>分<rt>わ</rt></ruby>かりじゃないです。", "romaji": "wakari janai desu.", "correct": false }
+          ],
+          "explanation": "ぜんぜん obliga a cerrar con 分かりません («no entiendo nada en absoluto»)."
+        },
+        {
+          "type": "scramble",
+          "es": "El Sr. Tanaka casi no escucha música.",
+          "expected": [
+            { "key": "tanaka", "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは", "romaji": "Tanaka-san wa" },
+            { "key": "ongaku", "ja": "<ruby>音楽<rt>おんがく</rt></ruby>を", "romaji": "ongaku o" },
+            { "key": "amari", "ja": "あまり", "romaji": "amari" },
+            { "key": "kikimasen", "ja": "<ruby>聞<rt>き</rt></ruby>きません。", "romaji": "kikimasen." }
+          ],
+          "distractors": [
+            { "key": "kikimasu", "ja": "<ruby>聞<rt>き</rt></ruby>きます。", "romaji": "kikimasu." },
+            { "key": "zenzen", "ja": "ぜんぜん", "romaji": "zenzen" }
+          ],
+          "explanation": "あまり + 聞きません expresa «casi no escucha / no escucha mucho»."
+        },
+        {
+          "type": "scramble",
+          "es": "Yo tampoco bebo nada de alcohol.",
+          "expected": [
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>", "romaji": "watashi" },
+            { "key": "mo", "ja": "も", "romaji": "mo" },
+            { "key": "osake", "ja": "お<ruby>酒<rt>さけ</rt></ruby>を", "romaji": "osake o" },
+            { "key": "zenzen", "ja": "ぜんぜん", "romaji": "zenzen" },
+            { "key": "nomimasen", "ja": "<ruby>飲<rt>の</rt></ruby>みません。", "romaji": "nomimasen." }
+          ],
+          "distractors": [
+            { "key": "wa", "ja": "は", "romaji": "wa" },
+            { "key": "nomimasu", "ja": "<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "nomimasu." }
+          ],
+          "explanation": "Unimos も (tampoco, sustituyendo a は) + ぜんぜん + 飲みません."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b6_t3",
+      "theme_title": "3. Escala completa y contraste (いつも〜ぜんぜん)",
+      "theory": {
+        "formula": "<span class='color-verbo'>いつも (100%) &gt; たいてい (80%) &gt; よく (65%) &gt; <ruby>時々<rt>ときどき</rt></ruby> (35%)</span> &nbsp;|&nbsp; <span class='color-particula'>あまり〜ません (10%) &gt; ぜんぜん〜ません (0%)</span>",
+        "explanation": "<p>Dominar la escala completa te permite responder con precisión a cualquier pregunta sobre hábitos o rutinas:</p><p>• <b>Pregunta habitual:</b> よく〜ますか。(¿Haces [X] a menudo?)<br>• <b>Respuesta alta:</b> はい、<b>いつも / たいてい / よく</b>〜ます。<br>• <b>Respuesta media:</b> いいえ、<b><ruby>時々<rt>ときどき</rt></ruby></b>〜ます。(No mucho, a veces.)<br>• <b>Respuesta baja o nula:</b> いいえ、<b>あまり〜ません</b> (casi nunca) / <b>ぜんぜん〜ません</b> (nunca).</p><p><b>Conexión con el Bloque 4:</b> Puedes combinar la sensación general (<code>よく</code>, <code>時々</code>) con la frecuencia exacta (<code><ruby>一週間<rt>いっしゅうかん</rt></ruby>に<ruby>三回<rt>さんかい</rt></ruby></code>) para dar información completa.</p>",
+        "common_trap": "<b>Trampa clásica de traducción del español:</b><br>• «Nunca como pescado» NO es <s>いつも魚を食べません</s> ❌; es <b>ぜんぜん<ruby>魚<rt>さかな</rt></ruby>を<ruby>食<rt>た</rt></ruby>べません</b> ✅.<br>• «No voy muy a menudo» NO es <s>よく行きません</s> ❌; en japonés natural se dice <b>あまり<ruby>行<rt>い</rt></ruby>きません</b> ✅.",
+        "examples": [
+          {
+            "ja": "<ruby>私<rt>わたし</rt></ruby>はよく<ruby>本<rt>ほん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みますが、<ruby>新聞<rt>しんぶん</rt></ruby>はあまり<ruby>読<rt>よ</rt></ruby>みません。",
+            "romaji": "Watashi wa yoku hon o yomimasu ga, shinbun wa amari yomimasen.",
+            "es": "Leo libros a menudo, pero casi no leo el periódico."
+          },
+          {
+            "ja": "<ruby>平日<rt>へいじつ</rt></ruby>はたいてい<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>行<rt>い</rt></ruby>きます。<ruby>時々<rt>ときどき</rt></ruby>、バスで<ruby>行<rt>い</rt></ruby>きます。",
+            "romaji": "Heijitsu wa taitei densha de ikimasu. Tokidoki, basu de ikimasu.",
+            "es": "Entre semana normalmente voy en tren. A veces voy en autobús."
+          },
+          {
+            "ja": "<ruby>田中<rt>たなか</rt></ruby>さんはぜんぜんテレビを<ruby>見<rt>み</rt></ruby>ませんよ。",
+            "romaji": "Tanaka-san wa zenzen terebi o mimasen yo.",
+            "es": "¡Oye, el Sr. Tanaka no ve nunca la televisión!"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "type": "dialogue",
+          "context": "Alguien te pregunta si vas a menudo al restaurante; respondes que casi nunca",
+          "a_ja": "よくレストランへ<ruby>行<rt>い</rt></ruby>きますか。",
+          "a_romaji": "Yoku resutoran e ikimasu ka.",
+          "a_es": "¿Vas a menudo a restaurantes?",
+          "b_ja": "いいえ、[?] <ruby>行<rt>い</rt></ruby>きません。",
+          "b_romaji": "Iie, [?] ikimasen.",
+          "b_es": "No, casi nunca voy.",
+          "options": [
+            { "ja": "あまり", "romaji": "amari", "correct": true },
+            { "ja": "よく", "romaji": "yoku", "correct": false },
+            { "ja": "いつも", "romaji": "itsumo", "correct": false },
+            { "ja": "たいてい", "romaji": "taitei", "correct": false }
+          ],
+          "explanation": "Para responder negativamente a «¿vas a menudo?» (よく), la respuesta natural es あまり行きません (nunca よく行きません)."
+        },
+        {
+          "type": "dialogue",
+          "context": "Fíjate en la frecuencia exacta de la frase 1: 1 vez al mes (~poco pero afirmativo)",
+          "a_ja": "<ruby>一<rt>いっ</rt></ruby>か<ruby>月<rt>げつ</rt></ruby>に<ruby>一回<rt>いっかい</rt></ruby>、<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+          "a_romaji": "Ikkagetsu ni ikkai, eiga o mimasu.",
+          "a_es": "Veo una película una vez al mes.",
+          "b_ja": "そうですか。[?] <ruby>見<rt>み</rt></ruby>ますね。",
+          "b_romaji": "Sou desu ka. [?] mimasu ne.",
+          "b_es": "Ya veo. Ves (películas) a veces, ¿verdad?",
+          "options": [
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki", "correct": true },
+            { "ja": "いつも", "romaji": "itsumo", "correct": false },
+            { "ja": "あまり", "romaji": "amari", "correct": false },
+            { "ja": "ぜんぜん", "romaji": "zenzen", "correct": false }
+          ],
+          "explanation": "El verbo está en afirmativa (見ますね), así que descartamos あまり y ぜんぜん. Una vez al mes encaja con 時々."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>私<rt>わたし</rt></ruby>はいつも7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。",
+          "base_romaji": "Watashi wa itsumo shichiji ni okimasu.",
+          "base_es": "Siempre me levanto a las 7.",
+          "instruction": "Baja la frecuencia de «siempre» (100%) a «normalmente / casi siempre» (~80%)",
+          "options": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はたいてい7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。", "romaji": "Watashi wa taitei shichiji ni okimasu.", "correct": true },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>時々<rt>ときどき</rt></ruby>7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。", "romaji": "Watashi wa tokidoki shichiji ni okimasu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はあまり7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。", "romaji": "Watashi wa amari shichiji ni okimasu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>はたいていに7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。", "romaji": "Watashi wa taitei ni shichiji ni okimasu.", "correct": false }
+          ],
+          "explanation": "たいてい es el escalón justo debajo de いつも (~80%) y nunca lleva に."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>毎日<rt>まいにち</rt></ruby>、パンを<ruby>食<rt>た</rt></ruby>べます。",
+          "base_romaji": "Mainichi, pan o tabemasu.",
+          "base_es": "Todos los días como pan.",
+          "instruction": "Cámbiala al extremo opuesto: «Nunca como pan» (0%)",
+          "options": [
+            { "ja": "パンをぜんぜん<ruby>食<rt>た</rt></ruby>べません。", "romaji": "Pan o zenzen tabemasen.", "correct": true },
+            { "ja": "パンをいつも<ruby>食<rt>た</rt></ruby>べません。", "romaji": "Pan o itsumo tabemasen.", "correct": false },
+            { "ja": "パンをぜんぜん<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Pan o zenzen tabemasu.", "correct": false },
+            { "ja": "パンをあまり<ruby>食<rt>た</rt></ruby>べます。", "romaji": "Pan o amari tabemasu.", "correct": false }
+          ],
+          "explanation": "El 0% («nunca / nada») siempre se expresa con ぜんぜん + verbo en negativa (食べません)."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "El Sr. Yamada nunca bebe café.",
+          "segments": [
+            { "ja": "<ruby>山田<rt>やまだ</rt></ruby>さんは", "romaji": "Yamada-san wa" },
+            { "ja": "コーヒーを", "romaji": "koohii o" },
+            { "ja": "いつも", "romaji": "itsumo" },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みません。", "romaji": "nomimasen." }
+          ],
+          "error_index": 2,
+          "corrections": [
+            { "ja": "ぜんぜん", "romaji": "zenzen", "correct": true },
+            { "ja": "たいてい", "romaji": "taitei", "correct": false },
+            { "ja": "よく", "romaji": "yoku", "correct": false },
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki", "correct": false }
+          ],
+          "explanation": "Para expresar «nunca» en japonés se usa ぜんぜん + 〜ません, no いつも + 〜ません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "No voy muy a menudo al cine.",
+          "segments": [
+            { "ja": "<ruby>映画<rt>えいが</rt></ruby>を", "romaji": "eiga o" },
+            { "ja": "よく", "romaji": "yoku" },
+            { "ja": "<ruby>見<rt>み</rt></ruby>ません。", "romaji": "mimasen." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "あまり", "romaji": "amari", "correct": true },
+            { "ja": "いつも", "romaji": "itsumo", "correct": false },
+            { "ja": "たいてい", "romaji": "taitei", "correct": false },
+            { "ja": "よくに", "romaji": "yoku ni", "correct": false }
+          ],
+          "explanation": "En japonés no se niega よく directamente; «no muy a menudo» se expresa con あまり + 〜ません."
+        },
+        {
+          "type": "dialogue",
+          "context": "Contraste entre dos hábitos: uno frecuente y otro muy raro",
+          "a_ja": "<ruby>本<rt>ほん</rt></ruby>や<ruby>新聞<rt>しんぶん</rt></ruby>を<ruby>読<rt>よ</rt></ruby>みますか。",
+          "a_romaji": "Hon ya shinbun o yomimasu ka.",
+          "a_es": "¿Lees libros, periódicos y esas cosas?",
+          "b_ja": "<ruby>本<rt>ほん</rt></ruby>はよく<ruby>読<rt>よ</rt></ruby>みます。<ruby>新聞<rt>しんぶん</rt></ruby>は [?] <ruby>読<rt>よ</rt></ruby>みません。",
+          "b_romaji": "Hon wa yoku yomimasu. Shinbun wa [?] yomimasen.",
+          "b_es": "Libros leo a menudo. El periódico casi no lo leo.",
+          "options": [
+            { "ja": "あまり", "romaji": "amari", "correct": true },
+            { "ja": "よく", "romaji": "yoku", "correct": false },
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki", "correct": false },
+            { "ja": "たいてい", "romaji": "taitei", "correct": false }
+          ],
+          "explanation": "El segundo verbo está en negativa (読みません), así que el único adverbio compatible para «casi no» es あまり."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "A menudo estudio japonés con María.",
+          "segments": [
+            { "ja": "マリアさんと", "romaji": "Maria-san to" },
+            { "ja": "あまり", "romaji": "amari" },
+            { "ja": "<ruby>日本語<rt>にほんご</rt></ruby>を", "romaji": "nihongo o" },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>します。", "romaji": "benkyou shimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "よく", "romaji": "yoku", "correct": true },
+            { "ja": "ぜんぜん", "romaji": "zenzen", "correct": false },
+            { "ja": "あまりに", "romaji": "amari ni", "correct": false },
+            { "ja": "よくに", "romaji": "yoku ni", "correct": false }
+          ],
+          "explanation": "El verbo está en afirmativa (勉強します) y la frase pide «a menudo» → よく."
+        },
+        {
+          "type": "scramble",
+          "es": "Normalmente voy a la empresa en tren, pero a veces voy en autobús.",
+          "expected": [
+            { "key": "taitei", "ja": "たいてい", "romaji": "taitei" },
+            { "key": "densha", "ja": "<ruby>電車<rt>でんしゃ</rt></ruby>で", "romaji": "densha de" },
+            { "key": "ikimasu1", "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." },
+            { "key": "tokidoki", "ja": "<ruby>時々<rt>ときどき</rt></ruby>、", "romaji": "tokidoki," },
+            { "key": "basu", "ja": "バスで", "romaji": "basu de" },
+            { "key": "ikimasu2", "ja": "<ruby>行<rt>い</rt></ruby>きます。", "romaji": "ikimasu." }
+          ],
+          "distractors": [
+            { "key": "amari", "ja": "あまり", "romaji": "amari" }
+          ],
+          "explanation": "Contraste natural entre たいてい (normalmente) y 時々 (a veces), ambos con verbos afirmativos."
+        },
+        {
+          "type": "scramble",
+          "es": "¡Oye, yo no veo nunca la televisión!",
+          "expected": [
+            { "key": "watashi", "ja": "<ruby>私<rt>わたし</rt></ruby>は", "romaji": "watashi wa" },
+            { "key": "terebi", "ja": "テレビを", "romaji": "terebi o" },
+            { "key": "zenzen", "ja": "ぜんぜん", "romaji": "zenzen" },
+            { "key": "mimasen", "ja": "<ruby>見<rt>み</rt></ruby>ません", "romaji": "mimasen" },
+            { "key": "yo", "ja": "よ。", "romaji": "yo." }
+          ],
+          "distractors": [
+            { "key": "mimasu", "ja": "<ruby>見<rt>み</rt></ruby>ます", "romaji": "mimasu" },
+            { "key": "itsumo", "ja": "いつも", "romaji": "itsumo" }
+          ],
+          "explanation": "ぜんぜん + 見ません (nunca veo) + よ (aviso / información nueva del Bloque 5)."
+        }
+      ]
+    },
+    {
+      "theme_id": "n5_b6_cp",
+      "type": "checkpoint",
+      "theme_title": "Examen: Bloque 6",
+      "items": [
+        {
+          "type": "dialogue",
+          "context": "No haces deporte ni una sola vez al año (0%)",
+          "a_ja": "よくスポーツをしますか。",
+          "a_romaji": "Yoku supootsu o shimasu ka.",
+          "a_es": "¿Haces deporte a menudo?",
+          "b_ja": "いいえ、[?] しません。",
+          "b_romaji": "Iie, [?] shimasen.",
+          "b_es": "No, no hago nada en absoluto.",
+          "options": [
+            { "ja": "ぜんぜん", "romaji": "zenzen", "correct": true },
+            { "ja": "いつも", "romaji": "itsumo", "correct": false },
+            { "ja": "よく", "romaji": "yoku", "correct": false },
+            { "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki", "correct": false }
+          ],
+          "explanation": "Para el 0% absoluto con verbo en negativa (しません), corresponde ぜんぜん."
+        },
+        {
+          "type": "dialogue",
+          "context": "Fíjate en la polaridad del verbo al final de la respuesta",
+          "a_ja": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
+          "a_romaji": "Toshokan de benkyou shimasu ka.",
+          "a_es": "¿Estudias en la biblioteca?",
+          "b_ja": "いいえ、あまり [?]。",
+          "b_romaji": "Iie, amari [?].",
+          "b_es": "No, casi no estudio ahí.",
+          "options": [
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>しません", "romaji": "benkyou shimasen", "correct": true },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>します", "romaji": "benkyou shimasu", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>じゃないです", "romaji": "benkyou janai desu", "correct": false },
+            { "ja": "<ruby>勉強<rt>べんきょう</rt></ruby>すません", "romaji": "benkyou sumasen", "correct": false }
+          ],
+          "explanation": "あまり obliga siempre a conjugar el verbo en negativa formal: 勉強しません."
+        },
+        {
+          "type": "transform",
+          "base_ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>にスーパーへ<ruby>行<rt>い</rt></ruby>きます。",
+          "base_romaji": "Watashi wa doyoubi ni suupaa e ikimasu.",
+          "base_es": "El sábado voy al supermercado.",
+          "instruction": "Añade «normalmente» (たいてい) sin cometer errores de partículas",
+          "options": [
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>にたいていスーパーへ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Watashi wa doyoubi ni taitei suupaa e ikimasu.", "correct": true },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>にたいていにスーパーへ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Watashi wa doyoubi ni taitei ni suupaa e ikimasu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>にあまりスーパーへ<ruby>行<rt>い</rt></ruby>きます。", "romaji": "Watashi wa doyoubi ni amari suupaa e ikimasu.", "correct": false },
+            { "ja": "<ruby>私<rt>わたし</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>にスーパーへ<ruby>行<rt>い</rt></ruby>きますたいてい。", "romaji": "Watashi wa doyoubi ni suupaa e ikimasu taitei.", "correct": false }
+          ],
+          "explanation": "たいてい va antes del lugar/verbo y nunca lleva に detrás."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "María nunca come pescado.",
+          "segments": [
+            { "ja": "マリアさんは", "romaji": "Maria-san wa" },
+            { "ja": "<ruby>魚<rt>さかな</rt></ruby>を", "romaji": "sakana o" },
+            { "ja": "ぜんぜん", "romaji": "zenzen" },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べます。", "romaji": "tabemasu." }
+          ],
+          "error_index": 3,
+          "corrections": [
+            { "ja": "<ruby>食<rt>た</rt></ruby>べません。", "romaji": "tabemasen.", "correct": true },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べります。", "romaji": "taberimasu.", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べじゃないです。", "romaji": "tabe janai desu.", "correct": false },
+            { "ja": "<ruby>食<rt>た</rt></ruby>べませんです。", "romaji": "tabemasen desu.", "correct": false }
+          ],
+          "explanation": "ぜんぜん siempre exige un verbo negativo: 食べません."
+        },
+        {
+          "type": "error_hunt",
+          "target_es": "Siempre bebo té verde por la mañana.",
+          "segments": [
+            { "ja": "<ruby>朝<rt>あさ</rt></ruby>、", "romaji": "asa," },
+            { "ja": "いつもに", "romaji": "itsumo ni" },
+            { "ja": "お<ruby>茶<rt>ちゃ</rt></ruby>を", "romaji": "ocha o" },
+            { "ja": "<ruby>飲<rt>の</rt></ruby>みます。", "romaji": "nomimasu." }
+          ],
+          "error_index": 1,
+          "corrections": [
+            { "ja": "いつも", "romaji": "itsumo", "correct": true },
+            { "ja": "いつもで", "romaji": "itsumo de", "correct": false },
+            { "ja": "いつもを", "romaji": "itsumo o", "correct": false },
+            { "ja": "いつもの", "romaji": "itsumo no", "correct": false }
+          ],
+          "explanation": "いつも es un adverbio y nunca lleva に detrás."
+        },
+        {
+          "type": "scramble",
+          "es": "El Sr. Tanaka a veces escribe cartas en japonés.",
+          "expected": [
+            { "key": "tanaka", "ja": "<ruby>田中<rt>たなか</rt></ruby>さんは", "romaji": "Tanaka-san wa" },
+            { "key": "tokidoki", "ja": "<ruby>時々<rt>ときどき</rt></ruby>", "romaji": "tokidoki" },
+            { "key": "nihongo", "ja": "<ruby>日本語<rt>にほんご</rt></ruby>で", "romaji": "nihongo de" },
+            { "key": "tegami", "ja": "<ruby>手紙<rt>てがみ</rt></ruby>を", "romaji": "tegami o" },
+            { "key": "kakimasu", "ja": "<ruby>書<rt>か</rt></ruby>きます。", "romaji": "kakimasu." }
+          ],
+          "distractors": [
+            { "key": "ni", "ja": "に", "romaji": "ni" },
+            { "key": "amari", "ja": "あまり", "romaji": "amari" }
+          ],
+          "explanation": "時々 (sin partícula) + 日本語で (idioma) + 手紙を書きます."
+        },
+        {
+          "type": "reading",
+          "ja_text": "<ruby>私<rt>わたし</rt></ruby>は<ruby>毎朝<rt>まいあさ</rt></ruby>、たいてい7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。いつもパンとコーヒーを<ruby>食<rt>た</rt></ruby>べます。<ruby>学校<rt>がっこう</rt></ruby>の<ruby>図書館<rt>としょかん</rt></ruby>でよく<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。<ruby>時々<rt>ときどき</rt></ruby>、<ruby>友達<rt>ともだち</rt></ruby>とレストランへ<ruby>行<rt>い</rt></ruby>きます。でも、テレビはあまり<ruby>見<rt>み</rt></ruby>ません。お<ruby>酒<rt>さけ</rt></ruby>もぜんぜん<ruby>飲<rt>の</rt></ruby>みません。",
+          "romaji_support": "Watashi wa maiasa, taitei shichiji ni okimasu. Itsumo pan to koohii o tabemasu. Gakkou no toshokan de yoku nihongo o benkyou shimasu. Tokidoki, tomodachi to resutoran e ikimasu. Demo, terebi wa amari mimasen. Osake mo zenzen nomimasen.",
+          "es_support": "Todas las mañanas normalmente me levanto a las 7. Siempre desayuno pan y café. A menudo estudio japonés en la biblioteca de la escuela. A veces voy al restaurante con un amigo. Pero casi no veo la televisión. Tampoco bebo nada de alcohol.",
+          "questions": [
+            {
+              "question": "¿Qué hace el narrador SIEMPRE (いつも)?",
+              "options": [
+                "Se levanta a las 7",
+                "Desayuna pan y café",
+                "Va al restaurante con un amigo"
+              ],
+              "expected": "Desayuna pan y café"
+            },
+            {
+              "question": "¿Con qué frecuencia ve la televisión?",
+              "options": [
+                "A menudo",
+                "Casi nunca / No mucho",
+                "Nunca en absoluto"
+              ],
+              "expected": "Casi nunca / No mucho"
+            },
+            {
+              "question": "¿Qué afirma el texto sobre el alcohol (お酒)?",
+              "options": [
+                "Lo bebe a veces con amigos",
+                "Casi no lo bebe",
+                "No lo bebe nada en absoluto"
+              ],
+              "expected": "No lo bebe nada en absoluto"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
